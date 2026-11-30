@@ -917,9 +917,15 @@ You can edit the zram-generator default configuration in `/etc/systemd/zram-gene
 
 ## Rescue & Recovery
 
-![Alt text](https://github.com/murkl/arch-os/raw/main/docs/screenshots/recovery.png)
+![](imgs/20261126-113049.png)
 
-!!! quote ""
+---
+
+![](imgs/20261126-113016.png)
+
+---
+
+!!! quote "Rescue & Recovery"
 
     If you need to rescue your Arch OS in case of a crash, **boot from an Arch ISO device** and start the **[Arch OS Recovery](https://github.com/murkl/arch-os-recovery)**.
     
