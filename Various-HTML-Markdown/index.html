@@ -8677,6 +8677,453 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#mailcraft-darkstyleslate-theme-patch-native-arch-build-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft DarkStyle::Slate Theme Patch &amp; Native Arch Build Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-overview-goal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overview &amp; Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-step-by-step-build-patch-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Step-by-Step Build &amp; Patch Log
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1-clone-upstream-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Clone Upstream Repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-implement-darkstyleslate-cratesui-eguisrcthemebluers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Implement DarkStyle::Slate (crates/ui-egui/src/theme/blue.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-wire-into-wcag-contrast-tests-cratesui-eguisrctheme_contrast_testsrs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Wire Into WCAG Contrast Tests (crates/ui-egui/src/theme_contrast_tests.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-review-follow-up-fixes-2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Review &amp; Follow-up Fixes (2026-12-02)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-update-rust-toolchain-compile-native-release-binary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Update Rust Toolchain &amp; Compile Native Release Binary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-install-native-binary-desktop-launcher-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Install Native Binary &amp; Desktop Launcher (Side-by-Side)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-check-the-result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: Check the Result
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-related-fix-copypaste-in-the-flatpak-wayland" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Related Fix: Copy/Paste in the Flatpak (Wayland)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-archived-artifacts-homejohnpcdownloadsnew_mailcraft" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Archived Artifacts (/home/johnpc/Downloads/New_MailCraft)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-submitting-it-what-the-project-requires" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Submitting It: What the Project Requires
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-comment-posted-on-issue-1203-2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Comment Posted on Issue #1203 (2026-12-02)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-later-work-on-the-native-copy-2026-12-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Later Work on the Native Copy (2026-12-04)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-the-theme-manager-in-the-native-copy-2026-12-05-to-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. The Theme Manager in the Native Copy (2026-12-05 to 06)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. The Theme Manager in the Native Copy (2026-12-05 to 06)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#9-coloured-title-bar-for-every-theme-warm-light-paper-dark-window-frame-2026-12-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame (2026-12-06)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mailcraft-slate-colour-list-with-a-coloured-title-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft "Slate" colour list, with a coloured title bar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-greys-as-built" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Greys (as built)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-status-and-icon-colours-as-built" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Status and icon colours (as built)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-accents-as-built-plus-the-proposed-title-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Accents (as built), plus the proposed title bar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-the-title-bar-is-not-the-accent-colour-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why the title bar is not the accent colour itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rules-for-the-coloured-title-bar-and-tabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rules for the coloured title bar and tabs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-high-contrast" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. High contrast
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-checks-any-theme-must-pass-from-theme_contrast_testsrs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Checks any theme must pass (from theme_contrast_tests.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-as-a-theme-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. As a theme file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mailcraft-theme-files-a-short-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft theme files: a short guide
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MailCraft theme files: a short guide">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-where-theme-files-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Where theme files go
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-the-quickest-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. The quickest start
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-the-settings-at-the-top-of-the-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. The settings at the top of the file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-the-colours" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. The colours
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-the-contrast-check-and-the-mark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. The contrast check and the (!) mark
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-high-contrast-and-custom-accents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. High contrast and custom accents
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-a-small-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. A small example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagrams-setup-materialx-kroki-mermaid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrams Setup (MaterialX + Kroki + Mermaid)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Diagrams Setup (MaterialX + Kroki + Mermaid)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-environment-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Environment &amp; CLI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-mkdocsyml-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. mkdocs.yml Configuration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-kroki-diagrams-kroki-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Kroki Diagrams (kroki-)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-native-materialx-mermaid-light-dark-mode-safe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Native MaterialX Mermaid (Light &amp; Dark Mode Safe)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -9276,6 +9723,453 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#mailcraft-darkstyleslate-theme-patch-native-arch-build-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft DarkStyle::Slate Theme Patch &amp; Native Arch Build Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-overview-goal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overview &amp; Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-step-by-step-build-patch-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Step-by-Step Build &amp; Patch Log
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1-clone-upstream-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Clone Upstream Repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-implement-darkstyleslate-cratesui-eguisrcthemebluers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Implement DarkStyle::Slate (crates/ui-egui/src/theme/blue.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-wire-into-wcag-contrast-tests-cratesui-eguisrctheme_contrast_testsrs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Wire Into WCAG Contrast Tests (crates/ui-egui/src/theme_contrast_tests.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-review-follow-up-fixes-2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Review &amp; Follow-up Fixes (2026-12-02)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-update-rust-toolchain-compile-native-release-binary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Update Rust Toolchain &amp; Compile Native Release Binary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-install-native-binary-desktop-launcher-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Install Native Binary &amp; Desktop Launcher (Side-by-Side)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-check-the-result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: Check the Result
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-related-fix-copypaste-in-the-flatpak-wayland" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Related Fix: Copy/Paste in the Flatpak (Wayland)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-archived-artifacts-homejohnpcdownloadsnew_mailcraft" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Archived Artifacts (/home/johnpc/Downloads/New_MailCraft)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-submitting-it-what-the-project-requires" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Submitting It: What the Project Requires
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-comment-posted-on-issue-1203-2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Comment Posted on Issue #1203 (2026-12-02)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-later-work-on-the-native-copy-2026-12-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Later Work on the Native Copy (2026-12-04)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-the-theme-manager-in-the-native-copy-2026-12-05-to-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. The Theme Manager in the Native Copy (2026-12-05 to 06)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. The Theme Manager in the Native Copy (2026-12-05 to 06)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#9-coloured-title-bar-for-every-theme-warm-light-paper-dark-window-frame-2026-12-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame (2026-12-06)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mailcraft-slate-colour-list-with-a-coloured-title-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft "Slate" colour list, with a coloured title bar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-greys-as-built" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Greys (as built)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-status-and-icon-colours-as-built" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Status and icon colours (as built)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-accents-as-built-plus-the-proposed-title-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Accents (as built), plus the proposed title bar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-the-title-bar-is-not-the-accent-colour-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why the title bar is not the accent colour itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rules-for-the-coloured-title-bar-and-tabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rules for the coloured title bar and tabs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-high-contrast" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. High contrast
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-checks-any-theme-must-pass-from-theme_contrast_testsrs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Checks any theme must pass (from theme_contrast_tests.rs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-as-a-theme-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. As a theme file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mailcraft-theme-files-a-short-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MailCraft theme files: a short guide
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MailCraft theme files: a short guide">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-where-theme-files-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Where theme files go
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-the-quickest-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. The quickest start
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-the-settings-at-the-top-of-the-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. The settings at the top of the file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-the-colours" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. The colours
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-the-contrast-check-and-the-mark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. The contrast check and the (!) mark
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-high-contrast-and-custom-accents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. High contrast and custom accents
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-a-small-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. A small example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagrams-setup-materialx-kroki-mermaid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrams Setup (MaterialX + Kroki + Mermaid)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Diagrams Setup (MaterialX + Kroki + Mermaid)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-environment-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Environment &amp; CLI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-mkdocsyml-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. mkdocs.yml Configuration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-kroki-diagrams-kroki-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Kroki Diagrams (kroki-)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-native-materialx-mermaid-light-dark-mode-safe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Native MaterialX Mermaid (Light &amp; Dark Mode Safe)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -9380,7 +10274,7 @@
   
                   
 
-<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-11-30"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-11-30T10:33:30+00:00">2026-11-30</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-11-30"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-11-30T10:33:30+00:00">2026-11-30</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
+<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-08"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-12-08T08:13:44+00:00">2026-12-08</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-08"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-12-08T08:13:44+00:00">2026-12-08</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../imgs/20251228-161316.png" data-desc-position="bottom"><img alt="" src="../imgs/20251228-161316.png" style="display: block; margin: 0 auto"></a></p>
 <h1 style="text-align: center;">Various Markdown / HTML</h1>
 <p>Nearly all Markdown applications support the basic syntax outlined in the original Markdown design document. There are minor variations and discrepancies between Markdown processors — those are noted inline wherever possible.</p>
@@ -11958,6 +12852,967 @@ Q1{Condition A?} --&gt; OutB([🎉 DEPLOY &lt;br/&gt;Live to Prod]) --&gt; OutC(
 </div>
 </div>
 </div>
+<hr>
+<h3 id="mailcraft-darkstyleslate-theme-patch-native-arch-build-summary">MailCraft <code>DarkStyle::Slate</code> Theme Patch &amp; Native Arch Build Summary<a class="headerlink" href="#mailcraft-darkstyleslate-theme-patch-native-arch-build-summary" title="Permanent link">⚓︎</a></h3>
+<h3 id="1-overview-goal">1. Overview &amp; Goal<a class="headerlink" href="#1-overview-goal" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">1. Overview &amp; Goal</p>
+<p>Added a mid-tone <strong>Slate</strong> dark-theme variant (<code>DarkStyle::Slate</code>) to <strong>MailCraft <code>v0.16.0</code></strong> (<code>UCSLabs/mailcraft</code>) on Arch Linux (GNOME Wayland). It sits between the very dark Neutral/Blue greys and the white Light theme (upstream issue <code>#1203</code>). It was built natively alongside the existing Flatpak install (<code>io.github.billsecond.mailcraft</code>), tested, and a comment offering it was posted on <code>#1203</code> (2026-12-02), asking whether a pull request would be welcome.</p>
+<hr>
+<p><strong>Status (2026-12-06, evening):</strong> the native copy has a working <strong>theme manager</strong> of its own (section 8), built after benandez said #1203 was widening into one, and every theme now has a <strong>coloured title bar</strong> that can be switched off, a <strong>warm paper Light theme</strong> and a <strong>dark window frame</strong> under the Light bar (section 9). <strong>Status (2026-12-04):</strong> benandez replied on #1203 that it is widening into a <strong>theme manager</strong> (themes as data, a coloured title bar and ribbon tabs, mid-tone themes like Slate, chosen in File › Options › Personalise, same contrast checks, colours only). John offered to test it. <strong>No pull request is planned.</strong> Meanwhile the native copy has gone further than the posted version: a coloured title bar, a proper Slate High contrast, and two small layout tweaks (section 7). The Flatpak is untouched.</p>
+</div>
+<hr>
+<h3 id="2-step-by-step-build-patch-log">2. Step-by-Step Build &amp; Patch Log<a class="headerlink" href="#2-step-by-step-build-patch-log" title="Permanent link">⚓︎</a></h3>
+<h3 id="step-1-clone-upstream-repository">Step 1: Clone Upstream Repository<a class="headerlink" href="#step-1-clone-upstream-repository" title="Permanent link">⚓︎</a></h3>
+<div class="admonition git">
+<p class="admonition-title">Step 1: Clone Upstream Repository</p>
+<p>Cloned the official repository locally into <code>~/mailcraft</code> without touching the Flatpak install or mailbox data:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-109-1"><a href="#__codelineno-109-1" id="__codelineno-109-1" name="__codelineno-109-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/UCSLabs/mailcraft
+</span><span id="__span-109-2"><a href="#__codelineno-109-2" id="__codelineno-109-2" name="__codelineno-109-2"></a><span class="nb">cd</span><span class="w"> </span>mailcraft
+</span></code></pre></div>
+</div>
+<h3 id="step-2-implement-darkstyleslate-cratesui-eguisrcthemebluers">Step 2: Implement <code>DarkStyle::Slate</code> (<code>crates/ui-egui/src/theme/blue.rs</code>)<a class="headerlink" href="#step-2-implement-darkstyleslate-cratesui-eguisrcthemebluers" title="Permanent link">⚓︎</a></h3>
+<div class="admonition deep-dive">
+<p class="admonition-title">Step 2: Implement <code>DarkStyle::Slate</code></p>
+<p>Extended the existing <code>DarkStyle</code> enum (File › Options › General › <strong>Dark theme</strong>, <code>ui.json</code>, and the <code>ui.darkStyle</code> command) with a third <code>Slate</code> variant:</p>
+<ul>
+<li>
+<p><code>DarkStyle::Slate</code> (<code>"slate"</code> / <code>"Slate"</code>) added to <code>DarkStyle::ALL</code>.</p>
+</li>
+<li>
+<p><code>Accent::ink_on_slate()</code>: calibrated Blue, Teal, Violet and Graphite accent rows; Custom accents are fitted to the Slate greys; <strong>High contrast uses Blue grey's rows</strong>.</p>
+</li>
+<li>
+<p><code>Tokens::dark_slate()</code>: a mid-tone palette, starting from Blue grey and setting every grey it would otherwise inherit:</p>
+</li>
+<li><strong>Window / Nav / Status Bar:</strong> <code>#252A34</code></li>
+<li><strong>Folder / Backstage Panel:</strong> <code>#2B313D</code></li>
+<li><strong>Reading Pane / Message List:</strong> <code>#323846</code></li>
+<li><strong>Ribbon / Menus:</strong> <code>#3A4151</code></li>
+<li><strong>Hover / Pressed:</strong> <code>#41495B</code> / <code>#4D576B</code></li>
+<li><strong>Borders / Strong border / Rules:</strong> <code>#454E61</code> / <code>#647089</code> / <code>#525C72</code></li>
+<li><strong>Input border:</strong> <code>#939FB4</code></li>
+<li><strong>Dim / Disabled text:</strong> <code>#CBD2DF</code> / <code>#9BA4B8</code></li>
+<li><strong>Added in the follow-up fixes:</strong> progress/slider track <code>#525C72</code>, faint border <code>#3A4252</code>, unfocused selection <code>#2D3544</code> with edge <code>#7A87A3</code></li>
+</ul>
+<blockquote>
+<p><strong>High contrast:</strong> originally Slate fell back to Blue grey's near-black greys. It now has its own High contrast greys (section 7, patch 4).</p>
+</blockquote>
+</div>
+<h3 id="step-3-wire-into-wcag-contrast-tests-cratesui-eguisrctheme_contrast_testsrs">Step 3: Wire Into WCAG Contrast Tests (<code>crates/ui-egui/src/theme_contrast_tests.rs</code>)<a class="headerlink" href="#step-3-wire-into-wcag-contrast-tests-cratesui-eguisrctheme_contrast_testsrs" title="Permanent link">⚓︎</a></h3>
+<div class="admonition recommendation">
+<p class="admonition-title">Step 3: Wire Into <code>WCAG</code> Contrast Tests</p>
+<p>Added <code>DarkStyle::Slate</code> to the preset accents, the custom accent sweep and the high-contrast variants, then ran:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-110-1"><a href="#__codelineno-110-1" id="__codelineno-110-1" name="__codelineno-110-1"></a>cargo<span class="w"> </span><span class="nb">test</span><span class="w"> </span>-p<span class="w"> </span>mailcraft-ui-egui<span class="w"> </span>theme_contrast_tests
+</span></code></pre></div>
+<ul>
+<li><strong>Result:</strong> <code>test result: ok. 7 passed; 0 failed</code>.</li>
+</ul>
+</div>
+<h3 id="step-4-review-follow-up-fixes-2026-12-02">Step 4: Review &amp; Follow-up Fixes (2026-12-02)<a class="headerlink" href="#step-4-review-follow-up-fixes-2026-12-02" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Step 4: Review &amp; Follow-up Fixes (2026-12-02)</p>
+<p>A review of the first patch found, and a second patch (<code>slate-fixes-code.patch</code>) fixed:</p>
+<ol>
+<li>
+<p>Four greys Slate had inherited from Blue grey and left faint on its lighter background (track, faint border, unfocused selection and its edge)  are now set for Slate.</p>
+</li>
+<li>
+<p><code>dark_slate()</code> had been inserted between <code>high_contrast_blue()</code> and its doc comment; moved so each keeps the right comment.</p>
+</li>
+<li>
+<p><code>blue.rs</code> now passes <code>cargo fmt</code>; the accent code is tidied; a duplicated <code>overdue</code> line is gone.</p>
+</li>
+<li>
+<p>The header comment in <code>blue.rs</code>, the <strong>Dark theme</strong> tooltip (<code>backstage.rs</code>), the <code>ui.darkStyle</code> command list (<code>lib.rs</code>) and <code>docs/control-protocol.md</code> now mention Slate and the High contrast behaviour.</p>
+</li>
+<li>
+<p>New test <code>theme_dark_style_tests::the_slate_style_is_a_lighter_blue_grey</code>.</p>
+</li>
+</ol>
+<hr>
+<p>Applying it to the clone:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-111-1"><a href="#__codelineno-111-1" id="__codelineno-111-1" name="__codelineno-111-1"></a><span class="nb">cd</span><span class="w"> </span>~/mailcraft
+</span><span id="__span-111-2"><a href="#__codelineno-111-2" id="__codelineno-111-2" name="__codelineno-111-2"></a>git<span class="w"> </span>apply<span class="w"> </span>--check<span class="w"> </span>~/Downloads/New_MailCraft/mailcraft-slate-fixes/slate-fixes-code.patch
+</span><span id="__span-111-3"><a href="#__codelineno-111-3" id="__codelineno-111-3" name="__codelineno-111-3"></a>git<span class="w"> </span>apply<span class="w"> </span>~/Downloads/New_MailCraft/mailcraft-slate-fixes/slate-fixes-code.patch
+</span><span id="__span-111-4"><a href="#__codelineno-111-4" id="__codelineno-111-4" name="__codelineno-111-4"></a>cargo<span class="w"> </span><span class="nb">test</span><span class="w"> </span>-p<span class="w"> </span>mailcraft-ui-egui<span class="w"> </span>theme_
+</span></code></pre></div>
+<ul>
+<li><strong>Result:</strong> <code>61 passed; 0 failed</code> (includes the new Slate test).</li>
+</ul>
+<p>A second patch, <code>slate-fixes-translations.patch</code> (draft translations of "Slate" and the new tooltip in all 16 languages, marked <code>#, fuzzy</code>), did <strong>not</strong> apply: the clone is older than current <code>main</code>. It is not needed for English and can be redone after <code>git pull</code>.</p>
+</div>
+<h3 id="step-5-update-rust-toolchain-compile-native-release-binary">Step 5: Update Rust Toolchain &amp; Compile Native Release Binary<a class="headerlink" href="#step-5-update-rust-toolchain-compile-native-release-binary" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Step 5: Update Rust Toolchain &amp; Compile Native Release Binary</p>
+<p>The Rust toolchain is Arch's <code>rust</code> package, at <code>1.100.1</code> (the latest in the repositories as of 2026-12-02; the project needs <code>&gt;= 1.95</code>). Check or update it with pacman:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-112-1"><a href="#__codelineno-112-1" id="__codelineno-112-1" name="__codelineno-112-1"></a>pacman<span class="w"> </span>-Q<span class="w"> </span>rust
+</span><span id="__span-112-2"><a href="#__codelineno-112-2" id="__codelineno-112-2" name="__codelineno-112-2"></a>sudo<span class="w"> </span>pacman<span class="w"> </span>-Syu
+</span></code></pre></div>
+<p>Then build and install:</p>
+<p><code>bash
+cargo build --release -p mailcraft &amp;&amp; cp ~/mailcraft/target/release/mailcraft ~/.local/bin/mailcraft-native</code></p>
+<ul>
+<li><strong>Result:</strong> built cleanly (about 3 minutes). Close the native app before copying over it.</li>
+</ul>
+</div>
+<h3 id="step-6-install-native-binary-desktop-launcher-side-by-side">Step 6: Install Native Binary &amp; Desktop Launcher (Side-by-Side)<a class="headerlink" href="#step-6-install-native-binary-desktop-launcher-side-by-side" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Step 6: Install Native Binary &amp; Desktop Launcher <code>Side-by-Side</code></p>
+<p>Installed separately from the Flatpak so both coexist, with separate data directories (<code>~/.local/share/mailcraft</code> vs <code>~/.var/app/io.github.billsecond.mailcraft/</code>):</p>
+<ul>
+<li>
+<p><strong>Binary:</strong> <code>~/.local/bin/mailcraft-native</code></p>
+</li>
+<li>
+<p><strong>Desktop Entry:</strong> <code>~/.local/share/applications/mailcraft-native.desktop</code> (<code>MailCraft (Native)</code>)</p>
+</li>
+</ul>
+</div>
+<hr>
+<h3 id="step-7-check-the-result">Step 7: Check the Result<a class="headerlink" href="#step-7-check-the-result" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Step 7: Check the Result</p>
+<ul>
+<li>
+<p>File › Options › General › <strong>Dark theme</strong> shows <strong>Slate</strong>; mailbox, reading pane and compose window look as intended (screenshot posted on <code>#1203</code>).</p>
+</li>
+<li>
+<p>Copy and paste works in the native build. The Flatpak XWayland override below applies <strong>only</strong> to the Flatpak.</p>
+</li>
+</ul>
+</div>
+<hr>
+<h3 id="3-related-fix-copypaste-in-the-flatpak-wayland">3. Related Fix: Copy/Paste in the Flatpak (Wayland)<a class="headerlink" href="#3-related-fix-copypaste-in-the-flatpak-wayland" title="Permanent link">⚓︎</a></h3>
+<div class="admonition instruction">
+<p class="admonition-title">3. Related Fix: Copy/Paste in the Flatpak <code>Wayland</code></p>
+<p>Running the Flatpak through XWayland fixed copy and paste:</p>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-113-1"><a href="#__codelineno-113-1" id="__codelineno-113-1" name="__codelineno-113-1"></a>flatpak<span class="w"> </span>override<span class="w"> </span>--user<span class="w"> </span>--nosocket<span class="o">=</span>wayland<span class="w"> </span>--socket<span class="o">=</span>x11<span class="w"> </span>--unset-env<span class="o">=</span>WAYLAND_DISPLAY<span class="w"> </span>io.github.billsecond.mailcraft
+</span></code></pre></div>
+<p>Check it:</p>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-114-1"><a href="#__codelineno-114-1" id="__codelineno-114-1" name="__codelineno-114-1"></a>flatpak<span class="w"> </span>override<span class="w"> </span>--user<span class="w"> </span>--show<span class="w"> </span>io.github.billsecond.mailcraft
+</span></code></pre></div>
+<p>Undo (clears <strong>all</strong> user overrides for MailCraft):</p>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-115-1"><a href="#__codelineno-115-1" id="__codelineno-115-1" name="__codelineno-115-1"></a>flatpak<span class="w"> </span>override<span class="w"> </span>--user<span class="w"> </span>--reset<span class="w"> </span>io.github.billsecond.mailcraft
+</span></code></pre></div>
+<p>The override survives updates (it is stored separately from the app). Reported on issue <code>#2048</code>.</p>
+</div>
+<hr>
+<h3 id="4-archived-artifacts-homejohnpcdownloadsnew_mailcraft">4. Archived Artifacts (<code>/home/johnpc/Downloads/New_MailCraft</code>)<a class="headerlink" href="#4-archived-artifacts-homejohnpcdownloadsnew_mailcraft" title="Permanent link">⚓︎</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">File</th>
+<th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>mailcraft-slate-theme.zip</code></td>
+<td style="text-align:left">The first patch (<code>mailcraft-slate-theme.patch</code>) plus the modified <code>blue.rs</code> and <code>theme_contrast_tests.rs</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>mailcraft-slate-fixes.zip</code></td>
+<td style="text-align:left">Follow-up: <code>slate-fixes-code.patch</code> (applied) and <code>slate-fixes-translations.patch</code> (needs a newer clone).</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>slate-titlebar.zip</code>, <code>ribbon-gap.patch</code>, <code>strip-gap.patch</code>, <code>slate-high-contrast.patch</code></td>
+<td style="text-align:left">The four later patches (section 7).</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>slate-colours.md</code></td>
+<td style="text-align:left">Every Slate colour, as data.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>theme-files-step1.patch</code> to <code>theme-files-step4.patch</code></td>
+<td style="text-align:left">The theme manager (section 8).</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>themes-guide.md</code></td>
+<td style="text-align:left">A short guide to writing a theme file.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>ContrastTestsPassed.txt</code></td>
+<td style="text-align:left"><code>cargo test -p mailcraft-ui-egui theme_contrast_tests</code> output: <code>7 passed; 0 failed</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>FinalCargoBuild.txt</code></td>
+<td style="text-align:left"><code>cargo build --release -p mailcraft</code> log for <code>v0.16.0</code>.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="5-submitting-it-what-the-project-requires">5. Submitting It: What the Project Requires<a class="headerlink" href="#5-submitting-it-what-the-project-requires" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">5. Submitting It: What the Project Requires</p>
+<p>From <code>CONTRIBUTING.md</code> and <code>CLA.md</code>:</p>
+<ul>
+<li>
+<p><strong>Ask first.</strong> A new feature not already planned needs a yes in the issue before building a pull request. The comment on <code>#1203</code> does this.</p>
+</li>
+<li>
+<p><strong>Sign the CLA</strong> once, by commenting on the first pull request: <code>I have read the MailCraft CLA and I agree to it.</code> You keep your copyright, and it lets UCS Care Group Limited also release MailCraft under other terms. Read <code>CLA.md</code> first.</p>
+</li>
+<li>
+<p><strong>No AI co-author lines</strong> in commits or pull requests. End commit messages with: <code>Human-reviewed, AI-assisted, nobody's mailbox harmed.</code></p>
+</li>
+<li>
+<p><strong>Rebase on current <code>main</code></strong>, add a release-notes fragment (<code>packaging/release-notes.d/new/&lt;issue&gt;.md</code>), refresh the translations with <code>cargo xtask i18n</code>, and make sure <code>cargo xtask ci</code> passes.</p>
+</li>
+</ul>
+</div>
+<hr>
+<h3 id="6-comment-posted-on-issue-1203-2026-12-02">6. Comment Posted on Issue <code>#1203</code> (2026-12-02)<a class="headerlink" href="#6-comment-posted-on-issue-1203-2026-12-02" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">6. Comment Posted on Issue <code>#1203</code> <code>(2026-12-02</code></p>
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-116-1"><a href="#__codelineno-116-1" id="__codelineno-116-1" name="__codelineno-116-1"></a>Following up on my comment above: thanks for considering this. I wanted a softer dark theme for my own use, so I built a mid-tone "Slate" option on 0.16.0 as a third choice under File › Options › General › Dark theme, beside Neutral grey and Blue grey.
+</span><span id="__span-116-2"><a href="#__codelineno-116-2" id="__codelineno-116-2" name="__codelineno-116-2"></a>
+</span><span id="__span-116-3"><a href="#__codelineno-116-3" id="__codelineno-116-3" name="__codelineno-116-3"></a>It works on my machine (native build, Arch Linux, GNOME), and the contrast tests pass.
+</span><span id="__span-116-4"><a href="#__codelineno-116-4" id="__codelineno-116-4" name="__codelineno-116-4"></a>
+</span><span id="__span-116-5"><a href="#__codelineno-116-5" id="__codelineno-116-5" name="__codelineno-116-5"></a>The colours, in case they're useful:
+</span><span id="__span-116-6"><a href="#__codelineno-116-6" id="__codelineno-116-6" name="__codelineno-116-6"></a>
+</span><span id="__span-116-7"><a href="#__codelineno-116-7" id="__codelineno-116-7" name="__codelineno-116-7"></a><span class="k">-</span><span class="w"> </span>Window, navigation and status bar: <span class="sb">`#252A34`</span>
+</span><span id="__span-116-8"><a href="#__codelineno-116-8" id="__codelineno-116-8" name="__codelineno-116-8"></a><span class="k">-</span><span class="w"> </span>Folder pane: <span class="sb">`#2B313D`</span>
+</span><span id="__span-116-9"><a href="#__codelineno-116-9" id="__codelineno-116-9" name="__codelineno-116-9"></a><span class="k">-</span><span class="w"> </span>Message list and reading pane: <span class="sb">`#323846`</span>
+</span><span id="__span-116-10"><a href="#__codelineno-116-10" id="__codelineno-116-10" name="__codelineno-116-10"></a><span class="k">-</span><span class="w"> </span>Ribbon and menus: <span class="sb">`#3A4151`</span>
+</span><span id="__span-116-11"><a href="#__codelineno-116-11" id="__codelineno-116-11" name="__codelineno-116-11"></a><span class="k">-</span><span class="w"> </span>Borders: <span class="sb">`#454E61`</span>
+</span><span id="__span-116-12"><a href="#__codelineno-116-12" id="__codelineno-116-12" name="__codelineno-116-12"></a>
+</span><span id="__span-116-13"><a href="#__codelineno-116-13" id="__codelineno-116-13" name="__codelineno-116-13"></a>A screenshot is attached.
+</span><span id="__span-116-14"><a href="#__codelineno-116-14" id="__codelineno-116-14" name="__codelineno-116-14"></a>
+</span><span id="__span-116-15"><a href="#__codelineno-116-15" id="__codelineno-116-15" name="__codelineno-116-15"></a>Would a pull request for this be welcome? If so, I'd follow your contributing guide and sign the CLA. If you'd rather design this differently, or not add a new style, that's fine too. I'm happy to leave it with you.
+</span></code></pre></div>
+<p><strong>Next:</strong> wait for the theme manager (updates come by email) and test it. A pull request is only needed if John changes his mind; then: <code>git pull</code>, redo the translations patch, add the release-notes fragment, run <code>cargo xtask ci</code>.</p>
+</div>
+<hr>
+<h3 id="7-later-work-on-the-native-copy-2026-12-04">7. Later Work on the Native Copy (2026-12-04)<a class="headerlink" href="#7-later-work-on-the-native-copy-2026-12-04" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">7. Later Work on the Native Copy <code>2026-12-04</code></p>
+<p>Four small patches, applied in this order on top of the first two (<code>cd ~/mailcraft</code> first; each: <code>git apply --check &lt;patch&gt; &amp;&amp; git apply &lt;patch&gt;</code>). John's clone has all of them applied.</p>
+<ol>
+<li>
+<p><strong><code>slate-titlebar.patch</code></strong> (in <code>slate-titlebar.zip</code>): the title bar and tab strip become a darker shade of the accent, darkened until the text on it reads at 4.6:1 (Blue <code>#4A6F9C</code>, Teal <code>#2C7970</code>, Violet <code>#70669C</code>, Graphite <code>#666E77</code>). High contrast keeps the window colour. New test <code>the_slate_title_bar_is_a_shade_of_the_accent_and_its_text_reads</code>.</p>
+</li>
+<li>
+<p><strong><code>ribbon-gap.patch</code></strong> (<code>ribbon.rs</code>, one line): the main window's ribbon had no gap on its left but 8 px on its right and bottom; now <code>band(..., 8)</code>, like the composer window. Layout, so native copy only.</p>
+</li>
+<li>
+<p><strong><code>strip-gap.patch</code></strong> (<code>ribbon.rs</code>, 8 lines): an 8 px band of the window colour under the coloured strip, so it doesn't run into the folder pane and list. Added only when the strip differs from the window colour, so other themes are unchanged. Layout, native copy only.</p>
+</li>
+<li>
+<p><strong><code>slate-high-contrast.patch</code></strong> (<code>blue.rs</code>, tests): <code>high_contrast_slate()</code> gives Slate its own High contrast greys (colours in <code>slate colours.md</code>, section 4); brighter reds to keep 7:1 on the lighter greys. Test updated: Slate High contrast is lighter than Blue grey's and shares its accent rows. <strong>62 theme tests pass.</strong></p>
+</li>
+</ol>
+<p>Rebuild and install after any patch (close MailCraft (Native) first):</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-117-1"><a href="#__codelineno-117-1" id="__codelineno-117-1" name="__codelineno-117-1"></a><span class="nb">cd</span><span class="w"> </span>~/mailcraft<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w"> </span>-p<span class="w"> </span>mailcraft<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>cp<span class="w"> </span>target/release/mailcraft<span class="w"> </span>~/.local/bin/mailcraft-native
+</span></code></pre></div>
+<p>Check it under File › Options › General: <strong>Dark theme</strong> Slate, <strong>High contrast</strong> on or off, and the four accents. All four accents look right in both modes (seen on screen).</p>
+<p><strong>Colour list:</strong> <code>slate-colours.md</code> has every colour, ready for the theme manager. Offer it to benandez only if John wants.</p>
+<p><strong>Still open:</strong></p>
+<ul>
+<li>
+<p><code>git pull</code>: the work is now committed on the branch <code>john-theme</code>, so use <code>git pull --rebase</code> from there, and expect clashes in the theme files (section 8). Warn before pulling.</p>
+</li>
+<li>
+<p>The translations patch (<code>slate-fixes-translations.patch</code>) needs a newer clone; redo it after a pull.</p>
+</li>
+<li>
+<p>Test the theme manager when benandez has a build.</p>
+</li>
+</ul>
+</div>
+<hr>
+<h3 id="8-the-theme-manager-in-the-native-copy-2026-12-05-to-06">8. The Theme Manager in the Native Copy (2026-12-05 to 06)<a class="headerlink" href="#8-the-theme-manager-in-the-native-copy-2026-12-05-to-06" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">8. The Theme Manager in the Native Copy <code>2026-12-05 to 06</code></p>
+<p>John decided to build a theme manager for his native copy only, in four steps (he can use it now and does not depend on UCSLabs). Everything is committed on the branch <code>john-theme</code> in <code>~/mailcraft</code>, on top of <code>main</code> (<code>d914177fb</code>):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Commit</th>
+<th style="text-align:left">Step</th>
+<th style="text-align:left">What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>c3c9b0875</code></td>
+<td style="text-align:left">(before)</td>
+<td style="text-align:left">Slate, coloured title bar, ribbon gaps, Slate High contrast</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>a816e17cd</code></td>
+<td style="text-align:left">1</td>
+<td style="text-align:left"><code>theme/user_theme.rs</code>: a TOML theme format and loader; <code>theme/themes/slate.toml</code> is Slate as a file (a test proves it equals the built-in palette); <code>toml</code> becomes a normal dependency of <code>ui-egui</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><code>8ca7aaf3c</code></td>
+<td style="text-align:left">2</td>
+<td style="text-align:left">Theme files in <code>~/.config/mailcraft/themes/*.toml</code> are read at start-up and listed in <strong>Dark theme</strong> (<code>DarkStyle::User(n)</code>, saved as <code>user:&lt;file name&gt;</code>); <code>accents = ...</code> picks the accent rows; fixed the <code>ui.darkStyle</code> error text and a stale comment</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>3892bd763</code></td>
+<td style="text-align:left">3</td>
+<td style="text-align:left"><code>theme/contrast.rs</code>: the contrast rules copied from <code>theme_contrast_tests.rs</code> (a new test fails if they ever differ); each theme is checked in all four accents; a failing theme is still usable, shown as <strong>Name (!)</strong> with the rules it misses on hover, and in <code>mailcraft.log</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><code>043d9b20c</code></td>
+<td style="text-align:left">4</td>
+<td style="text-align:left"><code>accent_title_bar = true</code> in a theme file gives the title bar and tab strip the accent's shade, as Slate has</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Design decisions:</strong> colours only (benandez's rule); themes are data, not code; a theme that misses the contrast rules is flagged, not refused (a project version would probably refuse); High contrast draws a theme as its base is drawn; themes are read once at start-up; and the Flatpak is untouched. 97 theme tests pass.</p>
+<p><strong>How it was tested on screen:</strong> <code>my-slate.toml</code> (a copy of Slate named "My Slate", with a purple ribbon and <code>accent_title_bar = true</code>) shows a teal title bar with a purple ribbon; a deliberately bad <code>too-grey.toml</code> was shown as <strong>Too Grey (!)</strong> and then deleted.</p>
+<p><strong>The file format</strong> is in <code>themes-guide.md</code>.</p>
+<p><strong>Maintaining it:</strong> because the theme code is mostly in new files, a later <code>git pull --rebase</code> clashes only where upstream edits <code>blue.rs</code>, <code>theme.rs</code>, <code>backstage.rs</code>, <code>lib.rs</code> or <code>theme_contrast_tests.rs</code>. If benandez ships his own theme manager, port Slate's colours (<code>slate-colours.md</code>) into it and drop ours.</p>
+</div>
+<hr>
+<h4 id="9-coloured-title-bar-for-every-theme-warm-light-paper-dark-window-frame-2026-12-06">9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame (2026-12-06)<a class="headerlink" href="#9-coloured-title-bar-for-every-theme-warm-light-paper-dark-window-frame-2026-12-06" title="Permanent link">⚓︎</a></h4>
+<div class="admonition desc">
+<p class="admonition-title">9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame <code>2026-12-06</code></p>
+<p>Three further changes on the branch <code>john-theme</code>, all for the native copy only (colours and one window setting; the Flatpak is untouched):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Commit</th>
+<th style="text-align:left">What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>0a88e8dac</code></td>
+<td style="text-align:left"><strong>Coloured title bar as the normal look.</strong> Neutral grey, Blue grey, Slate and theme files get the accent-shaded title bar and tab strip by default. New tick box <strong>Coloured title bar</strong> (File &gt; Options &gt; General, after High contrast; on by default) and command <code>ui.titleBar {"coloured": bool}</code>. <code>accent_title_bar</code> in a theme file now defaults to <code>true</code>. High contrast always has a plain bar.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>5474492bb</code></td>
+<td style="text-align:left"><strong>The same for the Light theme.</strong> The bar is a darker shade of the accent with white words and icons (<code>Tokens::on_bar</code>). Fixed "Search commands" and the greyed-out Undo/Redo, which were dark and faint on the bar: widgets now take the bar's colours (<code>icon_button_in</code>, <code>icon_text_button_in</code>) and disabled items are a step from the bar toward the ink (3:1 or better). Checked in all four accents.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>d0a4c2710</code></td>
+<td style="text-align:left"><strong>Warm paper for Light.</strong> The Light theme's whites and cool greys become a soft warm tone to cut the glare: window <code>#ECE9E1</code>, panes <code>#F5F2EB</code>, ribbon, fields and menus <code>#F9F7F1</code> (borders, hover and pressed greys warmed to match, same order of layers). The page behind a message in Light is the same tone. <strong>Classic Light and High contrast stay white.</strong> The function is <code>Tokens::warm()</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left">(next commit after <code>d0a4c2710</code>)</td>
+<td style="text-align:left"><strong>Dark window frame.</strong> Under the Light theme with the coloured bar on, MailCraft asks the window for a dark frame (<code>Options::sync_window_theme</code> off, <code>SetTheme(Dark)</code> sent for the main window), so the strip with the close button above the bar blends in. Everything else follows the interface as before.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>How it was tested on screen:</strong> the Light theme in Blue, Teal, Violet and Graphite (white words read well on all four), the warm paper with the message list and reading pane, and the dark frame over the teal bar.</p>
+<p><strong>Things to remember</strong></p>
+<ul>
+<li>
+<p><code>~/.local/bin/mailcraft-native</code> is a separate copy: after each build run <code>cp ~/mailcraft/target/release/mailcraft ~/.local/bin/mailcraft-native</code>.</p>
+</li>
+<li>
+<p>Classic Light is left as it was on purpose, for people who want the plain white look.</p>
+</li>
+<li>
+<p>A message with its own white background still shows white on the warm page.</p>
+</li>
+<li>
+<p>The full test suite passed (2937 tests) after the warm paper change.</p>
+</li>
+</ul>
+</div>
+<hr>
+<h3 id="mailcraft-slate-colour-list-with-a-coloured-title-bar">MailCraft "Slate" colour list, with a coloured title bar<a class="headerlink" href="#mailcraft-slate-colour-list-with-a-coloured-title-bar" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">MailCraft "Slate" colour list, with a coloured title bar</p>
+<p>A mid-tone dark theme for MailCraft 0.16.0, written as plain colour data, ready to be turned into a theme file for the theme manager discussed in <code>UCSLabs/mailcraft#1203</code>. Colours only; the classic layout is unchanged.</p>
+<blockquote>
+<p><strong>Status:</strong> everything here is built and tested in the native Slate build, and has been seen on screen (2026-12-04): the greys, the accent rows, the coloured title bar and tab strip, and a Slate High contrast variant (section 4). The title bar values in section 3 are the built ones, in the dark text <code>#F1F4F9</code> (not pure white) at 4.6:1 or better.</p>
+</blockquote>
+</div>
+<h3 id="1-greys-as-built">1. Greys (as built)<a class="headerlink" href="#1-greys-as-built" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">1. Greys <code>as built</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Role</th>
+<th style="text-align:left">Colour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Window, navigation, status bar, tab strip, canvas</td>
+<td style="text-align:left"><code>#252A34</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Folder pane, lane, backstage column</td>
+<td style="text-align:left"><code>#2B313D</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Message list, reading pane, input fields</td>
+<td style="text-align:left"><code>#323846</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Ribbon, menus</td>
+<td style="text-align:left"><code>#3A4151</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Hover</td>
+<td style="text-align:left"><code>#41495B</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Pressed</td>
+<td style="text-align:left"><code>#4D576B</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Border</td>
+<td style="text-align:left"><code>#454E61</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Strong border</td>
+<td style="text-align:left"><code>#647089</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Faint border</td>
+<td style="text-align:left"><code>#3A4252</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Rule, slider/progress track</td>
+<td style="text-align:left"><code>#525C72</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Input border, field edge</td>
+<td style="text-align:left"><code>#939FB4</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Text (dim, group labels)</td>
+<td style="text-align:left"><code>#CBD2DF</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Text (disabled)</td>
+<td style="text-align:left"><code>#9BA4B8</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Selected row</td>
+<td style="text-align:left"><code>#28364F</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Selected row, window not focused</td>
+<td style="text-align:left"><code>#2D3544</code> (edge <code>#7A87A3</code>)</td>
+</tr>
+<tr>
+<td style="text-align:left">Flagged row</td>
+<td style="text-align:left"><code>#49353D</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Outside working hours</td>
+<td style="text-align:left"><code>#2D3340</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Today</td>
+<td style="text-align:left"><code>#243654</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Quiet pill</td>
+<td style="text-align:left"><code>#3C4455</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="2-status-and-icon-colours-as-built">2. Status and icon colours (as built)<a class="headerlink" href="#2-status-and-icon-colours-as-built" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">2. Status and icon colours <code>as built</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Role</th>
+<th style="text-align:left">Colour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Red, icon red</td>
+<td style="text-align:left"><code>#FF9494</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Green, icon green</td>
+<td style="text-align:left"><code>#72D49E</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Orange</td>
+<td style="text-align:left"><code>#F7B267</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Blue</td>
+<td style="text-align:left"><code>#8FB8FF</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Overdue</td>
+<td style="text-align:left"><code>#FFB3B3</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Icon yellow</td>
+<td style="text-align:left"><code>#F2C65A</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Icon purple</td>
+<td style="text-align:left"><code>#C6AEFF</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="3-accents-as-built-plus-the-proposed-title-bar">3. Accents (as built), plus the proposed title bar<a class="headerlink" href="#3-accents-as-built-plus-the-proposed-title-bar" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">3. Accents <code>as built</code>, plus the proposed title bar</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Accent</th>
+<th style="text-align:left">Accent</th>
+<th style="text-align:left">Accent text</th>
+<th style="text-align:left">Text on accent</th>
+<th style="text-align:left">Soft fill</th>
+<th style="text-align:left">Soft text</th>
+<th style="text-align:left">Selection</th>
+<th style="text-align:left">Today</th>
+<th style="text-align:left"><strong>Title bar (built)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Blue</td>
+<td style="text-align:left"><code>#7AB6FF</code></td>
+<td style="text-align:left"><code>#A8D0FF</code></td>
+<td style="text-align:left"><code>#08132B</code></td>
+<td style="text-align:left"><code>#263B63</code></td>
+<td style="text-align:left"><code>#DCEAFF</code></td>
+<td style="text-align:left"><code>#28364F</code></td>
+<td style="text-align:left"><code>#243654</code></td>
+<td style="text-align:left"><code>#4A6F9C</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Teal</td>
+<td style="text-align:left"><code>#52E0CF</code></td>
+<td style="text-align:left"><code>#8CECE0</code></td>
+<td style="text-align:left"><code>#04201D</code></td>
+<td style="text-align:left"><code>#184542</code></td>
+<td style="text-align:left"><code>#D2F8F3</code></td>
+<td style="text-align:left"><code>#1D363A</code></td>
+<td style="text-align:left"><code>#1B3E44</code></td>
+<td style="text-align:left"><code>#2C7970</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Violet</td>
+<td style="text-align:left"><code>#B8A8FF</code></td>
+<td style="text-align:left"><code>#D2C8FF</code></td>
+<td style="text-align:left"><code>#150C3D</code></td>
+<td style="text-align:left"><code>#352C68</code></td>
+<td style="text-align:left"><code>#E6E0FF</code></td>
+<td style="text-align:left"><code>#2D2850</code></td>
+<td style="text-align:left"><code>#312A60</code></td>
+<td style="text-align:left"><code>#70669C</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Graphite</td>
+<td style="text-align:left"><code>#B0BDCE</code></td>
+<td style="text-align:left"><code>#D2DBE6</code></td>
+<td style="text-align:left"><code>#0F1722</code></td>
+<td style="text-align:left"><code>#343F50</code></td>
+<td style="text-align:left"><code>#E6ECF2</code></td>
+<td style="text-align:left"><code>#2B3442</code></td>
+<td style="text-align:left"><code>#2E3848</code></td>
+<td style="text-align:left"><code>#666E77</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Custom</td>
+<td style="text-align:left">worked out from the chosen colour</td>
+<td style="text-align:left"></td>
+<td style="text-align:left"></td>
+<td style="text-align:left"></td>
+<td style="text-align:left"></td>
+<td style="text-align:left"></td>
+<td style="text-align:left"></td>
+<td style="text-align:left">the chosen colour, darkened until white text passes</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="why-the-title-bar-is-not-the-accent-colour-itself">Why the title bar is not the accent colour itself<a class="headerlink" href="#why-the-title-bar-is-not-the-accent-colour-itself" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Why the title bar is not the accent colour itself</p>
+<p>In Slate the accents are light, so they read well as text and buttons on the dark greys, but light text on them fails MailCraft's text rule of 4.5:1 (Teal manages only about 1.6:1). The title bar and tab strip are therefore a darker shade of the accent, found by darkening it step by step until the text on it reaches 4.6:1:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Accent</th>
+<th style="text-align:left">Title bar and tab strip</th>
+<th style="text-align:left">Text <code>#F1F4F9</code> on it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Blue</td>
+<td style="text-align:left"><code>#4A6F9C</code></td>
+<td style="text-align:left">4.71:1</td>
+</tr>
+<tr>
+<td style="text-align:left">Teal</td>
+<td style="text-align:left"><code>#2C7970</code></td>
+<td style="text-align:left">4.67:1</td>
+</tr>
+<tr>
+<td style="text-align:left">Violet</td>
+<td style="text-align:left"><code>#70669C</code></td>
+<td style="text-align:left">4.68:1</td>
+</tr>
+<tr>
+<td style="text-align:left">Graphite</td>
+<td style="text-align:left"><code>#666E77</code></td>
+<td style="text-align:left">4.69:1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="rules-for-the-coloured-title-bar-and-tabs">Rules for the coloured title bar and tabs<a class="headerlink" href="#rules-for-the-coloured-title-bar-and-tabs" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">Rules for the coloured title bar and tabs</p>
+<ul>
+<li>
+<p>On by default in every theme (Neutral grey, Blue grey, Slate, theme files and the Light theme); the <strong>Coloured title bar</strong> tick box in File &gt; Options &gt; General turns it off, and High contrast always has a plain bar.</p>
+</li>
+<li>
+<p>Title bar and tab strip: the accent darkened until the text reads (4.6:1 or better).</p>
+</li>
+<li>
+<p>A custom accent is darkened the same way.</p>
+</li>
+<li>
+<p>An 8 px band of the window colour (<code>#252A34</code>) sits under the strip, so it doesn't run into the panes. This is a layout detail of the native build, not colour data.</p>
+</li>
+</ul>
+</div>
+<h3 id="4-high-contrast">4. High contrast<a class="headerlink" href="#4-high-contrast" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">4. High contrast</p>
+<p>Slate has its own High contrast greys (built, 2026-12-04), a notch deeper than normal Slate, with whiter text and firmer borders. The title bar and strip keep the window colour. It passes all of the contrast tests, including the stricter 7:1 High contrast rule.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Role</th>
+<th style="text-align:left">Colour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Window, navigation, status bar, title bar, tab strip</td>
+<td style="text-align:left"><code>#1C2029</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Folder pane, lane</td>
+<td style="text-align:left"><code>#20252F</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Message list, reading pane, input fields</td>
+<td style="text-align:left"><code>#262B37</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Ribbon, menus</td>
+<td style="text-align:left"><code>#2D3341</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Hover / pressed</td>
+<td style="text-align:left"><code>#3C455A</code> / <code>#535E75</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Border / strong border</td>
+<td style="text-align:left"><code>#BDC7DA</code> / <code>#CDD5E3</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Input border</td>
+<td style="text-align:left"><code>#C6CEDC</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Rule, faint border</td>
+<td style="text-align:left"><code>#7A86A0</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Track</td>
+<td style="text-align:left"><code>#66718A</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Text (dim, group labels) / disabled</td>
+<td style="text-align:left"><code>#E8ECF4</code> / <code>#A9B2C4</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Flagged row</td>
+<td style="text-align:left"><code>#432E35</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Red / overdue</td>
+<td style="text-align:left"><code>#FFA3A3</code> / <code>#FFBABA</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Outside working hours</td>
+<td style="text-align:left"><code>#20252E</code></td>
+</tr>
+</tbody>
+</table>
+<p>Accent rows in High contrast are Blue grey's High contrast rows.</p>
+</div>
+<h3 id="5-checks-any-theme-must-pass-from-theme_contrast_testsrs">5. Checks any theme must pass (from <code>theme_contrast_tests.rs</code>)<a class="headerlink" href="#5-checks-any-theme-must-pass-from-theme_contrast_testsrs" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">5. Checks any theme must pass (from <code>theme_contrast_tests.rs</code>)</p>
+<ul>
+<li>
+<p>Text 4.5:1 against whatever sits behind it.</p>
+</li>
+<li>
+<p>Icons and control outlines 3:1.</p>
+</li>
+<li>
+<p>Disabled controls are exempt.</p>
+</li>
+<li>
+<p>Each accent has its own row, and a custom accent is worked out to pass.</p>
+</li>
+</ul>
+</div>
+<h3 id="6-as-a-theme-file">6. As a theme file<a class="headerlink" href="#6-as-a-theme-file" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title"> 6. As a theme file</p>
+<p>Slate is also written as a theme file, <code>crates/ui-egui/src/theme/themes/slate.toml</code> in the native copy, with <code>accents = "slate"</code> and <code>accent_title_bar = true</code>. Colours that follow others (group labels, the hover shades, the field edge) are worked out, so the file lists fewer colours than the tables above. The format is in <code>themes-guide.md</code>.</p>
+</div>
+<h2 id="mailcraft-theme-files-a-short-guide">MailCraft theme files: a short guide<a class="headerlink" href="#mailcraft-theme-files-a-short-guide" title="Permanent link">⚓︎</a></h2>
+<div class="admonition pied-piper">
+<p>A theme file is a small text file that sets MailCraft's colours. It works in the native build with the theme manager patches (<code>theme-files-step1</code> to <code>step4</code>). Colours only: the layout is unchanged.</p>
+</div>
+<h3 id="1-where-theme-files-go">1. Where theme files go<a class="headerlink" href="#1-where-theme-files-go" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">1. Where theme files go</p>
+<ul>
+<li>
+<p>The folder is <code>~/.config/mailcraft/themes/</code>. Make it with <code>mkdir -p ~/.config/mailcraft/themes</code>.</p>
+</li>
+<li>
+<p>Each file ends in <code>.toml</code>. The file name (without <code>.toml</code>) is what MailCraft saves your choice under, so don't rename a theme you are using.</p>
+</li>
+<li>
+<p><strong>MailCraft reads the folder when it starts.</strong> After editing a file, close MailCraft and start it again.</p>
+</li>
+<li>
+<p>Your themes appear in <strong>File › Options › General › Dark theme</strong>, after Neutral grey, Blue grey and Slate.</p>
+</li>
+<li>
+<p>To test a folder somewhere else, start MailCraft with <code>MAILCRAFT_THEMES=/some/folder</code>.</p>
+</li>
+</ul>
+</div>
+<h3 id="2-the-quickest-start">2. The quickest start<a class="headerlink" href="#2-the-quickest-start" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">2. The quickest start</p>
+<p>Copy Slate and change it:</p>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-118-1"><a href="#__codelineno-118-1" id="__codelineno-118-1" name="__codelineno-118-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.config/mailcraft/themes
+</span><span id="__span-118-2"><a href="#__codelineno-118-2" id="__codelineno-118-2" name="__codelineno-118-2"></a>cp<span class="w"> </span>~/mailcraft/crates/ui-egui/src/theme/themes/slate.toml<span class="w"> </span>~/.config/mailcraft/themes/my-theme.toml
+</span></code></pre></div>
+<p>Change the <code>name</code> line, change a colour or two, restart MailCraft, and pick your theme.</p>
+</div>
+<h3 id="3-the-settings-at-the-top-of-the-file">3. The settings at the top of the file<a class="headerlink" href="#3-the-settings-at-the-top-of-the-file" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">3. The settings at the top of the file</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Setting</th>
+<th style="text-align:left">What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>name = "My Theme"</code></td>
+<td style="text-align:left">The name in the picker. Required.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>base = "blue"</code></td>
+<td style="text-align:left">The palette you start from: <code>"neutral"</code> or <code>"blue"</code> (Blue grey). Any colour you leave out keeps the base's. Default <code>"blue"</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>accents = "slate"</code></td>
+<td style="text-align:left">Which set of accent colours (Blue, Teal, Violet, Graphite) fits your greys: <code>"neutral"</code>, <code>"blue"</code> or <code>"slate"</code>. Left out, it follows <code>base</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>accent_title_bar = false</code></td>
+<td style="text-align:left">The title bar and tab strip are the colours in the file. Left out, this is <code>true</code>: they become a darker shade of the accent, with readable text on them, like Slate. Whatever the file says, the <strong>Coloured title bar</strong> tick box (File &gt; Options &gt; General) turns the coloured bar off for everyone, and High contrast always has a plain bar.</td>
+</tr>
+</tbody>
+</table>
+<p>Anything else at the top of the file is rejected as an unknown setting.</p>
+</div>
+<h3 id="4-the-colours">4. The colours<a class="headerlink" href="#4-the-colours" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">4. The colours</p>
+<p>Under <code>[colours]</code>, one line per colour: <code>name = "#rrggbb"</code>. A name that doesn't exist, or a value that isn't <code>#rrggbb</code>, makes MailCraft skip the file and write the reason to <code>mailcraft.log</code>. Every problem in a file is reported, not only the first.</p>
+<p>The main ones, as Slate uses them:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Colour</th>
+<th style="text-align:left">Where it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>canvas</code>, <code>nav</code>, <code>status_bar</code></td>
+<td style="text-align:left">The window, the left module bar, the status bar; what shows between panes</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>title_bar</code>, <code>tab_strip</code></td>
+<td style="text-align:left">The title bar and the row of ribbon tabs (used only when the bar is plain: <code>accent_title_bar = false</code>, or the tick box off)</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>panel</code>, <code>lane</code>, <code>backstage_column</code></td>
+<td style="text-align:left">The folder pane and similar side panels</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>surface</code>, <code>input</code></td>
+<td style="text-align:left">The message list, the reading pane, input fields</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>ribbon</code>, <code>menu</code></td>
+<td style="text-align:left">The ribbon and menus</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>hover</code>, <code>pressed</code></td>
+<td style="text-align:left">A button under the pointer, and pressed</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>border</code>, <code>border_strong</code>, <code>border_faint</code>, <code>rule</code>, <code>track</code>, <code>input_border</code></td>
+<td style="text-align:left">Outlines, dividing lines, scroll and slider tracks, field edges</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>text</code>, <code>text_dim</code>, <code>text_disabled</code></td>
+<td style="text-align:left">Normal, dimmer and disabled text</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>selection</code>, <code>selection_unfocused</code>, <code>selection_edge_unfocused</code></td>
+<td style="text-align:left">The selected message, with and without focus</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>flagged_row</code>, <code>off_hours</code>, <code>today</code>, <code>pill_quiet</code></td>
+<td style="text-align:left">Flagged messages, calendar shading, small pills</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>red</code>, <code>green</code>, <code>orange</code>, <code>blue</code>, <code>overdue</code></td>
+<td style="text-align:left">Status colours</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>icon_red</code>, <code>icon_yellow</code>, <code>icon_green</code>, <code>icon_purple</code></td>
+<td style="text-align:left">Icon colours</td>
+</tr>
+</tbody>
+</table>
+<p>The full list of names is: title_bar, ribbon, tab_strip, nav, canvas, panel, surface, border, border_strong, text, text_dim, text_disabled, icon, hover, pressed, checked, input, input_border, group_label, status_bar, selection, find_highlight, flagged_row, overdue, off_hours, today, menu, blue, red, green, orange, icon_red, icon_yellow, icon_green, icon_purple, text_selection, selection_unfocused, group_header, selection_edge, selection_edge_unfocused, accent_soft, accent_soft_text, pill_quiet, border_faint, selection_pill, hover_subtle, hover_nav, surface_sunken, focus_ring, rule, track, lane, field_edge, backstage_column, backstage_ink, backstage_mark, band_chosen, band_meeting, ribbon_edge. Not every one has been looked at on screen; try a change and see where it shows.</p>
+<p><strong>Colours that follow others.</strong> If your file sets one of these but not the colour beside it, MailCraft works it out: <code>group_label</code> from <code>text_dim</code>, <code>field_edge</code> from <code>input_border</code>, <code>ribbon_edge</code> from <code>border</code>, <code>hover_subtle</code> and <code>hover_nav</code> from <code>hover</code> and <code>panel</code>, <code>surface_sunken</code> from <code>surface</code>. If your file names the colour itself, yours is used.</p>
+</div>
+<h3 id="5-the-contrast-check-and-the-mark">5. The contrast check and the <code>(!)</code> mark<a class="headerlink" href="#5-the-contrast-check-and-the-mark" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">5. The contrast check and the <code>(!)</code> mark</p>
+<p>When MailCraft starts, each theme is checked against the same contrast rules the built-in themes pass (text 4.5:1 against what is behind it, icons and outlines 3:1, disabled controls exempt), in all four accents.</p>
+<ul>
+<li>
+<p>A theme that passes shows its plain name.</p>
+</li>
+<li>
+<p>A theme that falls short is still listed, as <strong>Name (!)</strong>. Hover over it to see which rules it misses, for example <code>text on ribbon is 3.10, needs 4.5</code>. The full list is in <code>mailcraft.log</code>.</p>
+</li>
+<li>
+<p>You can still use it. The mark is a warning, not a lock.</p>
+</li>
+</ul>
+</div>
+<h3 id="6-high-contrast-and-custom-accents">6. High contrast and custom accents<a class="headerlink" href="#6-high-contrast-and-custom-accents" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">6. High contrast and custom accents</p>
+<ul>
+<li>
+<p><strong>High contrast</strong> ignores a theme's colours and draws the theme as its <code>base</code> is drawn in High contrast (Blue grey's, for <code>"blue"</code>). A file sets the normal colours only.</p>
+</li>
+<li>
+<p><strong>Custom colour</strong> accents are fitted to your theme's greys, the same way as for the built-in themes.</p>
+</li>
+</ul>
+</div>
+<h3 id="7-a-small-example">7. A small example<a class="headerlink" href="#7-a-small-example" title="Permanent link">⚓︎</a></h3>
+<div class="admonition desc">
+<p class="admonition-title">7. A small example</p>
+<div class="language-toml highlight"><pre><span></span><code><span id="__span-119-1"><a href="#__codelineno-119-1" id="__codelineno-119-1" name="__codelineno-119-1"></a><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Plum Slate"</span>
+</span><span id="__span-119-2"><a href="#__codelineno-119-2" id="__codelineno-119-2" name="__codelineno-119-2"></a><span class="n">base</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"blue"</span>
+</span><span id="__span-119-3"><a href="#__codelineno-119-3" id="__codelineno-119-3" name="__codelineno-119-3"></a><span class="n">accents</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"slate"</span>
+</span><span id="__span-119-4"><a href="#__codelineno-119-4" id="__codelineno-119-4" name="__codelineno-119-4"></a>
+</span><span id="__span-119-5"><a href="#__codelineno-119-5" id="__codelineno-119-5" name="__codelineno-119-5"></a><span class="k">[colours]</span>
+</span><span id="__span-119-6"><a href="#__codelineno-119-6" id="__codelineno-119-6" name="__codelineno-119-6"></a><span class="n">canvas</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#252A34"</span>
+</span><span id="__span-119-7"><a href="#__codelineno-119-7" id="__codelineno-119-7" name="__codelineno-119-7"></a><span class="n">ribbon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#4A3F5C"</span>
+</span><span id="__span-119-8"><a href="#__codelineno-119-8" id="__codelineno-119-8" name="__codelineno-119-8"></a><span class="n">menu</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="s2">"#4A3F5C"</span>
+</span></code></pre></div>
+<p>Everything not listed comes from Blue grey, so for a full look start from a copy of <code>slate.toml</code>. (The coloured title bar is on by default; add <code>accent_title_bar = false</code> for a plain one.)</p>
+</div>
+<hr>
+<h3 id="diagrams-setup-materialx-kroki-mermaid">Diagrams Setup (MaterialX + Kroki + Mermaid)<a class="headerlink" href="#diagrams-setup-materialx-kroki-mermaid" title="Permanent link">⚓︎</a></h3>
+<h4 id="1-environment-cli">1. Environment &amp; CLI<a class="headerlink" href="#1-environment-cli" title="Permanent link">⚓︎</a></h4>
+<ul>
+<li><strong>Plugin</strong>: <code>mkdocs-kroki-plugin</code> (<code>uv pip install mkdocs-kroki-plugin</code>)</li>
+<li><strong>Suppress ProperDocs banner when using <code>mkdocs</code> CLI</strong>:</li>
+</ul>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-120-1"><a href="#__codelineno-120-1" id="__codelineno-120-1" name="__codelineno-120-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">DISABLE_MKDOCS_2_WARNING</span><span class="o">=</span><span class="nb">true</span>
+</span></code></pre></div>
+<p>or if you want to make it permanent add the following to your zshrc file.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-121-1"><a href="#__codelineno-121-1" id="__codelineno-121-1" name="__codelineno-121-1"></a>echo 'export DISABLE_MKDOCS_2_WARNING=true' &gt;&gt; ~/.zshrc
+</span></code></pre></div>
+<hr>
+<h4 id="2-mkdocsyml-configuration">2. mkdocs.yml Configuration<a class="headerlink" href="#2-mkdocsyml-configuration" title="Permanent link">⚓︎</a></h4>
+<div class="language-zsh highlight"><pre><span></span><code><span id="__span-122-1"><a href="#__codelineno-122-1" id="__codelineno-122-1" name="__codelineno-122-1"></a>plugins:
+</span><span id="__span-122-2"><a href="#__codelineno-122-2" id="__codelineno-122-2" name="__codelineno-122-2"></a><span class="w">  </span>-<span class="w"> </span>search
+</span><span id="__span-122-3"><a href="#__codelineno-122-3" id="__codelineno-122-3" name="__codelineno-122-3"></a><span class="w">  </span>-<span class="w"> </span>kroki:
+</span><span id="__span-122-4"><a href="#__codelineno-122-4" id="__codelineno-122-4" name="__codelineno-122-4"></a><span class="w">      </span>server_url:<span class="w"> </span>https://kroki.io<span class="w"> </span><span class="c1"># Optional; defaults to public Kroki server</span>
+</span></code></pre></div>
+<hr>
+<h4 id="3-kroki-diagrams-kroki-">3. Kroki Diagrams (kroki-<type>)<a class="headerlink" href="#3-kroki-diagrams-kroki-" title="Permanent link">⚓︎</a></type></h4>
+<p>Use kroki-d2, kroki-plantuml, kroki-c4plantuml, kroki-graphviz, kroki-wireviz, etc. (Note: lini is not yet supported in mkdocs-kroki-plugin v1.8.0.)</p>
+<p>D2 Grid Architecture Example</p>
+<p>• Use style.fill: transparent and 6-digit hex colors (D2 does not accept 8-digit RGBA hex codes).</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/d2/svg/eNqVUtFugjAUfecrGveMQWSokCzZ2_awxESXPZf2op1AyS1KzOK_ry2iIphsL5Tce-7pueeUCwRWCVlEhMu6cFR1zGCciiyLSIW0UCVFKCrHYRlVClREfhxCUCrQf8SizU8zMHpKUwggHMW6g3IHpgSTCQ_ml5JbC15tI-LHJJHIAV2kXOw1cUhO5KTJ1e44yA1e6qfQ4fb8ecBm_-CmeQI4rBzS6Q2VKfHFbOaFffYzVybyYROApYwlHarwmU49_pCKIsq6w3UdXQR0mgz6l8qicpnMJN7gLOPJcfYKUC_-aQ7NZ-OLbHC676gDi8gK8CAY2EQ3KLjh2ueFhvltZUNLbZ5nUuluefM24j-JvQtk4j3U7xhDShGR1-X7Vbl-FdYqnkRkKVW1QTB7qS0t9c3smIlC88ct3AZtB2qJO5P5lz2vI_JAswvcZGnRORV6uw_97ZtmZRH3xWq4dG12TYpNt73wWybqDhY3No7P7nCqtDnBjUwz30jo8beZGoiOb2wteluvl6s-9hdmujiJ?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/d2/svg/eNqVUtFugjAUfecrGveMQWSokCzZ2_awxESXPZf2op1AyS1KzOK_ry2iIphsL5Tce-7pueeUCwRWCVlEhMu6cFR1zGCciiyLSIW0UCVFKCrHYRlVClREfhxCUCrQf8SizU8zMHpKUwggHMW6g3IHpgSTCQ_ml5JbC15tI-LHJJHIAV2kXOw1cUhO5KTJ1e44yA1e6qfQ4fb8ecBm_-CmeQI4rBzS6Q2VKfHFbOaFffYzVybyYROApYwlHarwmU49_pCKIsq6w3UdXQR0mgz6l8qicpnMJN7gLOPJcfYKUC_-aQ7NZ-OLbHC676gDi8gK8CAY2EQ3KLjh2ueFhvltZUNLbZ5nUuluefM24j-JvQtk4j3U7xhDShGR1-X7Vbl-FdYqnkRkKVW1QTB7qS0t9c3smIlC88ct3AZtB2qJO5P5lz2vI_JAswvcZGnRORV6uw_97ZtmZRH3xWq4dG12TYpNt73wWybqDhY3No7P7nCqtDnBjUwz30jo8beZGoiOb2wteluvl6s-9hdmujiJ?"></a></p>
+<hr>
+<h4 id="4-native-materialx-mermaid-light-dark-mode-safe">4. Native MaterialX Mermaid (Light &amp; Dark Mode Safe)<a class="headerlink" href="#4-native-materialx-mermaid-light-dark-mode-safe" title="Permanent link">⚓︎</a></h4>
+<p>• Use native ```mermaid instead of kroki-mermaid so MaterialX dynamically swaps text colors between light and dark themes.<br>
+• Use 8-digit RGBA hex tints (#RRGGBB38, ~22% opacity) instead of rgba(...) (commas break Mermaid's classDef parser) so text remains legible in both modes.</p>
+<pre class="mermaid"><code>flowchart TD
+    users[Users]:::rose --&gt;|HTTPS| api
+
+    subgraph svc [Service]
+        api[API]:::sky --&gt; db[(Postgres)]:::amber
+        api -.-&gt;|jobs| worker([Worker]):::lime
+        worker --&gt; mail[Mail]:::rose
+    end
+
+    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
+    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
+    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
+    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
+    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px</code></pre>
+<hr>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/plantuml/svg/eNpzKC5JLCopzc3hcszJTE5V0LVTcMpPslLwSM3JyVfwTSxJLcpMzIlQ5HJIzUsBKQMAntMQUg==?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/plantuml/svg/eNpzKC5JLCopzc3hcszJTE5V0LVTcMpPslLwSM3JyVfwTSxJLcpMzIlQ5HJIzUsBKQMAntMQUg==?"></a></p>
+<hr>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/plantuml/svg/eNplkcFOwzAQRO_-ilVO9FAXKnGB1Co99dJvQJtmqaza68heWlHUf8eOIuHAbca7zzOWt0kwyqd3Kp0tDxjRQ0Q-Jxpg_Vgd9oOFp_WzapN8OTIKINJRkE-O4Ds7gH2I9hZY0L05e2JPLC_g6ENe8_iu2tVEql-wOaDlZuQffJb6Yum6KC7ZsiCBF-peAztMNAFdlvoY_BA4R43U3PnQk_vDt50ZgyS1q840gAmKf5ekVIWD1uZ_wrQJm42Z9a00LJdm1qOe6fHW6mmVzmAhp85b4r58yg9pR4YH?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/plantuml/svg/eNplkcFOwzAQRO_-ilVO9FAXKnGB1Co99dJvQJtmqaza68heWlHUf8eOIuHAbca7zzOWt0kwyqd3Kp0tDxjRQ0Q-Jxpg_Vgd9oOFp_WzapN8OTIKINJRkE-O4Ds7gH2I9hZY0L05e2JPLC_g6ENe8_iu2tVEql-wOaDlZuQffJb6Yum6KC7ZsiCBF-peAztMNAFdlvoY_BA4R43U3PnQk_vDt50ZgyS1q840gAmKf5ekVIWD1uZ_wrQJm42Z9a00LJdm1qOe6fHW6mmVzmAhp85b4r58yg9pR4YH?"></a></p>
+<hr>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/d2/svg/eNqlkjFvwjAQhXf_CqudQQHSABkqdWuHSkhQdXbsM7iEGJ0DEUL899pOUkhSoFKHJHD2-Xv3_IRC4LnSWUyFLjJi8kMKfanSNKY5ssxsGUKWE8JTZgyYmB4JpagNlL8o9R31H0rL1odHKSGE6KGqmhz1GlwdBgMRTpr1XqFEvorpsKomGgVgD5lQO0uMfPlEysesD3fQEMihhC46GE5CPv4Hmm0SwHtzgxy1Ia4upuNxEN2C15RUbe6ZC1xynnQh0RMbBeIvEIaoiyuU83nTkI2SO5cldZb3uE41tjtK1omQnQG0Zn64j6f4MMU-Rm7d7HlM54B7xcGvL1EJd-Zuk5mS5CtLtrVXEpCW4m5ar0_x2wytOx8E5NZcVq-1b6ti-jJ7qxRU89hoVvaKJKYzbfIlgqlNXrGtlcMPqcos7rLP56rqLDSuXcg-_bfZq_csvexzSanaNkxZD97tuynJW3wWTXvPXtvxB-1yUCaiXK35XzoxzaP81nNe-pWVghnrZNiQ7w4qFXVAdRzcFnvvfe_k62Ixm3f3fgMTeEra?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/d2/svg/eNqlkjFvwjAQhXf_CqudQQHSABkqdWuHSkhQdXbsM7iEGJ0DEUL899pOUkhSoFKHJHD2-Xv3_IRC4LnSWUyFLjJi8kMKfanSNKY5ssxsGUKWE8JTZgyYmB4JpagNlL8o9R31H0rL1odHKSGE6KGqmhz1GlwdBgMRTpr1XqFEvorpsKomGgVgD5lQO0uMfPlEysesD3fQEMihhC46GE5CPv4Hmm0SwHtzgxy1Ia4upuNxEN2C15RUbe6ZC1xynnQh0RMbBeIvEIaoiyuU83nTkI2SO5cldZb3uE41tjtK1omQnQG0Zn64j6f4MMU-Rm7d7HlM54B7xcGvL1EJd-Zuk5mS5CtLtrVXEpCW4m5ar0_x2wytOx8E5NZcVq-1b6ti-jJ7qxRU89hoVvaKJKYzbfIlgqlNXrGtlcMPqcos7rLP56rqLDSuXcg-_bfZq_csvexzSanaNkxZD97tuynJW3wWTXvPXtvxB-1yUCaiXK35XzoxzaP81nNe-pWVghnrZNiQ7w4qFXVAdRzcFnvvfe_k62Ixm3f3fgMTeEra?"></a></p>
+<hr>
+<pre class="mermaid"><code>flowchart TD
+    users[Users]:::rose --&gt;|HTTPS| api
+
+    subgraph svc [Service]
+        api[API]:::sky --&gt; db[(Postgres)]:::amber
+        api -.-&gt;|jobs| worker([Worker]):::lime
+        worker --&gt; mail[Mail]:::rose
+    end
+
+    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
+    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
+    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
+    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
+    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px</code></pre>
 <div class="footnote">
 <hr>
 <ol>
