@@ -98,6 +98,8 @@ validation:
 
 plugins:
   - search
+  - kroki:
+      server_url: https://kroki.io
   - markmap:
       d3_version: ''
       lib_version: ''

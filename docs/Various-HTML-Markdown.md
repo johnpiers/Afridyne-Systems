@@ -2378,3 +2378,786 @@ def bubble_sort(items):
         Q1{Condition A?} --> OutB([🎉 DEPLOY <br/>Live to Prod]) --> OutC([⏳ QUEUE <br/>Wait for Sprint])
         ```
         
+---
+
+### MailCraft `DarkStyle::Slate` Theme Patch & Native Arch Build Summary
+
+### 1. Overview & Goal
+
+!!! desc "1. Overview & Goal"
+
+    Added a mid-tone **Slate** dark-theme variant (`DarkStyle::Slate`) to **MailCraft `v0.16.0`** (`UCSLabs/mailcraft`) on Arch Linux (GNOME Wayland). It sits between the very dark Neutral/Blue greys and the white Light theme (upstream issue `#1203`). It was built natively alongside the existing Flatpak install (`io.github.billsecond.mailcraft`), tested, and a comment offering it was posted on `#1203` (2026-12-02), asking whether a pull request would be welcome.
+    
+    ---
+    
+    **Status (2026-12-06, evening):** the native copy has a working **theme manager** of its own (section 8), built after benandez said #1203 was widening into one, and every theme now has a **coloured title bar** that can be switched off, a **warm paper Light theme** and a **dark window frame** under the Light bar (section 9). **Status (2026-12-04):** benandez replied on #1203 that it is widening into a **theme manager** (themes as data, a coloured title bar and ribbon tabs, mid-tone themes like Slate, chosen in File › Options › Personalise, same contrast checks, colours only). John offered to test it. **No pull request is planned.** Meanwhile the native copy has gone further than the posted version: a coloured title bar, a proper Slate High contrast, and two small layout tweaks (section 7). The Flatpak is untouched.
+    
+
+---
+
+### 2. Step-by-Step Build & Patch Log
+
+### Step 1: Clone Upstream Repository
+
+!!! git "Step 1: Clone Upstream Repository"
+
+    Cloned the official repository locally into `~/mailcraft` without touching the Flatpak install or mailbox data:
+        
+    ```bash
+    git clone https://github.com/UCSLabs/mailcraft
+    cd mailcraft
+    ```
+    
+### Step 2: Implement `DarkStyle::Slate` (`crates/ui-egui/src/theme/blue.rs`)
+
+!!! deep-dive "Step 2: Implement `DarkStyle::Slate`"
+
+    Extended the existing `DarkStyle` enum (File › Options › General › **Dark theme**, `ui.json`, and the `ui.darkStyle` command) with a third `Slate` variant:
+    
+    * `DarkStyle::Slate` (`"slate"` / `"Slate"`) added to `DarkStyle::ALL`.
+    
+    * `Accent::ink_on_slate()`: calibrated Blue, Teal, Violet and Graphite accent rows; Custom accents are fitted to the Slate greys; **High contrast uses Blue grey's rows**.
+    
+    * `Tokens::dark_slate()`: a mid-tone palette, starting from Blue grey and setting every grey it would otherwise inherit:
+    * **Window / Nav / Status Bar:** `#252A34`
+    * **Folder / Backstage Panel:** `#2B313D`
+    * **Reading Pane / Message List:** `#323846`
+    * **Ribbon / Menus:** `#3A4151`
+    * **Hover / Pressed:** `#41495B` / `#4D576B`
+    * **Borders / Strong border / Rules:** `#454E61` / `#647089` / `#525C72`
+    * **Input border:** `#939FB4`
+    * **Dim / Disabled text:** `#CBD2DF` / `#9BA4B8`
+    * **Added in the follow-up fixes:** progress/slider track `#525C72`, faint border `#3A4252`, unfocused selection `#2D3544` with edge `#7A87A3`
+    
+    > **High contrast:** originally Slate fell back to Blue grey's near-black greys. It now has its own High contrast greys (section 7, patch 4).
+    
+
+### Step 3: Wire Into WCAG Contrast Tests (`crates/ui-egui/src/theme_contrast_tests.rs`)
+
+!!! recommendation "Step 3: Wire Into `WCAG` Contrast Tests"
+
+    Added `DarkStyle::Slate` to the preset accents, the custom accent sweep and the high-contrast variants, then ran:
+        
+    ```bash
+    cargo test -p mailcraft-ui-egui theme_contrast_tests
+    ```
+    
+    * **Result:** `test result: ok. 7 passed; 0 failed`.
+    
+### Step 4: Review & Follow-up Fixes (2026-12-02)
+
+!!! desc "Step 4: Review & Follow-up Fixes (2026-12-02)"
+
+    A review of the first patch found, and a second patch (`slate-fixes-code.patch`) fixed:
+    
+    1. Four greys Slate had inherited from Blue grey and left faint on its lighter background (track, faint border, unfocused selection and its edge)  are now set for Slate.
+    
+    2. `dark_slate()` had been inserted between `high_contrast_blue()` and its doc comment; moved so each keeps the right comment.
+    
+    3. `blue.rs` now passes `cargo fmt`; the accent code is tidied; a duplicated `overdue` line is gone.
+    
+    4. The header comment in `blue.rs`, the **Dark theme** tooltip (`backstage.rs`), the `ui.darkStyle` command list (`lib.rs`) and `docs/control-protocol.md` now mention Slate and the High contrast behaviour.
+    
+    5. New test `theme_dark_style_tests::the_slate_style_is_a_lighter_blue_grey`.
+    
+    ---
+    
+    Applying it to the clone:
+        
+    ```bash
+    cd ~/mailcraft
+    git apply --check ~/Downloads/New_MailCraft/mailcraft-slate-fixes/slate-fixes-code.patch
+    git apply ~/Downloads/New_MailCraft/mailcraft-slate-fixes/slate-fixes-code.patch
+    cargo test -p mailcraft-ui-egui theme_
+    ```
+    
+    * **Result:** `61 passed; 0 failed` (includes the new Slate test).
+    
+    A second patch, `slate-fixes-translations.patch` (draft translations of "Slate" and the new tooltip in all 16 languages, marked `#, fuzzy`), did **not** apply: the clone is older than current `main`. It is not needed for English and can be redone after `git pull`.
+    
+### Step 5: Update Rust Toolchain & Compile Native Release Binary
+
+!!! desc "Step 5: Update Rust Toolchain & Compile Native Release Binary"
+
+    The Rust toolchain is Arch's `rust` package, at `1.100.1` (the latest in the repositories as of 2026-12-02; the project needs `>= 1.95`). Check or update it with pacman:
+        
+    ```bash
+    pacman -Q rust
+    sudo pacman -Syu
+    ```
+    
+    Then build and install:
+
+     ```bash
+    cargo build --release -p mailcraft && cp ~/mailcraft/target/release/mailcraft ~/.local/bin/mailcraft-native
+    ```
+    
+    * **Result:** built cleanly (about 3 minutes). Close the native app before copying over it.
+    
+### Step 6: Install Native Binary & Desktop Launcher (Side-by-Side)
+
+!!! desc "Step 6: Install Native Binary & Desktop Launcher `Side-by-Side`"
+
+    Installed separately from the Flatpak so both coexist, with separate data directories (`~/.local/share/mailcraft` vs `~/.var/app/io.github.billsecond.mailcraft/`):
+    
+    * **Binary:** `~/.local/bin/mailcraft-native`
+    
+    * **Desktop Entry:** `~/.local/share/applications/mailcraft-native.desktop` (`MailCraft (Native)`)
+    
+---
+
+### Step 7: Check the Result
+
+!!! desc "Step 7: Check the Result"
+
+    * File › Options › General › **Dark theme** shows **Slate**; mailbox, reading pane and compose window look as intended (screenshot posted on `#1203`).
+    
+    * Copy and paste works in the native build. The Flatpak XWayland override below applies **only** to the Flatpak.
+    
+---
+
+### 3. Related Fix: Copy/Paste in the Flatpak (Wayland)
+
+!!! instruction "3. Related Fix: Copy/Paste in the Flatpak `Wayland`"
+
+    Running the Flatpak through XWayland fixed copy and paste:
+    
+    ```zsh
+    flatpak override --user --nosocket=wayland --socket=x11 --unset-env=WAYLAND_DISPLAY io.github.billsecond.mailcraft
+    ```
+    
+    Check it:
+
+    ```zsh
+    flatpak override --user --show io.github.billsecond.mailcraft
+    ```
+    
+    Undo (clears **all** user overrides for MailCraft):
+
+    ```zsh
+    flatpak override --user --reset io.github.billsecond.mailcraft
+    ```
+    
+    The override survives updates (it is stored separately from the app). Reported on issue `#2048`.
+    
+---
+
+### 4. Archived Artifacts (`/home/johnpc/Downloads/New_MailCraft`)
+
+| File | Description |
+| :--- | :--- |
+| `mailcraft-slate-theme.zip` | The first patch (`mailcraft-slate-theme.patch`) plus the modified `blue.rs` and `theme_contrast_tests.rs`. |
+| `mailcraft-slate-fixes.zip` | Follow-up: `slate-fixes-code.patch` (applied) and `slate-fixes-translations.patch` (needs a newer clone). |
+| `slate-titlebar.zip`, `ribbon-gap.patch`, `strip-gap.patch`, `slate-high-contrast.patch` | The four later patches (section 7). |
+| `slate-colours.md` | Every Slate colour, as data. |
+| `theme-files-step1.patch` to `theme-files-step4.patch` | The theme manager (section 8). |
+| `themes-guide.md` | A short guide to writing a theme file. |
+| `ContrastTestsPassed.txt` | `cargo test -p mailcraft-ui-egui theme_contrast_tests` output: `7 passed; 0 failed`. |
+| `FinalCargoBuild.txt` | `cargo build --release -p mailcraft` log for `v0.16.0`. |
+
+---
+
+### 5. Submitting It: What the Project Requires
+
+!!! desc "5. Submitting It: What the Project Requires"
+
+    From `CONTRIBUTING.md` and `CLA.md`:
+    
+    * **Ask first.** A new feature not already planned needs a yes in the issue before building a pull request. The comment on `#1203` does this.
+    
+    * **Sign the CLA** once, by commenting on the first pull request: `I have read the MailCraft CLA and I agree to it.` You keep your copyright, and it lets UCS Care Group Limited also release MailCraft under other terms. Read `CLA.md` first.
+    
+    * **No AI co-author lines** in commits or pull requests. End commit messages with: `Human-reviewed, AI-assisted, nobody's mailbox harmed.`
+    
+    * **Rebase on current `main`**, add a release-notes fragment (`packaging/release-notes.d/new/<issue>.md`), refresh the translations with `cargo xtask i18n`, and make sure `cargo xtask ci` passes.
+    
+---
+
+### 6. Comment Posted on Issue `#1203` (2026-12-02)
+
+!!! desc "6. Comment Posted on Issue `#1203` `(2026-12-02`"
+
+    ```markdown
+    Following up on my comment above: thanks for considering this. I wanted a softer dark theme for my own use, so I built a mid-tone "Slate" option on 0.16.0 as a third choice under File › Options › General › Dark theme, beside Neutral grey and Blue grey.
+    
+    It works on my machine (native build, Arch Linux, GNOME), and the contrast tests pass.
+    
+    The colours, in case they're useful:
+    
+    - Window, navigation and status bar: `#252A34`
+    - Folder pane: `#2B313D`
+    - Message list and reading pane: `#323846`
+    - Ribbon and menus: `#3A4151`
+    - Borders: `#454E61`
+    
+    A screenshot is attached.
+    
+    Would a pull request for this be welcome? If so, I'd follow your contributing guide and sign the CLA. If you'd rather design this differently, or not add a new style, that's fine too. I'm happy to leave it with you.
+    ```
+    
+    **Next:** wait for the theme manager (updates come by email) and test it. A pull request is only needed if John changes his mind; then: `git pull`, redo the translations patch, add the release-notes fragment, run `cargo xtask ci`.
+    
+---
+
+### 7. Later Work on the Native Copy (2026-12-04)
+
+!!! desc "7. Later Work on the Native Copy `2026-12-04`"
+
+    Four small patches, applied in this order on top of the first two (`cd ~/mailcraft` first; each: `git apply --check <patch> && git apply <patch>`). John's clone has all of them applied.
+    
+    1. **`slate-titlebar.patch`** (in `slate-titlebar.zip`): the title bar and tab strip become a darker shade of the accent, darkened until the text on it reads at 4.6:1 (Blue `#4A6F9C`, Teal `#2C7970`, Violet `#70669C`, Graphite `#666E77`). High contrast keeps the window colour. New test `the_slate_title_bar_is_a_shade_of_the_accent_and_its_text_reads`.
+    
+    2. **`ribbon-gap.patch`** (`ribbon.rs`, one line): the main window's ribbon had no gap on its left but 8 px on its right and bottom; now `band(..., 8)`, like the composer window. Layout, so native copy only.
+    
+    3. **`strip-gap.patch`** (`ribbon.rs`, 8 lines): an 8 px band of the window colour under the coloured strip, so it doesn't run into the folder pane and list. Added only when the strip differs from the window colour, so other themes are unchanged. Layout, native copy only.
+    
+    4. **`slate-high-contrast.patch`** (`blue.rs`, tests): `high_contrast_slate()` gives Slate its own High contrast greys (colours in `slate colours.md`, section 4); brighter reds to keep 7:1 on the lighter greys. Test updated: Slate High contrast is lighter than Blue grey's and shares its accent rows. **62 theme tests pass.**
+    
+    Rebuild and install after any patch (close MailCraft (Native) first):
+    
+    ```bash
+    cd ~/mailcraft && cargo build --release -p mailcraft && cp target/release/mailcraft ~/.local/bin/mailcraft-native
+    ```
+    
+    Check it under File › Options › General: **Dark theme** Slate, **High contrast** on or off, and the four accents. All four accents look right in both modes (seen on screen).
+    
+    **Colour list:** `slate-colours.md` has every colour, ready for the theme manager. Offer it to benandez only if John wants.
+    
+    **Still open:**
+    
+    * `git pull`: the work is now committed on the branch `john-theme`, so use `git pull --rebase` from there, and expect clashes in the theme files (section 8). Warn before pulling.
+    
+    * The translations patch (`slate-fixes-translations.patch`) needs a newer clone; redo it after a pull.
+    
+    * Test the theme manager when benandez has a build.
+    
+---
+
+### 8. The Theme Manager in the Native Copy (2026-12-05 to 06)
+
+!!! desc "8. The Theme Manager in the Native Copy `2026-12-05 to 06`"
+
+    John decided to build a theme manager for his native copy only, in four steps (he can use it now and does not depend on UCSLabs). Everything is committed on the branch `john-theme` in `~/mailcraft`, on top of `main` (`d914177fb`):
+        
+    | Commit | Step | What it adds |
+    | :--- | :--- | :--- |
+    | `c3c9b0875` | (before) | Slate, coloured title bar, ribbon gaps, Slate High contrast |
+    | `a816e17cd` | 1 | `theme/user_theme.rs`: a TOML theme format and loader; `theme/themes/slate.toml` is Slate as a file (a test proves it equals the built-in palette); `toml` becomes a normal dependency of `ui-egui` |
+    | `8ca7aaf3c` | 2 | Theme files in `~/.config/mailcraft/themes/*.toml` are read at start-up and listed in **Dark theme** (`DarkStyle::User(n)`, saved as `user:<file name>`); `accents = ...` picks the accent rows; fixed the `ui.darkStyle` error text and a stale comment |
+    | `3892bd763` | 3 | `theme/contrast.rs`: the contrast rules copied from `theme_contrast_tests.rs` (a new test fails if they ever differ); each theme is checked in all four accents; a failing theme is still usable, shown as **Name (!)** with the rules it misses on hover, and in `mailcraft.log` |
+    | `043d9b20c` | 4 | `accent_title_bar = true` in a theme file gives the title bar and tab strip the accent's shade, as Slate has |
+    
+    **Design decisions:** colours only (benandez's rule); themes are data, not code; a theme that misses the contrast rules is flagged, not refused (a project version would probably refuse); High contrast draws a theme as its base is drawn; themes are read once at start-up; and the Flatpak is untouched. 97 theme tests pass.
+    
+    **How it was tested on screen:** `my-slate.toml` (a copy of Slate named "My Slate", with a purple ribbon and `accent_title_bar = true`) shows a teal title bar with a purple ribbon; a deliberately bad `too-grey.toml` was shown as **Too Grey (!)** and then deleted.
+    
+    **The file format** is in `themes-guide.md`.
+    
+    **Maintaining it:** because the theme code is mostly in new files, a later `git pull --rebase` clashes only where upstream edits `blue.rs`, `theme.rs`, `backstage.rs`, `lib.rs` or `theme_contrast_tests.rs`. If benandez ships his own theme manager, port Slate's colours (`slate-colours.md`) into it and drop ours.
+    
+---
+
+#### 9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame (2026-12-06)
+
+!!! desc "9. Coloured Title Bar for Every Theme, Warm Light Paper, Dark Window Frame `2026-12-06`"
+
+    Three further changes on the branch `john-theme`, all for the native copy only (colours and one window setting; the Flatpak is untouched):
+    
+    | Commit | What it does |
+    | :--- | :--- |
+    | `0a88e8dac` | **Coloured title bar as the normal look.** Neutral grey, Blue grey, Slate and theme files get the accent-shaded title bar and tab strip by default. New tick box **Coloured title bar** (File > Options > General, after High contrast; on by default) and command `ui.titleBar {"coloured": bool}`. `accent_title_bar` in a theme file now defaults to `true`. High contrast always has a plain bar. |
+    | `5474492bb` | **The same for the Light theme.** The bar is a darker shade of the accent with white words and icons (`Tokens::on_bar`). Fixed "Search commands" and the greyed-out Undo/Redo, which were dark and faint on the bar: widgets now take the bar's colours (`icon_button_in`, `icon_text_button_in`) and disabled items are a step from the bar toward the ink (3:1 or better). Checked in all four accents. |
+    | `d0a4c2710` | **Warm paper for Light.** The Light theme's whites and cool greys become a soft warm tone to cut the glare: window `#ECE9E1`, panes `#F5F2EB`, ribbon, fields and menus `#F9F7F1` (borders, hover and pressed greys warmed to match, same order of layers). The page behind a message in Light is the same tone. **Classic Light and High contrast stay white.** The function is `Tokens::warm()`. |
+    | (next commit after `d0a4c2710`) | **Dark window frame.** Under the Light theme with the coloured bar on, MailCraft asks the window for a dark frame (`Options::sync_window_theme` off, `SetTheme(Dark)` sent for the main window), so the strip with the close button above the bar blends in. Everything else follows the interface as before. |
+    
+    **How it was tested on screen:** the Light theme in Blue, Teal, Violet and Graphite (white words read well on all four), the warm paper with the message list and reading pane, and the dark frame over the teal bar.
+    
+    **Things to remember**
+    
+    * `~/.local/bin/mailcraft-native` is a separate copy: after each build run `cp ~/mailcraft/target/release/mailcraft ~/.local/bin/mailcraft-native`.
+    
+    * Classic Light is left as it was on purpose, for people who want the plain white look.
+    
+    * A message with its own white background still shows white on the warm page.
+    
+    * The full test suite passed (2937 tests) after the warm paper change.
+    
+---
+
+### MailCraft "Slate" colour list, with a coloured title bar
+
+!!! desc "MailCraft "Slate" colour list, with a coloured title bar"
+
+    A mid-tone dark theme for MailCraft 0.16.0, written as plain colour data, ready to be turned into a theme file for the theme manager discussed in `UCSLabs/mailcraft#1203`. Colours only; the classic layout is unchanged.
+    
+    > **Status:** everything here is built and tested in the native Slate build, and has been seen on screen (2026-12-04): the greys, the accent rows, the coloured title bar and tab strip, and a Slate High contrast variant (section 4). The title bar values in section 3 are the built ones, in the dark text `#F1F4F9` (not pure white) at 4.6:1 or better.
+    
+### 1. Greys (as built)
+
+!!! desc "1. Greys `as built`"
+
+    | Role | Colour |
+    | :--- | :--- |
+    | Window, navigation, status bar, tab strip, canvas | `#252A34` |
+    | Folder pane, lane, backstage column | `#2B313D` |
+    | Message list, reading pane, input fields | `#323846` |
+    | Ribbon, menus | `#3A4151` |
+    | Hover | `#41495B` |
+    | Pressed | `#4D576B` |
+    | Border | `#454E61` |
+    | Strong border | `#647089` |
+    | Faint border | `#3A4252` |
+    | Rule, slider/progress track | `#525C72` |
+    | Input border, field edge | `#939FB4` |
+    | Text (dim, group labels) | `#CBD2DF` |
+    | Text (disabled) | `#9BA4B8` |
+    | Selected row | `#28364F` |
+    | Selected row, window not focused | `#2D3544` (edge `#7A87A3`) |
+    | Flagged row | `#49353D` |
+    | Outside working hours | `#2D3340` |
+    | Today | `#243654` |
+    | Quiet pill | `#3C4455` |
+    
+### 2. Status and icon colours (as built)
+
+!!! desc "2. Status and icon colours `as built`"
+
+    | Role | Colour |
+    | :--- | :--- |
+    | Red, icon red | `#FF9494` |
+    | Green, icon green | `#72D49E` |
+    | Orange | `#F7B267` |
+    | Blue | `#8FB8FF` |
+    | Overdue | `#FFB3B3` |
+    | Icon yellow | `#F2C65A` |
+    | Icon purple | `#C6AEFF` |
+    
+### 3. Accents (as built), plus the proposed title bar
+
+!!! desc "3. Accents `as built`, plus the proposed title bar"
+
+    | Accent | Accent | Accent text | Text on accent | Soft fill | Soft text | Selection | Today | **Title bar (built)** |
+    | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Blue | `#7AB6FF` | `#A8D0FF` | `#08132B` | `#263B63` | `#DCEAFF` | `#28364F` | `#243654` | `#4A6F9C` |
+    | Teal | `#52E0CF` | `#8CECE0` | `#04201D` | `#184542` | `#D2F8F3` | `#1D363A` | `#1B3E44` | `#2C7970` |
+    | Violet | `#B8A8FF` | `#D2C8FF` | `#150C3D` | `#352C68` | `#E6E0FF` | `#2D2850` | `#312A60` | `#70669C` |
+    | Graphite | `#B0BDCE` | `#D2DBE6` | `#0F1722` | `#343F50` | `#E6ECF2` | `#2B3442` | `#2E3848` | `#666E77` |
+    | Custom | worked out from the chosen colour | | | | | | | the chosen colour, darkened until white text passes |
+    
+### Why the title bar is not the accent colour itself
+
+!!! desc "Why the title bar is not the accent colour itself"
+
+    In Slate the accents are light, so they read well as text and buttons on the dark greys, but light text on them fails MailCraft's text rule of 4.5:1 (Teal manages only about 1.6:1). The title bar and tab strip are therefore a darker shade of the accent, found by darkening it step by step until the text on it reaches 4.6:1:
+    
+    | Accent | Title bar and tab strip | Text `#F1F4F9` on it |
+    | :--- | :--- | :--- |
+    | Blue | `#4A6F9C` | 4.71:1 |
+    | Teal | `#2C7970` | 4.67:1 |
+    | Violet | `#70669C` | 4.68:1 |
+    | Graphite | `#666E77` | 4.69:1 |
+    
+### Rules for the coloured title bar and tabs
+
+!!! desc "Rules for the coloured title bar and tabs"
+
+    * On by default in every theme (Neutral grey, Blue grey, Slate, theme files and the Light theme); the **Coloured title bar** tick box in File > Options > General turns it off, and High contrast always has a plain bar.
+    
+    * Title bar and tab strip: the accent darkened until the text reads (4.6:1 or better).
+    
+    * A custom accent is darkened the same way.
+    
+    * An 8 px band of the window colour (`#252A34`) sits under the strip, so it doesn't run into the panes. This is a layout detail of the native build, not colour data.
+    
+### 4. High contrast
+
+!!! desc "4. High contrast"
+
+    Slate has its own High contrast greys (built, 2026-12-04), a notch deeper than normal Slate, with whiter text and firmer borders. The title bar and strip keep the window colour. It passes all of the contrast tests, including the stricter 7:1 High contrast rule.
+    
+    | Role | Colour |
+    | :--- | :--- |
+    | Window, navigation, status bar, title bar, tab strip | `#1C2029` |
+    | Folder pane, lane | `#20252F` |
+    | Message list, reading pane, input fields | `#262B37` |
+    | Ribbon, menus | `#2D3341` |
+    | Hover / pressed | `#3C455A` / `#535E75` |
+    | Border / strong border | `#BDC7DA` / `#CDD5E3` |
+    | Input border | `#C6CEDC` |
+    | Rule, faint border | `#7A86A0` |
+    | Track | `#66718A` |
+    | Text (dim, group labels) / disabled | `#E8ECF4` / `#A9B2C4` |
+    | Flagged row | `#432E35` |
+    | Red / overdue | `#FFA3A3` / `#FFBABA` |
+    | Outside working hours | `#20252E` |
+    
+    Accent rows in High contrast are Blue grey's High contrast rows.
+    
+### 5. Checks any theme must pass (from `theme_contrast_tests.rs`)
+
+!!! desc "5. Checks any theme must pass (from `theme_contrast_tests.rs`)"
+
+    * Text 4.5:1 against whatever sits behind it.
+    
+    * Icons and control outlines 3:1.
+    
+    * Disabled controls are exempt.
+    
+    * Each accent has its own row, and a custom accent is worked out to pass.
+    
+### 6. As a theme file
+
+!!! desc " 6. As a theme file"
+
+    Slate is also written as a theme file, `crates/ui-egui/src/theme/themes/slate.toml` in the native copy, with `accents = "slate"` and `accent_title_bar = true`. Colours that follow others (group labels, the hover shades, the field edge) are worked out, so the file lists fewer colours than the tables above. The format is in `themes-guide.md`.
+    
+## MailCraft theme files: a short guide
+
+!!! pied-piper ""
+    A theme file is a small text file that sets MailCraft's colours. It works in the native build with the theme manager patches (`theme-files-step1` to `step4`). Colours only: the layout is unchanged.
+    
+### 1. Where theme files go
+
+!!! desc "1. Where theme files go"
+
+    * The folder is `~/.config/mailcraft/themes/`. Make it with `mkdir -p ~/.config/mailcraft/themes`.
+    
+    * Each file ends in `.toml`. The file name (without `.toml`) is what MailCraft saves your choice under, so don't rename a theme you are using.
+    
+    * **MailCraft reads the folder when it starts.** After editing a file, close MailCraft and start it again.
+    
+    * Your themes appear in **File › Options › General › Dark theme**, after Neutral grey, Blue grey and Slate.
+    
+    * To test a folder somewhere else, start MailCraft with `MAILCRAFT_THEMES=/some/folder`.
+    
+### 2. The quickest start
+
+!!! desc "2. The quickest start"
+
+    Copy Slate and change it:
+    
+    ```zsh
+    mkdir -p ~/.config/mailcraft/themes
+    cp ~/mailcraft/crates/ui-egui/src/theme/themes/slate.toml ~/.config/mailcraft/themes/my-theme.toml
+    ```
+    
+    Change the `name` line, change a colour or two, restart MailCraft, and pick your theme.
+    
+### 3. The settings at the top of the file
+
+!!! desc "3. The settings at the top of the file"
+
+    | Setting | What it does |
+    | :--- | :--- |
+    | `name = "My Theme"` | The name in the picker. Required. |
+    | `base = "blue"` | The palette you start from: `"neutral"` or `"blue"` (Blue grey). Any colour you leave out keeps the base's. Default `"blue"`. |
+    | `accents = "slate"` | Which set of accent colours (Blue, Teal, Violet, Graphite) fits your greys: `"neutral"`, `"blue"` or `"slate"`. Left out, it follows `base`. |
+    | `accent_title_bar = false` | The title bar and tab strip are the colours in the file. Left out, this is `true`: they become a darker shade of the accent, with readable text on them, like Slate. Whatever the file says, the **Coloured title bar** tick box (File > Options > General) turns the coloured bar off for everyone, and High contrast always has a plain bar. |
+    
+    Anything else at the top of the file is rejected as an unknown setting.
+    
+### 4. The colours
+
+!!! desc "4. The colours"
+
+    Under `[colours]`, one line per colour: `name = "#rrggbb"`. A name that doesn't exist, or a value that isn't `#rrggbb`, makes MailCraft skip the file and write the reason to `mailcraft.log`. Every problem in a file is reported, not only the first.
+    
+    The main ones, as Slate uses them:
+    
+    | Colour | Where it shows |
+    | :--- | :--- |
+    | `canvas`, `nav`, `status_bar` | The window, the left module bar, the status bar; what shows between panes |
+    | `title_bar`, `tab_strip` | The title bar and the row of ribbon tabs (used only when the bar is plain: `accent_title_bar = false`, or the tick box off) |
+    | `panel`, `lane`, `backstage_column` | The folder pane and similar side panels |
+    | `surface`, `input` | The message list, the reading pane, input fields |
+    | `ribbon`, `menu` | The ribbon and menus |
+    | `hover`, `pressed` | A button under the pointer, and pressed |
+    | `border`, `border_strong`, `border_faint`, `rule`, `track`, `input_border` | Outlines, dividing lines, scroll and slider tracks, field edges |
+    | `text`, `text_dim`, `text_disabled` | Normal, dimmer and disabled text |
+    | `selection`, `selection_unfocused`, `selection_edge_unfocused` | The selected message, with and without focus |
+    | `flagged_row`, `off_hours`, `today`, `pill_quiet` | Flagged messages, calendar shading, small pills |
+    | `red`, `green`, `orange`, `blue`, `overdue` | Status colours |
+    | `icon_red`, `icon_yellow`, `icon_green`, `icon_purple` | Icon colours |
+    
+    The full list of names is: title_bar, ribbon, tab_strip, nav, canvas, panel, surface, border, border_strong, text, text_dim, text_disabled, icon, hover, pressed, checked, input, input_border, group_label, status_bar, selection, find_highlight, flagged_row, overdue, off_hours, today, menu, blue, red, green, orange, icon_red, icon_yellow, icon_green, icon_purple, text_selection, selection_unfocused, group_header, selection_edge, selection_edge_unfocused, accent_soft, accent_soft_text, pill_quiet, border_faint, selection_pill, hover_subtle, hover_nav, surface_sunken, focus_ring, rule, track, lane, field_edge, backstage_column, backstage_ink, backstage_mark, band_chosen, band_meeting, ribbon_edge. Not every one has been looked at on screen; try a change and see where it shows.
+    
+    **Colours that follow others.** If your file sets one of these but not the colour beside it, MailCraft works it out: `group_label` from `text_dim`, `field_edge` from `input_border`, `ribbon_edge` from `border`, `hover_subtle` and `hover_nav` from `hover` and `panel`, `surface_sunken` from `surface`. If your file names the colour itself, yours is used.
+    
+### 5. The contrast check and the `(!)` mark
+
+!!! desc "5. The contrast check and the `(!)` mark"
+
+    When MailCraft starts, each theme is checked against the same contrast rules the built-in themes pass (text 4.5:1 against what is behind it, icons and outlines 3:1, disabled controls exempt), in all four accents.
+    
+    * A theme that passes shows its plain name.
+    
+    * A theme that falls short is still listed, as **Name (!)**. Hover over it to see which rules it misses, for example `text on ribbon is 3.10, needs 4.5`. The full list is in `mailcraft.log`.
+    
+    * You can still use it. The mark is a warning, not a lock.
+    
+### 6. High contrast and custom accents
+
+!!! desc "6. High contrast and custom accents"
+
+    * **High contrast** ignores a theme's colours and draws the theme as its `base` is drawn in High contrast (Blue grey's, for `"blue"`). A file sets the normal colours only.
+    
+    * **Custom colour** accents are fitted to your theme's greys, the same way as for the built-in themes.
+    
+### 7. A small example
+
+!!! desc "7. A small example"
+
+    ```toml
+    name = "Plum Slate"
+    base = "blue"
+    accents = "slate"
+    
+    [colours]
+    canvas = "#252A34"
+    ribbon = "#4A3F5C"
+    menu   = "#4A3F5C"
+    ```
+    
+    Everything not listed comes from Blue grey, so for a full look start from a copy of `slate.toml`. (The coloured title bar is on by default; add `accent_title_bar = false` for a plain one.)
+    
+---
+    
+### Diagrams Setup (MaterialX + Kroki + Mermaid)
+
+#### 1. Environment & CLI
+
+- **Plugin**: `mkdocs-kroki-plugin` (`uv pip install mkdocs-kroki-plugin`)
+- **Suppress ProperDocs banner when using `mkdocs` CLI**:
+  
+```zsh
+export DISABLE_MKDOCS_2_WARNING=true
+```
+
+or if you want to make it permanent add the following to your zshrc file.
+
+```zsn
+echo 'export DISABLE_MKDOCS_2_WARNING=true' >> ~/.zshrc
+```
+
+---
+
+#### 2. mkdocs.yml Configuration
+
+```zsh
+plugins:
+  - search
+  - kroki:
+      server_url: https://kroki.io # Optional; defaults to public Kroki server
+```
+
+---
+
+#### 3. Kroki Diagrams (kroki-<type>)
+
+Use kroki-d2, kroki-plantuml, kroki-c4plantuml, kroki-graphviz, kroki-wireviz, etc. (Note: lini is not yet supported in mkdocs-kroki-plugin v1.8.0.)
+
+D2 Grid Architecture Example
+
+• Use style.fill: transparent and 6-digit hex colors (D2 does not accept 8-digit RGBA hex codes).
+
+```kroki-d2
+direction: down
+style.fill: transparent
+
+classes: {
+  rose: { style: { fill: "#ffe4e6"; stroke: "#e11d48"; stroke-width: 2; border-radius: 6 } }
+  sky: { style: { fill: "#e0f2fe"; stroke: "#0284c7"; stroke-width: 2; border-radius: 6 } }
+  amber: { style: { fill: "#fef3c7"; stroke: "#d97706"; stroke-width: 2 } }
+  lime: { style: { fill: "#ecfccb"; stroke: "#65a30d"; stroke-width: 2 } }
+  arrow: { style: { stroke: "#94a3b8"; stroke-width: 2; font-color: "#94a3b8" } }
+}
+
+users: Users { class: rose }
+
+svc: Service {
+  grid-columns: 2
+  grid-gap: 60
+  style: { fill: transparent; stroke: "#94a3b8"; stroke-width: 2; border-radius: 10; font-color: "#94a3b8" }
+
+  api: API { class: sky }
+  db: Postgres { shape: cylinder; class: amber }
+  worker: Worker { shape: oval; class: lime }
+  mail: Mail { class: rose }
+
+  api -> db: { class: arrow }
+  api -> worker: jobs { class: arrow; style.stroke-dash: 4 }
+  worker -> mail: { class: arrow }
+}
+
+users -> svc.api: HTTPS { class: arrow }
+```
+
+---
+
+#### 4. Native MaterialX Mermaid (Light & Dark Mode Safe)
+
+• Use native ```mermaid instead of kroki-mermaid so MaterialX dynamically swaps text colors between light and dark themes.
+• Use 8-digit RGBA hex tints (#RRGGBB38, ~22% opacity) instead of rgba(...) (commas break Mermaid's classDef parser) so text remains legible in both modes.
+
+
+```mermaid
+flowchart TD
+    users[Users]:::rose -->|HTTPS| api
+
+    subgraph svc [Service]
+        api[API]:::sky --> db[(Postgres)]:::amber
+        api -.->|jobs| worker([Worker]):::lime
+        worker --> mail[Mail]:::rose
+    end
+
+    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
+    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
+    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
+    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
+    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px
+```
+
+---
+
+```kroki-plantuml
+@startuml
+Alice -> Bob: Hello MaterialX!
+@enduml
+```
+
+---
+
+```kroki-plantuml
+@startuml
+skinparam ranksep 20
+skinparam dpi 125
+<style>
+  rectangle {
+    HorizontalAlignment: left;
+  }
+</style>
+
+rectangle "Main" {
+  (main.view)
+  (singleton)
+}
+rectangle "Base" {
+  (base.component)
+  (component)
+  (model)
+}
+rectangle "<b>main.ts</b>" as main_ts
+
+(component) ..> (base.component)
+main_ts ==> (main.view)
+(main.view) --> (component)
+(main.view) ...> (singleton)
+(singleton) ---> (model)
+@enduml
+```
+
+---
+
+```kroki-d2
+direction: down
+style.fill: transparent
+
+classes: {
+  rose: {
+    style: {
+      fill: "#ffe4e6"
+      stroke: "#e11d48"
+      stroke-width: 2
+      border-radius: 6
+    }
+  }
+  sky: {
+    style: {
+      fill: "#e0f2fe"
+      stroke: "#0284c7"
+      stroke-width: 2
+      border-radius: 6
+    }
+  }
+  amber: {
+    style: {
+      fill: "#fef3c7"
+      stroke: "#d97706"
+      stroke-width: 2
+    }
+  }
+  lime: {
+    style: {
+      fill: "#ecfccb"
+      stroke: "#65a30d"
+      stroke-width: 2
+    }
+  }
+  arrow: {
+    style: {
+      stroke: "#94a3b8"
+      stroke-width: 2
+      font-color: "#94a3b8"
+    }
+  }
+}
+
+users: Users {
+  class: rose
+}
+
+svc: Service {
+  grid-columns: 2
+  grid-gap: 60
+  style: {
+    fill: transparent
+    stroke: "#94a3b8"
+    stroke-width: 2
+    border-radius: 10
+    font-color: "#94a3b8"
+  }
+
+  api: API {
+    class: sky
+  }
+  db: Postgres {
+    shape: cylinder
+    class: amber
+  }
+  worker: Worker {
+    shape: oval
+    class: lime
+  }
+  mail: Mail {
+    class: rose
+  }
+
+  api -> db: { class: arrow }
+  api -> worker: jobs {
+    class: arrow
+    style.stroke-dash: 4
+  }
+  worker -> mail: { class: arrow }
+}
+
+users -> svc.api: HTTPS { class: arrow }
+```
+
+---
+
+```mermaid
+flowchart TD
+    users[Users]:::rose -->|HTTPS| api
+
+    subgraph svc [Service]
+        api[API]:::sky --> db[(Postgres)]:::amber
+        api -.->|jobs| worker([Worker]):::lime
+        worker --> mail[Mail]:::rose
+    end
+
+    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
+    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
+    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
+    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
+    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px
+```
