@@ -20,6 +20,7 @@ mkdocs-minify-plugin
 pillow
 cairosvg
 mkdocs-caption
+mkdocs-kroki-plugin
 mkdocs-drawio==1.16.3
 mkdocs-markmap==2.5.2
 
