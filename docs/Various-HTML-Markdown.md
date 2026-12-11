@@ -3058,106 +3058,625 @@ main_ts ==> (main.view)
 
 ---
 
-```kroki-d2
-direction: down
-style.fill: transparent
 
-classes: {
-  rose: {
-    style: {
-      fill: "#ffe4e6"
-      stroke: "#e11d48"
-      stroke-width: 2
-      border-radius: 6
-    }
-  }
-  sky: {
-    style: {
-      fill: "#e0f2fe"
-      stroke: "#0284c7"
-      stroke-width: 2
-      border-radius: 6
-    }
-  }
-  amber: {
-    style: {
-      fill: "#fef3c7"
-      stroke: "#d97706"
-      stroke-width: 2
-    }
-  }
-  lime: {
-    style: {
-      fill: "#ecfccb"
-      stroke: "#65a30d"
-      stroke-width: 2
-    }
-  }
-  arrow: {
-    style: {
-      stroke: "#94a3b8"
-      stroke-width: 2
-      font-color: "#94a3b8"
-    }
-  }
+### 1. C4 Container Diagram (kroki-c4plantuml)
+
+Ideal for system architecture overviews without manually laying out boxes. Using UpdateElementStyle keeps the cards readable in both light and dark modes:
+
+```kroki-c4plantuml
+@startuml
+!include <C4/C4_Container>
+
+skinparam backgroundColor transparent
+skinparam DefaultFontColor #94a3b8
+skinparam ArrowColor #94a3b8
+
+Person(user, "User", "Browser / CLI client")
+System_Boundary(sys, "Afridyne Platform") {
+    Container(api, "API Gateway", "Rust / Axum", "Handles HTTPS requests")
+    ContainerDb(db, "Database", "PostgreSQL", "Stores state & logs")
+    Container(worker, "Background Worker", "Python", "Processes async jobs")
 }
 
-users: Users {
-  class: rose
+Rel(user, api, "Uses", "HTTPS")
+Rel(api, db, "Reads/Writes", "SQL")
+Rel(api, worker, "Queues jobs", "Redis")
+@enduml
+```
+
+### 2. GraphViz Directed Graph (kroki-graphviz)
+
+Best for dependency trees, state machines, and network topologies where automatic edge routing matters. Setting bgcolor="transparent" and #94a3b8 edges ensures clean contrast in both modes:
+
+```kroki-graphviz
+digraph G {
+  bgcolor="transparent";
+  rankdir=LR;
+  node [shape=box, style="rounded,filled", fontname="sans-serif", fontsize=11, penwidth=2];
+  edge [color="#94a3b8", fontcolor="#94a3b8", fontsize=10, penwidth=1.5];
+
+  src [label="Markdown Docs", fillcolor="#e0f2fe", color="#0284c7"];
+  mkdocs [label="MaterialX Build", fillcolor="#fef3c7", color="#d97706"];
+  kroki [label="Kroki Server", fillcolor="#ffe4e6", color="#e11d48"];
+  site [label="Static HTML/SVG", fillcolor="#ecfccb", color="#65a30d"];
+
+  src -> mkdocs [label="parse"];
+  mkdocs -> kroki [label="render diagrams", style=dashed];
+  kroki -> mkdocs [label="SVG"];
+  mkdocs -> site [label="deploy"];
+}
+```
+
+### 3. WireViz Pinout & Cable Diagram (kroki-wireviz)
+
+Great for hardware, microcontroller, or audio/electronics documentation—it generates a full pinout table and color-coded wiring harness from YAML:
+
+```kroki-wireviz
+connectors:
+  X1:
+    type: Molex KK 254
+    subtype: female
+    pins: [1, 2, 3, 4]
+    pinlabels: [VCC, GND, TX, RX]
+  X2:
+    type: USB-TTL Header
+    subtype: female
+    pins: [1, 2, 3, 4]
+    pinlabels: [5V, GND, RX, TX]
+
+cables:
+  W1:
+    gauge: 0.25 mm2
+    length: 0.3
+    color_code: DIN
+    wirecount: 4
+    shield: true
+
+connections:
+  -
+    - X1: [1-4]
+    - W1: [1-4]
+    - X2: [1-4]
+  -
+    - X1: 2
+    - W1: s
+```
+
+!!! recommendation "Bytefield"
+
+    Here are Bytefield (kroki-bytefield) and PlantUML Timing (kroki-plantuml)—two formats that are notoriously painful to draw in Mermaid or D2, but effortless in Kroki.
+    
+### 4. Bytefield Bit-Layout Diagram (kroki-bytefield) `css`
+
+Ideal for documenting network packet headers, binary file formats, I2C/SPI registers, or memory frames. Each row maps bit offsets cleanly using Clojure-style syntax:
+
+!!! recommendation "TCP Header Bit Layout (`kroki-bytefield`)"
+    ```kroki-bytefield
+    (def box-width 48)
+    (defattrs :bg-sky {:fill "#e0f2fe"})
+    (defattrs :bg-amber {:fill "#fef3c7"})
+    (defattrs :bg-rose {:fill "#ffe4e6"})
+    (defattrs :bg-lime {:fill "#ecfccb"})
+    (defattrs :bg-gray {:fill "#f1f5f9"})
+
+    (draw-column-headers {:fill "#64748b" :font-weight "bold"})
+    (draw-box "Source Port (16 bits)" [{:span 8} :box-first :bg-sky])
+    (draw-box "Destination Port (16 bits)" [{:span 8} :box-last :bg-sky])
+    (draw-box "Sequence Number (32 bits)" [{:span 16} :bg-amber])
+    (draw-box "Flags" [{:span 4} :box-first :bg-rose])
+    (draw-box "Window Size (16 bits)" [{:span 8 :borders #{:top :bottom}} :bg-lime])
+    (draw-box "Checksum" [{:span 4} :box-last :bg-rose])
+    (draw-box "Payload Data (Variable Length)" [{:span 16} :bg-gray {:borders #{:left :right :bottom}}])
+    ```
+    
+### 5. PlantUML Digital Timing Diagram (kroki-plantuml)
+
+Great for electronics, audio DSP clocks, state transitions over time, or protocol handshakes—styled with transparent background and #94a3b8 lines for both light and dark modes:
+
+```kroki-plantuml
+@startuml
+skinparam backgroundColor transparent
+skinparam DefaultFontColor #64748b
+skinparam DefaultFontStyle bold
+skinparam ArrowColor #64748b
+skinparam timing {
+  LineColor #64748b
+  FontColor #64748b
+  FontStyle bold
 }
 
-svc: Service {
-  grid-columns: 2
-  grid-gap: 60
-  style: {
-    fill: transparent
-    stroke: "#94a3b8"
-    stroke-width: 2
-    border-radius: 10
-    font-color: "#94a3b8"
-  }
+clock "SYS_CLK" as clk with period 2
+binary "CS_N" as cs
+concise "SPI_STATE" as state
 
-  api: API {
-    class: sky
-  }
-  db: Postgres {
-    shape: cylinder
-    class: amber
-  }
-  worker: Worker {
-    shape: oval
-    class: lime
-  }
-  mail: Mail {
-    class: rose
-  }
+@0
+cs is high
+state is Idle
 
-  api -> db: { class: arrow }
-  api -> worker: jobs {
-    class: arrow
-    style.stroke-dash: 4
-  }
-  worker -> mail: { class: arrow }
-}
+@2
+cs is low
+state is "Addr Phase" #e0f2fe
 
-users -> svc.api: HTTPS { class: arrow }
+@6
+state is "Data Read" #ecfccb
+
+@12
+cs is high
+state is Idle
+@enduml
 ```
 
 ---
 
-```mermaid
-flowchart TD
-    users[Users]:::rose -->|HTTPS| api
 
-    subgraph svc [Service]
-        api[API]:::sky --> db[(Postgres)]:::amber
-        api -.->|jobs| worker([Worker]):::lime
-        worker --> mail[Mail]:::rose
-    end
+## Installing yay with PR #3019 via makepkg — Session Summary
 
-    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
-    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
-    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
-    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
-    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px
+**Date:** Thursday, 10 December 2026
+**System:** Arch Linux x86_64 · Kernel 7.3.7-zen1-1-zen · GNOME 51.2 · Mutter (Wayland) · Go 2:1.27.5-1
+**PR:** [Jguer/yay #3019](https://github.com/Jguer/yay/pull/3019) — *"fix: cancel interactive input and lock waits on interrupt"*
+
+---
+
+## 1. The original question
+
+The starting point was a plan to clone yay, fetch PR #3019 and build it with Go:
+
+```bash
+git clone https://github.com/Jguer/yay.git
+cd yay
+git fetch origin pull/3019/head:pr-3019
+git checkout pr-3019
+go build -o yay .
 ```
+
+Three questions followed:
+
+1. To install system-wide through pacman, is it necessary to clone `yay-git` from the AUR, or should the PKGBUILD be pointed at the PR branch or patch?
+2. Which install method is preferable: a local binary, or makepkg / yay-git?
+3. How do you switch back to a standard release once the fix lands upstream?
+
+### Answers given
+
+- **The URLs were truncated** in the original message. The correct ones are:
+  - Source: `https://github.com/Jguer/yay.git`
+  - AUR package: `https://aur.archlinux.org/yay-git.git` (not `archlinux.org`)
+- **Use `yay-git` from the AUR.** Its PKGBUILD already builds from Git with the correct flags, so the only change needed is to add the PR on top.
+- **Add the PR as a patch file**, not as a branch. A PR is not a real branch that `#branch=` can point to.
+- **Test first, then package.** Running `./yay` locally changes nothing on the system. Once it works, install it with `makepkg -sicf` so pacman tracks it and it can be cleanly replaced later. Never copy a bare binary into `/usr/bin`.
+- **Pin it in `IgnorePkg`** so chaotic-aur cannot silently overwrite the local build, as happened previously with tilix.
+
+---
+
+## 2. Getting the yay-git PKGBUILD
+
+```bash
+git clone https://aur.archlinux.org/yay-git.git
+cd yay-git
+cat PKGBUILD
+```
+
+Key findings in the PKGBUILD:
+
+- It builds from the **`next`** branch: `source=("yay::git+https://github.com/Jguer/yay.git#branch=next")`
+- It has **no existing `prepare()` function**.
+- `conflicts=('yay')` and `provides=('yay')`, so it cleanly replaces release yay.
+
+Working folder confirmed: `/home/johnpc/yay-git`
+
+---
+
+## 3. First attempt: patch downloaded from GitHub
+
+### 3.1 Back up the PKGBUILD
+
+```bash
+cp PKGBUILD PKGBUILD.bak
+```
+
+### 3.2 Edit the PKGBUILD (Python one-shot with an assert)
+
+```bash
+python3 - <<'EOF'
+p = "PKGBUILD"
+s = open(p).read()
+old = 'source=("yay::git+https://github.com/Jguer/yay.git#branch=next")\nsha256sums=("SKIP")\n'
+new = '''source=("yay::git+https://github.com/Jguer/yay.git#branch=next"
+        "pr3019.patch::https://github.com/Jguer/yay/pull/3019.patch")
+sha256sums=('SKIP'
+            'SKIP')
+
+prepare() {
+  cd "$srcdir/$_pkgname"
+  patch -Np1 -i "$srcdir/pr3019.patch"
+}
+'''
+assert s.count(old) == 1, "original source/sha256sums lines not found exactly once"
+open(p, "w").write(s.replace(old, new))
+print("PKGBUILD patched")
+EOF
+diff PKGBUILD.bak PKGBUILD
+```
+
+The diff confirmed that only the `source`/`sha256sums` lines changed and that `prepare()` was added.
+
+### 3.3 Dry run (download and patch only)
+
+```bash
+makepkg -o
+```
+
+**Result:** failure.
+
+```
+==> ERROR: Failure while downloading https://github.com/Jguer/yay/pull/3019.patch
+```
+
+---
+
+## 4. Detour 1: why did the download fail?
+
+**Theory:** the PR number was wrong or the PR no longer existed (404). An earlier web search had also failed to find it.
+
+```bash
+curl -sIL https://github.com/Jguer/yay/pull/3019.patch | grep -i '^HTTP'
+```
+
+```
+HTTP/2 302
+HTTP/2 503
+```
+
+> ❌ **Theory disproven.** The `302` meant GitHub *found* the PR and redirected to its patch server. The `503` meant that server was failing ("Service Unavailable"). The PR existed; the problem was on GitHub's side.
+
+**New direction:** build the patch locally from a Git clone instead of relying on GitHub's patch service.
+
+---
+
+## 5. Detour 2: the wrong `~/yay` folder
+
+**Assumption:** `~/yay` was the GitHub source clone from the original plan, with `pr-3019` already fetched.
+
+```bash
+cd ~/yay
+git fetch origin
+git log --oneline origin/master..pr-3019
+git log --oneline origin/next..pr-3019
+```
+
+**Result:**
+
+```
+From https://aur.archlinux.org/yay
+fatal: ambiguous argument 'origin/master..pr-3019': unknown revision ...
+```
+
+> ❌ **Assumption disproven.** `~/yay` was the **AUR packaging repo for release yay** (origin `aur.archlinux.org/yay`), not the GitHub source. The truncated URL in the original message meant the GitHub clone had never been made.
+
+**Decision:** leave `~/yay` alone, since it will be useful for switching back later, and make a fresh source clone under a different name.
+
+---
+
+## 6. Corrected path: a fresh source clone
+
+```bash
+cd ~
+git clone https://github.com/Jguer/yay.git yay-src
+cd yay-src
+git fetch origin pull/3019/head:pr-3019
+git log --oneline origin/master..pr-3019
+git log --oneline origin/next..pr-3019
+```
+
+**Result:**
+
+- `[new ref] refs/pull/3019/head -> pr-3019`: the PR fetch worked, because it goes through Git rather than the patch server.
+- `origin/master` **does not exist**, since yay's main branch on GitHub is `next`.
+- Against `next`, the PR adds two commits:
+
+```
+1df8ec0 (pr-3019) fix: preserve interrupt status and cancel editor selection
+7bdaefc fix: cancel interactive input and lock waits on interrupt
+```
+
+---
+
+## 7. Second attempt: local patch file
+
+### 7.1 Generate the patch
+
+```bash
+git diff origin/next...pr-3019 > ~/yay-git/pr3019.patch
+head -5 ~/yay-git/pr3019.patch
+```
+
+The three-dot `...` produces one combined diff of both commits against the point where the PR branched off `next`. The output started with `diff --git a/cancel_exit_test.go ...`, which is valid.
+
+### 7.2 Point the PKGBUILD at the local file
+
+```bash
+cd ~/yay-git
+python3 - <<'EOF'
+p = "PKGBUILD"
+s = open(p).read()
+old = '"pr3019.patch::https://github.com/Jguer/yay/pull/3019.patch")'
+new = '"pr3019.patch")'
+assert s.count(old) == 1, "patch URL line not found exactly once"
+open(p, "w").write(s.replace(old, new))
+print("PKGBUILD updated")
+EOF
+diff PKGBUILD.bak PKGBUILD
+```
+
+### 7.3 Dry run
+
+```bash
+makepkg -o
+```
+
+**Result:** most files patched, but one file failed:
+
+```
+patching file pkg/settings/exe/cmd_builder.go
+Hunk #1 FAILED at 238.
+Hunk #2 FAILED at 249.
+Hunk #3 FAILED at 258.
+3 out of 3 hunks FAILED -- saving rejects to file pkg/settings/exe/cmd_builder.go.rej
+==> ERROR: A failure occurred in prepare().
+```
+
+---
+
+## 8. Detour 3: the `cmd_builder.go` conflict
+
+**Theory:** `next` had changed that file since the PR branched off.
+
+```bash
+cd ~/yay-src
+git log --oneline pr-3019..origin/next -- pkg/settings/exe/cmd_builder.go
+```
+
+```
+1a4ba1d fix(exec): cancel pacman lock waits (#3030)
+9c0fe78 chore(ci): bump golangci-lint to v2.15.0 in builder image (#3017)
+```
+
+> ✅ **Theory confirmed, with a twist.** Commit `1a4ba1d` (**#3030**) had already merged the "lock waits" half of the fix into `next` as a separate PR. The `.patch` failed because `next` already had its own version of the change.
+
+### 8.1 Rebase the PR onto current `next`
+
+```bash
+git checkout pr-3019
+git rebase origin/next
+```
+
+```
+Auto-merging main.go
+CONFLICT (content): Merge conflict in pkg/settings/exe/cmd_builder.go
+error: could not apply 7bdaefc... fix: cancel interactive input and lock waits on interrupt
+```
+
+### 8.2 Inspect the conflict
+
+```bash
+git diff pkg/settings/exe/cmd_builder.go
+```
+
+**Analysis:**
+
+- **`next` (#3030):** `waitLock()` returns an `error` and cancels on `ctx.Done()`. The pacman command is cancelled properly.
+- **PR version:** `waitLock()` has no return value but also cancels on `ctx.Done()`.
+- `next`'s version does the same job, in a slightly better form.
+- **Hidden trap:** Git's auto-merged area outside the conflict markers contained `ticker := time.NewTicker(...)` **twice**, once from each side. Resolving the markers by hand would still have failed to compile with "ticker redeclared".
+
+**Decision:** keep `next`'s version of this file in full.
+
+### 8.3 Resolve and continue (run in `~/yay-src`)
+
+> ℹ️ This had to be run in **`~/yay-src`**, where the rebase was in progress, not in `~/yay-git`. Check with `git status`, which shows *"interactive rebase in progress"*.
+
+```bash
+git checkout --ours pkg/settings/exe/cmd_builder.go   # during a rebase, "ours" = next
+git add pkg/settings/exe/cmd_builder.go
+GIT_EDITOR=true git rebase --continue                 # accept the commit message as-is
+```
+
+```
+Successfully rebased and updated refs/heads/pr-3019.
+```
+
+### 8.4 Confirm it compiles
+
+```bash
+go build -o /tmp/yay-test . && echo BUILD OK
+```
+
+```
+BUILD OK
+```
+
+> ℹ️ The PR's `pkg/settings/exe/interrupt_test.go` may have been written for the PR's `waitLock()` signature. Test files are not compiled by `go build` or the PKGBUILD, so this does not affect the package. It may only matter if `go test` is run.
+
+---
+
+## 9. Third attempt: rebased patch, successful
+
+### 9.1 Regenerate the patch from the rebased branch
+
+```bash
+git diff origin/next...pr-3019 > ~/yay-git/pr3019.patch
+```
+
+### 9.2 Clean dry run
+
+```bash
+cd ~/yay-git
+makepkg -Co
+```
+
+> ℹ️ **`-C` was needed** to remove the `src/` folder left by the failed attempt. Without it, files already created by the first patch would trigger *"Reversed (or previously applied) patch detected"*.
+
+**Result:** every file patched, no failures, and `cmd_builder.go` no longer in the list.
+
+```
+==> Updated version: yay-git 13.1.0.r12.g959f0d52-1
+==> Sources are ready.
+```
+
+### 9.3 Build and install
+
+```bash
+makepkg -Csicf
+```
+
+> ℹ️ `-C` again, so that `prepare()` does not try to apply the patch a second time to the already-patched `src/`.
+
+At the conflict prompt:
+
+```
+:: yay-git-13.1.0.r12.g959f0d52-1 and yay-13.1.0-1 are in conflict. Remove yay? [y/N] y
+```
+
+**Result:** release `yay 13.1.0` removed, and `yay-git 13.1.0.r12.g959f0d52-1` installed. ✅
+
+*(The "You cheating scum!" message was sudo's `insults` option reacting to a mistyped password.)*
+
+---
+
+## 10. Detour 4: the `%` after Ctrl+C
+
+**Observation:** running `yay -Syyu` and pressing Ctrl+C at the `==>` prompt showed `==> ^C%` instead of `==> ^C`.
+
+**Cause:**
+
+- Release yay printed a **newline** after `^C` when exiting.
+- The PR's new interruptible input reader (`pkg/text/context_reader.go` / `input.go`) exits **mid-line**.
+- zsh marks an unfinished line with an inverted `%` (`PROMPT_EOL_MARK`).
+- This is cosmetic: yay still cancels correctly, which is the PR's purpose. But it is a small regression introduced by the PR.
+
+**Options considered:**
+
+1. Hide the marker in zsh ✅ *chosen*
+2. Report it on the PR ✅ *chosen*
+3. Patch `input.go` locally ❌ *not worth it, since the upstream fix will likely handle it*
+
+### 10.1 Hide the marker in zsh
+
+```bash
+cp ~/.zshrc ~/.zshrc.bak-eolmark
+printf '\n%s\n' "PROMPT_EOL_MARK=''" >> ~/.zshrc
+tail -3 ~/.zshrc
+```
+
+> ℹ️ `printf '\n%s\n'` adds a leading newline on purpose. If `~/.zshrc` does not end with a newline, a plain `echo >>` would join the new line onto the previous one. That is the same "two commands run together" problem as the earlier line-645 MkDocs issue.
+
+Result: `PROMPT_EOL_MARK=''` appears on its own line, and the MkDocs export above it is intact. ✅
+
+### 10.2 Comment posted on PR #3019
+
+Posted at <https://github.com/Jguer/yay/pull/3019>:
+
+```markdown
+Tested this locally on Arch (zsh), rebased onto current `next`. Note that `pkg/settings/exe/cmd_builder.go` conflicts with #3030, which already makes `waitLock` cancellable; I kept `next`'s version, and the rest applied and built fine.
+
+Ctrl+C at a `==>` prompt (e.g. during `yay -Syu`) now cancels correctly, thanks! One small regression: release yay printed a newline after `^C` on exit, but with this PR it exits mid-line, so zsh shows its partial-line `%` marker (`==> ^C%`). Printing a newline on the cancel path would restore the old behaviour.
+```
+
+---
+
+## 11. Pin yay-git in IgnorePkg
+
+```bash
+grep -n '^IgnorePkg' /etc/pacman.conf
+# 10:IgnorePkg = tilix-git ncmpcpp-git
+
+sudo cp /etc/pacman.conf /etc/pacman.conf.bak-yaygit
+sudo sed -i '10s/^IgnorePkg = tilix-git ncmpcpp-git$/IgnorePkg = tilix-git ncmpcpp-git yay-git/' /etc/pacman.conf
+grep -n '^IgnorePkg' /etc/pacman.conf
+```
+
+```
+10:IgnorePkg = tilix-git ncmpcpp-git yay-git
+```
+
+✅ Done.
+
+---
+
+## 12. Final state
+
+| Item | State |
+|---|---|
+| Installed package | `yay-git 13.1.0.r12.g959f0d52-1` (`next` + PR #3019, rebased) |
+| Release yay | Removed (replaced via `conflicts`/`provides`) |
+| Pinned | `IgnorePkg = tilix-git ncmpcpp-git yay-git` |
+| zsh | `PROMPT_EOL_MARK=''` added |
+| PR feedback | Comment posted on #3019 |
+
+### Folders
+
+| Folder | Purpose |
+|---|---|
+| `~/yay-git` | Patched package: `PKGBUILD`, `PKGBUILD.bak`, `pr3019.patch` |
+| `~/yay-src` | GitHub source with `pr-3019` rebased onto `next` |
+| `~/yay` | AUR release yay packaging, kept for switching back |
+
+### Backups made
+
+- `~/yay-git/PKGBUILD.bak`
+- `~/.zshrc.bak-eolmark`
+- `/etc/pacman.conf.bak-yaygit`
+
+---
+
+## 13. Future procedures
+
+### If the PR is updated before merging
+
+```bash
+cd ~/yay-src
+git fetch origin
+git fetch origin pull/3019/head:pr-3019 --force
+git checkout pr-3019
+git rebase origin/next                 # resolve any conflicts as before
+go build -o /tmp/yay-test . && echo BUILD OK
+git diff origin/next...pr-3019 > ~/yay-git/pr3019.patch
+cd ~/yay-git
+makepkg -Co                            # check that the patch applies cleanly
+makepkg -Csicf                         # build and install
+```
+
+### Switching back to release yay once the fix lands
+
+1. Remove `yay-git` from line 10 of `/etc/pacman.conf`:
+
+   ```bash
+   sudo sed -i '10s/ yay-git$//' /etc/pacman.conf
+   grep -n '^IgnorePkg' /etc/pacman.conf
+   ```
+
+2. Rebuild release yay from the AUR packaging repo:
+
+   ```bash
+   cd ~/yay
+   git pull
+   makepkg -Csicf
+   ```
+
+3. Answer **y** when asked to remove `yay-git`.
+4. Optionally rename `~/yay-git` and `~/yay-src` to `.bak` folders.
+
+> 💡 To stay on the Git version after the merge instead, remove the patch lines from the PKGBUILD. If you forget, `prepare()` will fail with "Reversed (or previously applied) patch detected", which acts as a reminder.
+
+---
+
+## 14. Lessons learned
+
+- **Check that URLs are complete.** The truncated clone URL in the original plan meant the GitHub source clone was never made.
+- **`302` followed by `503` is not a `404`.** The resource exists, and the server is the problem.
+- **Avoid GitHub's `.patch` endpoint when possible.** `git fetch origin pull/N/head` goes through Git and is more reliable.
+- **yay's main branch is `next`**, not `master`.
+- **A PR can go stale while open.** Part of #3019 had already landed upstream as #3030. Rebasing onto the target branch shows this straight away.
+- **During a rebase, `--ours` means the branch you are rebasing onto**, which is the reverse of a merge.
+- **Look outside the conflict markers.** Auto-merged lines can still break the build (the duplicate `ticker`).
+- **Use `makepkg -C` after any failed or partial `prepare()`**, so a patch is never applied twice.
+- **Use `printf '\n…\n' >>`, not `echo >>`**, when appending to dotfiles.
