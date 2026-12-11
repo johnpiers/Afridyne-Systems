@@ -861,11 +861,6 @@
         <changefreq>daily</changefreq>
     </url>
     <url>
-        <loc>https://johnpiers.github.io/Afridyne-Systems/amdgpu_top-main/crates/libamdgpu_top/src/xdna/</loc>
-        <lastmod>2026-12-11</lastmod>
-        <changefreq>daily</changefreq>
-    </url>
-    <url>
         <loc>https://johnpiers.github.io/Afridyne-Systems/amdgpu_top-main/docs/man-amdgpu-top/</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>daily</changefreq>
