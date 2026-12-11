@@ -1909,3 +1909,14 @@ code, pre, .codehilite, .highlight {
 .md-typeset .tools-banner .md-code__nav {
   display: none;
 }
+
+
+[data-md-color-scheme="slate"] img[src*="kroki"] {
+  /* Optional: if embedded via <img>, use CSS filter on bytefield SVGs */
+}
+
+/* Best if tag_format: svg or object, or target bytefield images specifically: */
+[data-md-color-scheme="slate"] img[src*="/bytefield/"] {
+  filter: invert(0.88) hue-rotate(180deg);
+}
+

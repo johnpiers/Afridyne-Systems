@@ -9124,8 +9124,496 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#1-c4-container-diagram-kroki-c4plantuml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. C4 Container Diagram (kroki-c4plantuml)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-graphviz-directed-graph-kroki-graphviz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. GraphViz Directed Graph (kroki-graphviz)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-wireviz-pinout-cable-diagram-kroki-wireviz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. WireViz Pinout &amp; Cable Diagram (kroki-wireviz)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-bytefield-bit-layout-diagram-kroki-bytefield-css" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Bytefield Bit-Layout Diagram (kroki-bytefield) css
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-plantuml-digital-timing-diagram-kroki-plantuml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. PlantUML Digital Timing Diagram (kroki-plantuml)
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installing-yay-with-pr-3019-via-makepkg-session-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing yay with PR #3019 via makepkg — Session Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. The original question
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The original question">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#answers-given" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Answers given
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-getting-the-yay-git-pkgbuild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Getting the yay-git PKGBUILD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-first-attempt-patch-downloaded-from-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. First attempt: patch downloaded from GitHub
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. First attempt: patch downloaded from GitHub">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-back-up-the-pkgbuild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Back up the PKGBUILD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-edit-the-pkgbuild-python-one-shot-with-an-assert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Edit the PKGBUILD (Python one-shot with an assert)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-dry-run-download-and-patch-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Dry run (download and patch only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-detour-1-why-did-the-download-fail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Detour 1: why did the download fail?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-detour-2-the-wrong-yay-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Detour 2: the wrong ~/yay folder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-corrected-path-a-fresh-source-clone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Corrected path: a fresh source clone
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-second-attempt-local-patch-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Second attempt: local patch file
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Second attempt: local patch file">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-generate-the-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Generate the patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-point-the-pkgbuild-at-the-local-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Point the PKGBUILD at the local file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-dry-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 Dry run
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-detour-3-the-cmd_buildergo-conflict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Detour 3: the cmd_builder.go conflict
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Detour 3: the cmd_builder.go conflict">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-rebase-the-pr-onto-current-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Rebase the PR onto current next
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-inspect-the-conflict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Inspect the conflict
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-resolve-and-continue-run-in-yay-src" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 Resolve and continue (run in ~/yay-src)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-confirm-it-compiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 Confirm it compiles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-third-attempt-rebased-patch-successful" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Third attempt: rebased patch, successful
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Third attempt: rebased patch, successful">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-regenerate-the-patch-from-the-rebased-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Regenerate the patch from the rebased branch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-clean-dry-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 Clean dry run
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93-build-and-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 Build and install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-detour-4-the-after-ctrlc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Detour 4: the % after Ctrl+C
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Detour 4: the % after Ctrl+C">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-hide-the-marker-in-zsh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Hide the marker in zsh
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-comment-posted-on-pr-3019" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Comment posted on PR #3019
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-pin-yay-git-in-ignorepkg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Pin yay-git in IgnorePkg
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-final-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Final state
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Final state">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backups-made" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backups made
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-future-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Future procedures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Future procedures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#if-the-pr-is-updated-before-merging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If the PR is updated before merging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#switching-back-to-release-yay-once-the-fix-lands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Switching back to release yay once the fix lands
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-lessons-learned" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Lessons learned
+      
+    </span>
+  </a>
   
 </li>
       
@@ -10170,8 +10658,496 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#1-c4-container-diagram-kroki-c4plantuml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. C4 Container Diagram (kroki-c4plantuml)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-graphviz-directed-graph-kroki-graphviz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. GraphViz Directed Graph (kroki-graphviz)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-wireviz-pinout-cable-diagram-kroki-wireviz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. WireViz Pinout &amp; Cable Diagram (kroki-wireviz)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-bytefield-bit-layout-diagram-kroki-bytefield-css" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Bytefield Bit-Layout Diagram (kroki-bytefield) css
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-plantuml-digital-timing-diagram-kroki-plantuml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. PlantUML Digital Timing Diagram (kroki-plantuml)
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installing-yay-with-pr-3019-via-makepkg-session-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing yay with PR #3019 via makepkg — Session Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. The original question
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The original question">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#answers-given" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Answers given
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-getting-the-yay-git-pkgbuild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Getting the yay-git PKGBUILD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-first-attempt-patch-downloaded-from-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. First attempt: patch downloaded from GitHub
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. First attempt: patch downloaded from GitHub">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-back-up-the-pkgbuild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Back up the PKGBUILD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-edit-the-pkgbuild-python-one-shot-with-an-assert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Edit the PKGBUILD (Python one-shot with an assert)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-dry-run-download-and-patch-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Dry run (download and patch only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-detour-1-why-did-the-download-fail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Detour 1: why did the download fail?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-detour-2-the-wrong-yay-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Detour 2: the wrong ~/yay folder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-corrected-path-a-fresh-source-clone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Corrected path: a fresh source clone
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-second-attempt-local-patch-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Second attempt: local patch file
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Second attempt: local patch file">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-generate-the-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Generate the patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-point-the-pkgbuild-at-the-local-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Point the PKGBUILD at the local file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-dry-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 Dry run
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-detour-3-the-cmd_buildergo-conflict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Detour 3: the cmd_builder.go conflict
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Detour 3: the cmd_builder.go conflict">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-rebase-the-pr-onto-current-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Rebase the PR onto current next
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-inspect-the-conflict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Inspect the conflict
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-resolve-and-continue-run-in-yay-src" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 Resolve and continue (run in ~/yay-src)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-confirm-it-compiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 Confirm it compiles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-third-attempt-rebased-patch-successful" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Third attempt: rebased patch, successful
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Third attempt: rebased patch, successful">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-regenerate-the-patch-from-the-rebased-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Regenerate the patch from the rebased branch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-clean-dry-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 Clean dry run
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93-build-and-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 Build and install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-detour-4-the-after-ctrlc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Detour 4: the % after Ctrl+C
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Detour 4: the % after Ctrl+C">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-hide-the-marker-in-zsh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Hide the marker in zsh
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-comment-posted-on-pr-3019" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Comment posted on PR #3019
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-pin-yay-git-in-ignorepkg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Pin yay-git in IgnorePkg
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-final-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Final state
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Final state">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backups-made" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backups made
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-future-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Future procedures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Future procedures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#if-the-pr-is-updated-before-merging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If the PR is updated before merging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#switching-back-to-release-yay-once-the-fix-lands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Switching back to release yay once the fix lands
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-lessons-learned" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Lessons learned
+      
+    </span>
+  </a>
   
 </li>
       
@@ -10274,7 +11250,7 @@
   
                   
 
-<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-08"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-12-08T08:13:44+00:00">2026-12-08</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-08"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-12-08T08:13:44+00:00">2026-12-08</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
+<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-11"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-12-11T08:57:43+00:00">2026-12-11</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-11"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-12-11T08:57:43+00:00">2026-12-11</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../imgs/20251228-161316.png" data-desc-position="bottom"><img alt="" src="../imgs/20251228-161316.png" style="display: block; margin: 0 auto"></a></p>
 <h1 style="text-align: center;">Various Markdown / HTML</h1>
 <p>Nearly all Markdown applications support the basic syntax outlined in the original Markdown design document. There are minor variations and discrepancies between Markdown processors — those are noted inline wherever possible.</p>
@@ -13797,22 +14773,409 @@ cargo build --release -p mailcraft &amp;&amp; cp ~/mailcraft/target/release/mail
 <hr>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/plantuml/svg/eNplkcFOwzAQRO_-ilVO9FAXKnGB1Co99dJvQJtmqaza68heWlHUf8eOIuHAbca7zzOWt0kwyqd3Kp0tDxjRQ0Q-Jxpg_Vgd9oOFp_WzapN8OTIKINJRkE-O4Ds7gH2I9hZY0L05e2JPLC_g6ENe8_iu2tVEql-wOaDlZuQffJb6Yum6KC7ZsiCBF-peAztMNAFdlvoY_BA4R43U3PnQk_vDt50ZgyS1q840gAmKf5ekVIWD1uZ_wrQJm42Z9a00LJdm1qOe6fHW6mmVzmAhp85b4r58yg9pR4YH?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/plantuml/svg/eNplkcFOwzAQRO_-ilVO9FAXKnGB1Co99dJvQJtmqaza68heWlHUf8eOIuHAbca7zzOWt0kwyqd3Kp0tDxjRQ0Q-Jxpg_Vgd9oOFp_WzapN8OTIKINJRkE-O4Ds7gH2I9hZY0L05e2JPLC_g6ENe8_iu2tVEql-wOaDlZuQffJb6Yum6KC7ZsiCBF-peAztMNAFdlvoY_BA4R43U3PnQk_vDt50ZgyS1q840gAmKf5ekVIWD1uZ_wrQJm42Z9a00LJdm1qOe6fHW6mmVzmAhp85b4r58yg9pR4YH?"></a></p>
 <hr>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/d2/svg/eNqlkjFvwjAQhXf_CqudQQHSABkqdWuHSkhQdXbsM7iEGJ0DEUL899pOUkhSoFKHJHD2-Xv3_IRC4LnSWUyFLjJi8kMKfanSNKY5ssxsGUKWE8JTZgyYmB4JpagNlL8o9R31H0rL1odHKSGE6KGqmhz1GlwdBgMRTpr1XqFEvorpsKomGgVgD5lQO0uMfPlEysesD3fQEMihhC46GE5CPv4Hmm0SwHtzgxy1Ia4upuNxEN2C15RUbe6ZC1xynnQh0RMbBeIvEIaoiyuU83nTkI2SO5cldZb3uE41tjtK1omQnQG0Zn64j6f4MMU-Rm7d7HlM54B7xcGvL1EJd-Zuk5mS5CtLtrVXEpCW4m5ar0_x2wytOx8E5NZcVq-1b6ti-jJ7qxRU89hoVvaKJKYzbfIlgqlNXrGtlcMPqcos7rLP56rqLDSuXcg-_bfZq_csvexzSanaNkxZD97tuynJW3wWTXvPXtvxB-1yUCaiXK35XzoxzaP81nNe-pWVghnrZNiQ7w4qFXVAdRzcFnvvfe_k62Ixm3f3fgMTeEra?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/d2/svg/eNqlkjFvwjAQhXf_CqudQQHSABkqdWuHSkhQdXbsM7iEGJ0DEUL899pOUkhSoFKHJHD2-Xv3_IRC4LnSWUyFLjJi8kMKfanSNKY5ssxsGUKWE8JTZgyYmB4JpagNlL8o9R31H0rL1odHKSGE6KGqmhz1GlwdBgMRTpr1XqFEvorpsKomGgVgD5lQO0uMfPlEysesD3fQEMihhC46GE5CPv4Hmm0SwHtzgxy1Ia4upuNxEN2C15RUbe6ZC1xynnQh0RMbBeIvEIaoiyuU83nTkI2SO5cldZb3uE41tjtK1omQnQG0Zn64j6f4MMU-Rm7d7HlM54B7xcGvL1EJd-Zuk5mS5CtLtrVXEpCW4m5ar0_x2wytOx8E5NZcVq-1b6ti-jJ7qxRU89hoVvaKJKYzbfIlgqlNXrGtlcMPqcos7rLP56rqLDSuXcg-_bfZq_csvexzSanaNkxZD97tuynJW3wWTXvPXtvxB-1yUCaiXK35XzoxzaP81nNe-pWVghnrZNiQ7w4qFXVAdRzcFnvvfe_k62Ixm3f3fgMTeEra?"></a></p>
+<h3 id="1-c4-container-diagram-kroki-c4plantuml">1. C4 Container Diagram (kroki-c4plantuml)<a class="headerlink" href="#1-c4-container-diagram-kroki-c4plantuml" title="Permanent link">⚓︎</a></h3>
+<p>Ideal for system architecture overviews without manually laying out boxes. Using UpdateElementStyle keeps the cards readable in both light and dark modes:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/c4plantuml/svg/eNplkltr20AQhd_1KyYOFAUKfogfWggltkwu4Af5EvIYRtLYVb3aTWdmcUXJf8-sXIxN9bKX-facOYPuRZE1di67an3tYkNwV0zGxeStCF6x9cQ_skz2rX9Hxg4qrPc7DtE3RXCBQRm9WIm8nlFz2mJ0-mASR-z6-wRvq29nyJQ5HC6LWUkswedRiL_C6MWWka0zA20LYygWz1C71rxGN9m6F6XubZZ6Qe5z6cXg6ZbbpvcEpUPdBu5GN_A3A_tOeXJ8bxNZPsMjKh2wTy6rKGoW0z-xS8cn9I0jgafNplwD0-9IomK2F1LzKm8qo-eoWKFQelkG0R3TerlIp7UGNhmbshJ8ARd2_4nkh8D7IfHsNFx4He4GvV5_Bj_sONQkYnIova_hV6iS2EeWrcj9m9oxm41OhhSpe0NSfagM3a4IGxm_cqtHKrV6xpzaWUay1Eeb4VnTJr978k36YT4B9OW5Kg==?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/c4plantuml/svg/eNplkltr20AQhd_1KyYOFAUKfogfWggltkwu4Af5EvIYRtLYVb3aTWdmcUXJf8-sXIxN9bKX-facOYPuRZE1di67an3tYkNwV0zGxeStCF6x9cQ_skz2rX9Hxg4qrPc7DtE3RXCBQRm9WIm8nlFz2mJ0-mASR-z6-wRvq29nyJQ5HC6LWUkswedRiL_C6MWWka0zA20LYygWz1C71rxGN9m6F6XubZZ6Qe5z6cXg6ZbbpvcEpUPdBu5GN_A3A_tOeXJ8bxNZPsMjKh2wTy6rKGoW0z-xS8cn9I0jgafNplwD0-9IomK2F1LzKm8qo-eoWKFQelkG0R3TerlIp7UGNhmbshJ8ARd2_4nkh8D7IfHsNFx4He4GvV5_Bj_sONQkYnIova_hV6iS2EeWrcj9m9oxm41OhhSpe0NSfagM3a4IGxm_cqtHKrV6xpzaWUay1Eeb4VnTJr978k36YT4B9OW5Kg==?"></a></p>
+<h3 id="2-graphviz-directed-graph-kroki-graphviz">2. GraphViz Directed Graph (kroki-graphviz)<a class="headerlink" href="#2-graphviz-directed-graph-kroki-graphviz" title="Permanent link">⚓︎</a></h3>
+<p>Best for dependency trees, state machines, and network topologies where automatic edge routing matters. Setting bgcolor="transparent" and #94a3b8 edges ensures clean contrast in both modes:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/graphviz/svg/eNpt0l1PwyAUBuD7_QpSbzttt-4rpl4Yk5m43ThjTBYvKOewkjJogDmn8b9L13101UsOnCfnBUCsDC1zMiXfHUKyFdNSmzRwhipbUoPKBbd-wy8LECadPVcrpQHJ0ua0xDTTnyGxbicxDYzeKEAIuZASIQgJ18opuvZb1ntdi0bwQ9mKL0zjOCQlqq0Al6e998pGWHn7MMbVJKH9bHxo-bdYO1HDia8HXvKUNYwsJc1QpsGcmgL0VpEHzWzV6kc8ehjxHkdfPBai3jhho2A_z9q3MdtwnA9B5Ru53wgJLYkj7_vGswST0Sga1lJhdCFO0NN-tUDzgaatcExw2FAwjiEZ14oVDk_IwlEnGHl8mc9uFq_Tdi7GGcsaznBA-xEE59vp3rXz-Te3eJHcn7mc3H8KQENAUP911tVl1s8P1OYIjah_9WrGln2RB7CUelcd-en8AjJC1DY=?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/graphviz/svg/eNpt0l1PwyAUBuD7_QpSbzttt-4rpl4Yk5m43ThjTBYvKOewkjJogDmn8b9L13101UsOnCfnBUCsDC1zMiXfHUKyFdNSmzRwhipbUoPKBbd-wy8LECadPVcrpQHJ0ua0xDTTnyGxbicxDYzeKEAIuZASIQgJ18opuvZb1ntdi0bwQ9mKL0zjOCQlqq0Al6e998pGWHn7MMbVJKH9bHxo-bdYO1HDia8HXvKUNYwsJc1QpsGcmgL0VpEHzWzV6kc8ehjxHkdfPBai3jhho2A_z9q3MdtwnA9B5Ru53wgJLYkj7_vGswST0Sga1lJhdCFO0NN-tUDzgaatcExw2FAwjiEZ14oVDk_IwlEnGHl8mc9uFq_Tdi7GGcsaznBA-xEE59vp3rXz-Te3eJHcn7mc3H8KQENAUP911tVl1s8P1OYIjah_9WrGln2RB7CUelcd-en8AjJC1DY=?"></a></p>
+<h3 id="3-wireviz-pinout-cable-diagram-kroki-wireviz">3. WireViz Pinout &amp; Cable Diagram (kroki-wireviz)<a class="headerlink" href="#3-wireviz-pinout-cable-diagram-kroki-wireviz" title="Permanent link">⚓︎</a></h3>
+<p>Great for hardware, microcontroller, or audio/electronics documentation—it generates a full pinout table and color-coded wiring harness from YAML:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/wireviz/svg/eNqlUEFuwjAQvOcV-wC7AkMuPgJSQbQcIFBLFaocZxsiOTZyHNH-HtukVXruxdLMznpmR1ljUHnrOp4BiGl8Afz3FTm8Wo1fsN0Cy-eJ7vryMfnEVmpM3LUxHYf3KQFGYEZgfv6htSxRx9lpuSTwvFsRKASBvYgKwcZOx8OCFsULrFFW6P7jlZ8Gq72IducsU7LUmK57G66rZV-HjydPLIe2ZYnTaGp_ieQsYWW1dR_KVkG42uwSd2scKtsbz2Ho49Kgrjh412MwelTZWJPcaJLQ2GmITIesNKb4g0MTv3i8w0b6LrsDniFsUg==?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/wireviz/svg/eNqlUEFuwjAQvOcV-wC7AkMuPgJSQbQcIFBLFaocZxsiOTZyHNH-HtukVXruxdLMznpmR1ljUHnrOp4BiGl8Afz3FTm8Wo1fsN0Cy-eJ7vryMfnEVmpM3LUxHYf3KQFGYEZgfv6htSxRx9lpuSTwvFsRKASBvYgKwcZOx8OCFsULrFFW6P7jlZ8Gq72IducsU7LUmK57G66rZV-HjydPLIe2ZYnTaGp_ieQsYWW1dR_KVkG42uwSd2scKtsbz2Ho49Kgrjh412MwelTZWJPcaJLQ2GmITIesNKb4g0MTv3i8w0b6LrsDniFsUg==?"></a></p>
+<div class="admonition recommendation">
+<p class="admonition-title">Bytefield</p>
+<p>Here are Bytefield (kroki-bytefield) and PlantUML Timing (kroki-plantuml)—two formats that are notoriously painful to draw in Mermaid or D2, but effortless in Kroki.</p>
+</div>
+<h3 id="4-bytefield-bit-layout-diagram-kroki-bytefield-css">4. Bytefield Bit-Layout Diagram (kroki-bytefield) <code>css</code><a class="headerlink" href="#4-bytefield-bit-layout-diagram-kroki-bytefield-css" title="Permanent link">⚓︎</a></h3>
+<p>Ideal for documenting network packet headers, binary file formats, I2C/SPI registers, or memory frames. Each row maps bit offsets cleanly using Clojure-style syntax:</p>
+<div class="admonition recommendation">
+<p class="admonition-title">TCP Header Bit Layout (<code>kroki-bytefield</code>)</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/bytefield/svg/eNqFkkFPgzAYhu_-ii_swg4kbkOcXF08GbNkiR6Mh7Z8hWalnW0JzoX_bpnKYMx4hDzf26fv1zBDDlR_RLXIXAHxcnoV-l_EOWMhpXlkt3s4pFxICcEEr_mcY9CcQ6SkaE4YR75gt2PMaIs9imOMyZiSouxRyDhjdEzlhvTE-Izf8LuW8pghdcS0rEoVFUgy9BMdmMS38ZIGkHKtXFSjyAsHAdUy-z6infV1QLDRlWEIa20chLMEqHB2GsDrIbU7omDZeAtfGxfGut-i3gYJK7ROKOKEVv_GSPJXygbfK1Te5Kk6lhwu5uchs6Q5bWE4_SBJbk9kPLJuVzIceREq0zVsxCdeNG4TzLHUySF1etd-O6fLpum2Nwy8L5BtbVWONbpbjy3WZC81yWBFHIHwmRhBqER4RJW74sLdf55DT00i9-HmuOBO0R_yBWYB9tU=?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/bytefield/svg/eNqFkkFPgzAYhu_-ii_swg4kbkOcXF08GbNkiR6Mh7Z8hWalnW0JzoX_bpnKYMx4hDzf26fv1zBDDlR_RLXIXAHxcnoV-l_EOWMhpXlkt3s4pFxICcEEr_mcY9CcQ6SkaE4YR75gt2PMaIs9imOMyZiSouxRyDhjdEzlhvTE-Izf8LuW8pghdcS0rEoVFUgy9BMdmMS38ZIGkHKtXFSjyAsHAdUy-z6infV1QLDRlWEIa20chLMEqHB2GsDrIbU7omDZeAtfGxfGut-i3gYJK7ROKOKEVv_GSPJXygbfK1Te5Kk6lhwu5uchs6Q5bWE4_SBJbk9kPLJuVzIceREq0zVsxCdeNG4TzLHUySF1etd-O6fLpum2Nwy8L5BtbVWONbpbjy3WZC81yWBFHIHwmRhBqER4RJW74sLdf55DT00i9-HmuOBO0R_yBWYB9tU=?"></a></p>
+</div>
+<h3 id="5-plantuml-digital-timing-diagram-kroki-plantuml">5. PlantUML Digital Timing Diagram (kroki-plantuml)<a class="headerlink" href="#5-plantuml-digital-timing-diagram-kroki-plantuml" title="Permanent link">⚓︎</a></h3>
+<p>Great for electronics, audio DSP clocks, state transitions over time, or protocol handshakes—styled with transparent background and #94a3b8 lines for both light and dark modes:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://kroki.io/plantuml/svg/eNp1kcFqg0AQhu_7FIN5gVRC2qNiUggNJdRcepJxd9TFdTfsjkgoffdqLNTS5jj_9w0_zCSB0XPfGRFabS_osYMSZVt711uVOeM8sEcbRkSWF9aOKuwNPzvLs7babh43T-X_Ss5XQ1A6oxY89d4N95ZZd9rW8CEAjtrSbw3gb--cLYo-hZDGyRai_D0vsuNLBBhAmhYGzQ1cyGunIBaltuivEGV58TorQUhnpQ40rp4ORX5Oz_sbGa_FJESyFjKADtDouhG3cJoOykww_obGDT8sSpXycGowUAQrWldxNbnbhbFDRngjVJMgKynLUXiI71clZNX0ui_qiJPV?" data-desc-position="bottom"><img alt="Kroki" src="https://kroki.io/plantuml/svg/eNp1kcFqg0AQhu_7FIN5gVRC2qNiUggNJdRcepJxd9TFdTfsjkgoffdqLNTS5jj_9w0_zCSB0XPfGRFabS_osYMSZVt711uVOeM8sEcbRkSWF9aOKuwNPzvLs7babh43T-X_Ss5XQ1A6oxY89d4N95ZZd9rW8CEAjtrSbw3gb--cLYo-hZDGyRai_D0vsuNLBBhAmhYGzQ1cyGunIBaltuivEGV58TorQUhnpQ40rp4ORX5Oz_sbGa_FJESyFjKADtDouhG3cJoOykww_obGDT8sSpXycGowUAQrWldxNbnbhbFDRngjVJMgKynLUXiI71clZNX0ui_qiJPV?"></a></p>
 <hr>
-<pre class="mermaid"><code>flowchart TD
-    users[Users]:::rose --&gt;|HTTPS| api
-
-    subgraph svc [Service]
-        api[API]:::sky --&gt; db[(Postgres)]:::amber
-        api -.-&gt;|jobs| worker([Worker]):::lime
-        worker --&gt; mail[Mail]:::rose
-    end
-
-    classDef rose fill:#e11d4838,stroke:#e11d48,stroke-width:2px
-    classDef sky fill:#0284c738,stroke:#0284c7,stroke-width:2px
-    classDef amber fill:#d9770638,stroke:#d97706,stroke-width:2px
-    classDef lime fill:#65a30d38,stroke:#65a30d,stroke-width:2px
-    style svc fill:transparent,stroke:#94a3b8,stroke-width:2px</code></pre>
+<h2 id="installing-yay-with-pr-3019-via-makepkg-session-summary">Installing yay with PR #3019 via makepkg — Session Summary<a class="headerlink" href="#installing-yay-with-pr-3019-via-makepkg-session-summary" title="Permanent link">⚓︎</a></h2>
+<p><strong>Date:</strong> Thursday, 10 December 2026<br>
+<strong>System:</strong> Arch Linux x86_64 · Kernel 7.3.7-zen1-1-zen · GNOME 51.2 · Mutter (Wayland) · Go 2:1.27.5-1<br>
+<strong>PR:</strong> <a href="https://github.com/Jguer/yay/pull/3019">Jguer/yay #3019</a> — <em>"fix: cancel interactive input and lock waits on interrupt"</em></p>
+<hr>
+<h2 id="1-the-original-question">1. The original question<a class="headerlink" href="#1-the-original-question" title="Permanent link">⚓︎</a></h2>
+<p>The starting point was a plan to clone yay, fetch PR #3019 and build it with Go:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-123-1"><a href="#__codelineno-123-1" id="__codelineno-123-1" name="__codelineno-123-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Jguer/yay.git
+</span><span id="__span-123-2"><a href="#__codelineno-123-2" id="__codelineno-123-2" name="__codelineno-123-2"></a><span class="nb">cd</span><span class="w"> </span>yay
+</span><span id="__span-123-3"><a href="#__codelineno-123-3" id="__codelineno-123-3" name="__codelineno-123-3"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin<span class="w"> </span>pull/3019/head:pr-3019
+</span><span id="__span-123-4"><a href="#__codelineno-123-4" id="__codelineno-123-4" name="__codelineno-123-4"></a>git<span class="w"> </span>checkout<span class="w"> </span>pr-3019
+</span><span id="__span-123-5"><a href="#__codelineno-123-5" id="__codelineno-123-5" name="__codelineno-123-5"></a>go<span class="w"> </span>build<span class="w"> </span>-o<span class="w"> </span>yay<span class="w"> </span>.
+</span></code></pre></div>
+<p>Three questions followed:</p>
+<ol>
+<li>To install system-wide through pacman, is it necessary to clone <code>yay-git</code> from the AUR, or should the PKGBUILD be pointed at the PR branch or patch?</li>
+<li>Which install method is preferable: a local binary, or makepkg / yay-git?</li>
+<li>How do you switch back to a standard release once the fix lands upstream?</li>
+</ol>
+<h3 id="answers-given">Answers given<a class="headerlink" href="#answers-given" title="Permanent link">⚓︎</a></h3>
+<ul>
+<li><strong>The URLs were truncated</strong> in the original message. The correct ones are:</li>
+<li>Source: <code>https://github.com/Jguer/yay.git</code></li>
+<li>AUR package: <code>https://aur.archlinux.org/yay-git.git</code> (not <code>archlinux.org</code>)</li>
+<li><strong>Use <code>yay-git</code> from the AUR.</strong> Its PKGBUILD already builds from Git with the correct flags, so the only change needed is to add the PR on top.</li>
+<li><strong>Add the PR as a patch file</strong>, not as a branch. A PR is not a real branch that <code>#branch=</code> can point to.</li>
+<li><strong>Test first, then package.</strong> Running <code>./yay</code> locally changes nothing on the system. Once it works, install it with <code>makepkg -sicf</code> so pacman tracks it and it can be cleanly replaced later. Never copy a bare binary into <code>/usr/bin</code>.</li>
+<li><strong>Pin it in <code>IgnorePkg</code></strong> so chaotic-aur cannot silently overwrite the local build, as happened previously with tilix.</li>
+</ul>
+<hr>
+<h2 id="2-getting-the-yay-git-pkgbuild">2. Getting the yay-git PKGBUILD<a class="headerlink" href="#2-getting-the-yay-git-pkgbuild" title="Permanent link">⚓︎</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-124-1"><a href="#__codelineno-124-1" id="__codelineno-124-1" name="__codelineno-124-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://aur.archlinux.org/yay-git.git
+</span><span id="__span-124-2"><a href="#__codelineno-124-2" id="__codelineno-124-2" name="__codelineno-124-2"></a><span class="nb">cd</span><span class="w"> </span>yay-git
+</span><span id="__span-124-3"><a href="#__codelineno-124-3" id="__codelineno-124-3" name="__codelineno-124-3"></a>cat<span class="w"> </span>PKGBUILD
+</span></code></pre></div>
+<p>Key findings in the PKGBUILD:</p>
+<ul>
+<li>It builds from the <strong><code>next</code></strong> branch: <code>source=("yay::git+https://github.com/Jguer/yay.git#branch=next")</code></li>
+<li>It has <strong>no existing <code>prepare()</code> function</strong>.</li>
+<li><code>conflicts=('yay')</code> and <code>provides=('yay')</code>, so it cleanly replaces release yay.</li>
+</ul>
+<p>Working folder confirmed: <code>/home/johnpc/yay-git</code></p>
+<hr>
+<h2 id="3-first-attempt-patch-downloaded-from-github">3. First attempt: patch downloaded from GitHub<a class="headerlink" href="#3-first-attempt-patch-downloaded-from-github" title="Permanent link">⚓︎</a></h2>
+<h3 id="31-back-up-the-pkgbuild">3.1 Back up the PKGBUILD<a class="headerlink" href="#31-back-up-the-pkgbuild" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-125-1"><a href="#__codelineno-125-1" id="__codelineno-125-1" name="__codelineno-125-1"></a>cp<span class="w"> </span>PKGBUILD<span class="w"> </span>PKGBUILD.bak
+</span></code></pre></div>
+<h3 id="32-edit-the-pkgbuild-python-one-shot-with-an-assert">3.2 Edit the PKGBUILD (Python one-shot with an assert)<a class="headerlink" href="#32-edit-the-pkgbuild-python-one-shot-with-an-assert" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-126-1"><a href="#__codelineno-126-1" id="__codelineno-126-1" name="__codelineno-126-1"></a>python3<span class="w"> </span>-<span class="w"> </span><span class="s">&lt;&lt;'EOF'</span>
+</span><span id="__span-126-2"><a href="#__codelineno-126-2" id="__codelineno-126-2" name="__codelineno-126-2"></a><span class="s">p = "PKGBUILD"</span>
+</span><span id="__span-126-3"><a href="#__codelineno-126-3" id="__codelineno-126-3" name="__codelineno-126-3"></a><span class="s">s = open(p).read()</span>
+</span><span id="__span-126-4"><a href="#__codelineno-126-4" id="__codelineno-126-4" name="__codelineno-126-4"></a><span class="s">old = 'source=("yay::git+https://github.com/Jguer/yay.git#branch=next")\nsha256sums=("SKIP")\n'</span>
+</span><span id="__span-126-5"><a href="#__codelineno-126-5" id="__codelineno-126-5" name="__codelineno-126-5"></a><span class="s">new = '''source=("yay::git+https://github.com/Jguer/yay.git#branch=next"</span>
+</span><span id="__span-126-6"><a href="#__codelineno-126-6" id="__codelineno-126-6" name="__codelineno-126-6"></a><span class="s">        "pr3019.patch::https://github.com/Jguer/yay/pull/3019.patch")</span>
+</span><span id="__span-126-7"><a href="#__codelineno-126-7" id="__codelineno-126-7" name="__codelineno-126-7"></a><span class="s">sha256sums=('SKIP'</span>
+</span><span id="__span-126-8"><a href="#__codelineno-126-8" id="__codelineno-126-8" name="__codelineno-126-8"></a><span class="s">            'SKIP')</span>
+</span><span id="__span-126-9"><a href="#__codelineno-126-9" id="__codelineno-126-9" name="__codelineno-126-9"></a>
+</span><span id="__span-126-10"><a href="#__codelineno-126-10" id="__codelineno-126-10" name="__codelineno-126-10"></a><span class="s">prepare() {</span>
+</span><span id="__span-126-11"><a href="#__codelineno-126-11" id="__codelineno-126-11" name="__codelineno-126-11"></a><span class="s">  cd "$srcdir/$_pkgname"</span>
+</span><span id="__span-126-12"><a href="#__codelineno-126-12" id="__codelineno-126-12" name="__codelineno-126-12"></a><span class="s">  patch -Np1 -i "$srcdir/pr3019.patch"</span>
+</span><span id="__span-126-13"><a href="#__codelineno-126-13" id="__codelineno-126-13" name="__codelineno-126-13"></a><span class="s">}</span>
+</span><span id="__span-126-14"><a href="#__codelineno-126-14" id="__codelineno-126-14" name="__codelineno-126-14"></a><span class="s">'''</span>
+</span><span id="__span-126-15"><a href="#__codelineno-126-15" id="__codelineno-126-15" name="__codelineno-126-15"></a><span class="s">assert s.count(old) == 1, "original source/sha256sums lines not found exactly once"</span>
+</span><span id="__span-126-16"><a href="#__codelineno-126-16" id="__codelineno-126-16" name="__codelineno-126-16"></a><span class="s">open(p, "w").write(s.replace(old, new))</span>
+</span><span id="__span-126-17"><a href="#__codelineno-126-17" id="__codelineno-126-17" name="__codelineno-126-17"></a><span class="s">print("PKGBUILD patched")</span>
+</span><span id="__span-126-18"><a href="#__codelineno-126-18" id="__codelineno-126-18" name="__codelineno-126-18"></a><span class="s">EOF</span>
+</span><span id="__span-126-19"><a href="#__codelineno-126-19" id="__codelineno-126-19" name="__codelineno-126-19"></a>diff<span class="w"> </span>PKGBUILD.bak<span class="w"> </span>PKGBUILD
+</span></code></pre></div>
+<p>The diff confirmed that only the <code>source</code>/<code>sha256sums</code> lines changed and that <code>prepare()</code> was added.</p>
+<h3 id="33-dry-run-download-and-patch-only">3.3 Dry run (download and patch only)<a class="headerlink" href="#33-dry-run-download-and-patch-only" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-127-1"><a href="#__codelineno-127-1" id="__codelineno-127-1" name="__codelineno-127-1"></a>makepkg<span class="w"> </span>-o
+</span></code></pre></div>
+<p><strong>Result:</strong> failure.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-128-1"><a href="#__codelineno-128-1" id="__codelineno-128-1" name="__codelineno-128-1"></a>==&gt; ERROR: Failure while downloading https://github.com/Jguer/yay/pull/3019.patch
+</span></code></pre></div>
+<hr>
+<h2 id="4-detour-1-why-did-the-download-fail">4. Detour 1: why did the download fail?<a class="headerlink" href="#4-detour-1-why-did-the-download-fail" title="Permanent link">⚓︎</a></h2>
+<p><strong>Theory:</strong> the PR number was wrong or the PR no longer existed (404). An earlier web search had also failed to find it.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-129-1"><a href="#__codelineno-129-1" id="__codelineno-129-1" name="__codelineno-129-1"></a>curl<span class="w"> </span>-sIL<span class="w"> </span>https://github.com/Jguer/yay/pull/3019.patch<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s1">'^HTTP'</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-130-1"><a href="#__codelineno-130-1" id="__codelineno-130-1" name="__codelineno-130-1"></a>HTTP/2 302
+</span><span id="__span-130-2"><a href="#__codelineno-130-2" id="__codelineno-130-2" name="__codelineno-130-2"></a>HTTP/2 503
+</span></code></pre></div>
+<blockquote>
+<p>❌ <strong>Theory disproven.</strong> The <code>302</code> meant GitHub <em>found</em> the PR and redirected to its patch server. The <code>503</code> meant that server was failing ("Service Unavailable"). The PR existed; the problem was on GitHub's side.</p>
+</blockquote>
+<p><strong>New direction:</strong> build the patch locally from a Git clone instead of relying on GitHub's patch service.</p>
+<hr>
+<h2 id="5-detour-2-the-wrong-yay-folder">5. Detour 2: the wrong <code>~/yay</code> folder<a class="headerlink" href="#5-detour-2-the-wrong-yay-folder" title="Permanent link">⚓︎</a></h2>
+<p><strong>Assumption:</strong> <code>~/yay</code> was the GitHub source clone from the original plan, with <code>pr-3019</code> already fetched.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-131-1"><a href="#__codelineno-131-1" id="__codelineno-131-1" name="__codelineno-131-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay
+</span><span id="__span-131-2"><a href="#__codelineno-131-2" id="__codelineno-131-2" name="__codelineno-131-2"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin
+</span><span id="__span-131-3"><a href="#__codelineno-131-3" id="__codelineno-131-3" name="__codelineno-131-3"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>origin/master..pr-3019
+</span><span id="__span-131-4"><a href="#__codelineno-131-4" id="__codelineno-131-4" name="__codelineno-131-4"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>origin/next..pr-3019
+</span></code></pre></div>
+<p><strong>Result:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-132-1"><a href="#__codelineno-132-1" id="__codelineno-132-1" name="__codelineno-132-1"></a>From https://aur.archlinux.org/yay
+</span><span id="__span-132-2"><a href="#__codelineno-132-2" id="__codelineno-132-2" name="__codelineno-132-2"></a>fatal: ambiguous argument 'origin/master..pr-3019': unknown revision ...
+</span></code></pre></div>
+<blockquote>
+<p>❌ <strong>Assumption disproven.</strong> <code>~/yay</code> was the <strong>AUR packaging repo for release yay</strong> (origin <code>aur.archlinux.org/yay</code>), not the GitHub source. The truncated URL in the original message meant the GitHub clone had never been made.</p>
+</blockquote>
+<p><strong>Decision:</strong> leave <code>~/yay</code> alone, since it will be useful for switching back later, and make a fresh source clone under a different name.</p>
+<hr>
+<h2 id="6-corrected-path-a-fresh-source-clone">6. Corrected path: a fresh source clone<a class="headerlink" href="#6-corrected-path-a-fresh-source-clone" title="Permanent link">⚓︎</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-133-1"><a href="#__codelineno-133-1" id="__codelineno-133-1" name="__codelineno-133-1"></a><span class="nb">cd</span><span class="w"> </span>~
+</span><span id="__span-133-2"><a href="#__codelineno-133-2" id="__codelineno-133-2" name="__codelineno-133-2"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Jguer/yay.git<span class="w"> </span>yay-src
+</span><span id="__span-133-3"><a href="#__codelineno-133-3" id="__codelineno-133-3" name="__codelineno-133-3"></a><span class="nb">cd</span><span class="w"> </span>yay-src
+</span><span id="__span-133-4"><a href="#__codelineno-133-4" id="__codelineno-133-4" name="__codelineno-133-4"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin<span class="w"> </span>pull/3019/head:pr-3019
+</span><span id="__span-133-5"><a href="#__codelineno-133-5" id="__codelineno-133-5" name="__codelineno-133-5"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>origin/master..pr-3019
+</span><span id="__span-133-6"><a href="#__codelineno-133-6" id="__codelineno-133-6" name="__codelineno-133-6"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>origin/next..pr-3019
+</span></code></pre></div>
+<p><strong>Result:</strong></p>
+<ul>
+<li><code>[new ref] refs/pull/3019/head -&gt; pr-3019</code>: the PR fetch worked, because it goes through Git rather than the patch server.</li>
+<li><code>origin/master</code> <strong>does not exist</strong>, since yay's main branch on GitHub is <code>next</code>.</li>
+<li>Against <code>next</code>, the PR adds two commits:</li>
+</ul>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-134-1"><a href="#__codelineno-134-1" id="__codelineno-134-1" name="__codelineno-134-1"></a>1df8ec0 (pr-3019) fix: preserve interrupt status and cancel editor selection
+</span><span id="__span-134-2"><a href="#__codelineno-134-2" id="__codelineno-134-2" name="__codelineno-134-2"></a>7bdaefc fix: cancel interactive input and lock waits on interrupt
+</span></code></pre></div>
+<hr>
+<h2 id="7-second-attempt-local-patch-file">7. Second attempt: local patch file<a class="headerlink" href="#7-second-attempt-local-patch-file" title="Permanent link">⚓︎</a></h2>
+<h3 id="71-generate-the-patch">7.1 Generate the patch<a class="headerlink" href="#71-generate-the-patch" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-135-1"><a href="#__codelineno-135-1" id="__codelineno-135-1" name="__codelineno-135-1"></a>git<span class="w"> </span>diff<span class="w"> </span>origin/next...pr-3019<span class="w"> </span>&gt;<span class="w"> </span>~/yay-git/pr3019.patch
+</span><span id="__span-135-2"><a href="#__codelineno-135-2" id="__codelineno-135-2" name="__codelineno-135-2"></a>head<span class="w"> </span>-5<span class="w"> </span>~/yay-git/pr3019.patch
+</span></code></pre></div>
+<p>The three-dot <code>...</code> produces one combined diff of both commits against the point where the PR branched off <code>next</code>. The output started with <code>diff --git a/cancel_exit_test.go ...</code>, which is valid.</p>
+<h3 id="72-point-the-pkgbuild-at-the-local-file">7.2 Point the PKGBUILD at the local file<a class="headerlink" href="#72-point-the-pkgbuild-at-the-local-file" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-136-1"><a href="#__codelineno-136-1" id="__codelineno-136-1" name="__codelineno-136-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay-git
+</span><span id="__span-136-2"><a href="#__codelineno-136-2" id="__codelineno-136-2" name="__codelineno-136-2"></a>python3<span class="w"> </span>-<span class="w"> </span><span class="s">&lt;&lt;'EOF'</span>
+</span><span id="__span-136-3"><a href="#__codelineno-136-3" id="__codelineno-136-3" name="__codelineno-136-3"></a><span class="s">p = "PKGBUILD"</span>
+</span><span id="__span-136-4"><a href="#__codelineno-136-4" id="__codelineno-136-4" name="__codelineno-136-4"></a><span class="s">s = open(p).read()</span>
+</span><span id="__span-136-5"><a href="#__codelineno-136-5" id="__codelineno-136-5" name="__codelineno-136-5"></a><span class="s">old = '"pr3019.patch::https://github.com/Jguer/yay/pull/3019.patch")'</span>
+</span><span id="__span-136-6"><a href="#__codelineno-136-6" id="__codelineno-136-6" name="__codelineno-136-6"></a><span class="s">new = '"pr3019.patch")'</span>
+</span><span id="__span-136-7"><a href="#__codelineno-136-7" id="__codelineno-136-7" name="__codelineno-136-7"></a><span class="s">assert s.count(old) == 1, "patch URL line not found exactly once"</span>
+</span><span id="__span-136-8"><a href="#__codelineno-136-8" id="__codelineno-136-8" name="__codelineno-136-8"></a><span class="s">open(p, "w").write(s.replace(old, new))</span>
+</span><span id="__span-136-9"><a href="#__codelineno-136-9" id="__codelineno-136-9" name="__codelineno-136-9"></a><span class="s">print("PKGBUILD updated")</span>
+</span><span id="__span-136-10"><a href="#__codelineno-136-10" id="__codelineno-136-10" name="__codelineno-136-10"></a><span class="s">EOF</span>
+</span><span id="__span-136-11"><a href="#__codelineno-136-11" id="__codelineno-136-11" name="__codelineno-136-11"></a>diff<span class="w"> </span>PKGBUILD.bak<span class="w"> </span>PKGBUILD
+</span></code></pre></div>
+<h3 id="73-dry-run">7.3 Dry run<a class="headerlink" href="#73-dry-run" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-137-1"><a href="#__codelineno-137-1" id="__codelineno-137-1" name="__codelineno-137-1"></a>makepkg<span class="w"> </span>-o
+</span></code></pre></div>
+<p><strong>Result:</strong> most files patched, but one file failed:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-138-1"><a href="#__codelineno-138-1" id="__codelineno-138-1" name="__codelineno-138-1"></a>patching file pkg/settings/exe/cmd_builder.go
+</span><span id="__span-138-2"><a href="#__codelineno-138-2" id="__codelineno-138-2" name="__codelineno-138-2"></a>Hunk #1 FAILED at 238.
+</span><span id="__span-138-3"><a href="#__codelineno-138-3" id="__codelineno-138-3" name="__codelineno-138-3"></a>Hunk #2 FAILED at 249.
+</span><span id="__span-138-4"><a href="#__codelineno-138-4" id="__codelineno-138-4" name="__codelineno-138-4"></a>Hunk #3 FAILED at 258.
+</span><span id="__span-138-5"><a href="#__codelineno-138-5" id="__codelineno-138-5" name="__codelineno-138-5"></a>3 out of 3 hunks FAILED -- saving rejects to file pkg/settings/exe/cmd_builder.go.rej
+</span><span id="__span-138-6"><a href="#__codelineno-138-6" id="__codelineno-138-6" name="__codelineno-138-6"></a>==&gt; ERROR: A failure occurred in prepare().
+</span></code></pre></div>
+<hr>
+<h2 id="8-detour-3-the-cmd_buildergo-conflict">8. Detour 3: the <code>cmd_builder.go</code> conflict<a class="headerlink" href="#8-detour-3-the-cmd_buildergo-conflict" title="Permanent link">⚓︎</a></h2>
+<p><strong>Theory:</strong> <code>next</code> had changed that file since the PR branched off.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-139-1"><a href="#__codelineno-139-1" id="__codelineno-139-1" name="__codelineno-139-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay-src
+</span><span id="__span-139-2"><a href="#__codelineno-139-2" id="__codelineno-139-2" name="__codelineno-139-2"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>pr-3019..origin/next<span class="w"> </span>--<span class="w"> </span>pkg/settings/exe/cmd_builder.go
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-140-1"><a href="#__codelineno-140-1" id="__codelineno-140-1" name="__codelineno-140-1"></a>1a4ba1d fix(exec): cancel pacman lock waits (#3030)
+</span><span id="__span-140-2"><a href="#__codelineno-140-2" id="__codelineno-140-2" name="__codelineno-140-2"></a>9c0fe78 chore(ci): bump golangci-lint to v2.15.0 in builder image (#3017)
+</span></code></pre></div>
+<blockquote>
+<p>✅ <strong>Theory confirmed, with a twist.</strong> Commit <code>1a4ba1d</code> (<strong>#3030</strong>) had already merged the "lock waits" half of the fix into <code>next</code> as a separate PR. The <code>.patch</code> failed because <code>next</code> already had its own version of the change.</p>
+</blockquote>
+<h3 id="81-rebase-the-pr-onto-current-next">8.1 Rebase the PR onto current <code>next</code><a class="headerlink" href="#81-rebase-the-pr-onto-current-next" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-141-1"><a href="#__codelineno-141-1" id="__codelineno-141-1" name="__codelineno-141-1"></a>git<span class="w"> </span>checkout<span class="w"> </span>pr-3019
+</span><span id="__span-141-2"><a href="#__codelineno-141-2" id="__codelineno-141-2" name="__codelineno-141-2"></a>git<span class="w"> </span>rebase<span class="w"> </span>origin/next
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-142-1"><a href="#__codelineno-142-1" id="__codelineno-142-1" name="__codelineno-142-1"></a>Auto-merging main.go
+</span><span id="__span-142-2"><a href="#__codelineno-142-2" id="__codelineno-142-2" name="__codelineno-142-2"></a>CONFLICT (content): Merge conflict in pkg/settings/exe/cmd_builder.go
+</span><span id="__span-142-3"><a href="#__codelineno-142-3" id="__codelineno-142-3" name="__codelineno-142-3"></a>error: could not apply 7bdaefc... fix: cancel interactive input and lock waits on interrupt
+</span></code></pre></div>
+<h3 id="82-inspect-the-conflict">8.2 Inspect the conflict<a class="headerlink" href="#82-inspect-the-conflict" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-143-1"><a href="#__codelineno-143-1" id="__codelineno-143-1" name="__codelineno-143-1"></a>git<span class="w"> </span>diff<span class="w"> </span>pkg/settings/exe/cmd_builder.go
+</span></code></pre></div>
+<p><strong>Analysis:</strong></p>
+<ul>
+<li><strong><code>next</code> (#3030):</strong> <code>waitLock()</code> returns an <code>error</code> and cancels on <code>ctx.Done()</code>. The pacman command is cancelled properly.</li>
+<li><strong>PR version:</strong> <code>waitLock()</code> has no return value but also cancels on <code>ctx.Done()</code>.</li>
+<li><code>next</code>'s version does the same job, in a slightly better form.</li>
+<li><strong>Hidden trap:</strong> Git's auto-merged area outside the conflict markers contained <code>ticker := time.NewTicker(...)</code> <strong>twice</strong>, once from each side. Resolving the markers by hand would still have failed to compile with "ticker redeclared".</li>
+</ul>
+<p><strong>Decision:</strong> keep <code>next</code>'s version of this file in full.</p>
+<h3 id="83-resolve-and-continue-run-in-yay-src">8.3 Resolve and continue (run in <code>~/yay-src</code>)<a class="headerlink" href="#83-resolve-and-continue-run-in-yay-src" title="Permanent link">⚓︎</a></h3>
+<blockquote>
+<p>ℹ️ This had to be run in <strong><code>~/yay-src</code></strong>, where the rebase was in progress, not in <code>~/yay-git</code>. Check with <code>git status</code>, which shows <em>"interactive rebase in progress"</em>.</p>
+</blockquote>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-144-1"><a href="#__codelineno-144-1" id="__codelineno-144-1" name="__codelineno-144-1"></a>git<span class="w"> </span>checkout<span class="w"> </span>--ours<span class="w"> </span>pkg/settings/exe/cmd_builder.go<span class="w">   </span><span class="c1"># during a rebase, "ours" = next</span>
+</span><span id="__span-144-2"><a href="#__codelineno-144-2" id="__codelineno-144-2" name="__codelineno-144-2"></a>git<span class="w"> </span>add<span class="w"> </span>pkg/settings/exe/cmd_builder.go
+</span><span id="__span-144-3"><a href="#__codelineno-144-3" id="__codelineno-144-3" name="__codelineno-144-3"></a><span class="nv">GIT_EDITOR</span><span class="o">=</span><span class="nb">true</span><span class="w"> </span>git<span class="w"> </span>rebase<span class="w"> </span>--continue<span class="w">                 </span><span class="c1"># accept the commit message as-is</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-145-1"><a href="#__codelineno-145-1" id="__codelineno-145-1" name="__codelineno-145-1"></a>Successfully rebased and updated refs/heads/pr-3019.
+</span></code></pre></div>
+<h3 id="84-confirm-it-compiles">8.4 Confirm it compiles<a class="headerlink" href="#84-confirm-it-compiles" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-146-1"><a href="#__codelineno-146-1" id="__codelineno-146-1" name="__codelineno-146-1"></a>go<span class="w"> </span>build<span class="w"> </span>-o<span class="w"> </span>/tmp/yay-test<span class="w"> </span>.<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>BUILD<span class="w"> </span>OK
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-147-1"><a href="#__codelineno-147-1" id="__codelineno-147-1" name="__codelineno-147-1"></a>BUILD OK
+</span></code></pre></div>
+<blockquote>
+<p>ℹ️ The PR's <code>pkg/settings/exe/interrupt_test.go</code> may have been written for the PR's <code>waitLock()</code> signature. Test files are not compiled by <code>go build</code> or the PKGBUILD, so this does not affect the package. It may only matter if <code>go test</code> is run.</p>
+</blockquote>
+<hr>
+<h2 id="9-third-attempt-rebased-patch-successful">9. Third attempt: rebased patch, successful<a class="headerlink" href="#9-third-attempt-rebased-patch-successful" title="Permanent link">⚓︎</a></h2>
+<h3 id="91-regenerate-the-patch-from-the-rebased-branch">9.1 Regenerate the patch from the rebased branch<a class="headerlink" href="#91-regenerate-the-patch-from-the-rebased-branch" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-148-1"><a href="#__codelineno-148-1" id="__codelineno-148-1" name="__codelineno-148-1"></a>git<span class="w"> </span>diff<span class="w"> </span>origin/next...pr-3019<span class="w"> </span>&gt;<span class="w"> </span>~/yay-git/pr3019.patch
+</span></code></pre></div>
+<h3 id="92-clean-dry-run">9.2 Clean dry run<a class="headerlink" href="#92-clean-dry-run" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-149-1"><a href="#__codelineno-149-1" id="__codelineno-149-1" name="__codelineno-149-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay-git
+</span><span id="__span-149-2"><a href="#__codelineno-149-2" id="__codelineno-149-2" name="__codelineno-149-2"></a>makepkg<span class="w"> </span>-Co
+</span></code></pre></div>
+<blockquote>
+<p>ℹ️ <strong><code>-C</code> was needed</strong> to remove the <code>src/</code> folder left by the failed attempt. Without it, files already created by the first patch would trigger <em>"Reversed (or previously applied) patch detected"</em>.</p>
+</blockquote>
+<p><strong>Result:</strong> every file patched, no failures, and <code>cmd_builder.go</code> no longer in the list.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-150-1"><a href="#__codelineno-150-1" id="__codelineno-150-1" name="__codelineno-150-1"></a>==&gt; Updated version: yay-git 13.1.0.r12.g959f0d52-1
+</span><span id="__span-150-2"><a href="#__codelineno-150-2" id="__codelineno-150-2" name="__codelineno-150-2"></a>==&gt; Sources are ready.
+</span></code></pre></div>
+<h3 id="93-build-and-install">9.3 Build and install<a class="headerlink" href="#93-build-and-install" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-151-1"><a href="#__codelineno-151-1" id="__codelineno-151-1" name="__codelineno-151-1"></a>makepkg<span class="w"> </span>-Csicf
+</span></code></pre></div>
+<blockquote>
+<p>ℹ️ <code>-C</code> again, so that <code>prepare()</code> does not try to apply the patch a second time to the already-patched <code>src/</code>.</p>
+</blockquote>
+<p>At the conflict prompt:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-152-1"><a href="#__codelineno-152-1" id="__codelineno-152-1" name="__codelineno-152-1"></a>:: yay-git-13.1.0.r12.g959f0d52-1 and yay-13.1.0-1 are in conflict. Remove yay? [y/N] y
+</span></code></pre></div>
+<p><strong>Result:</strong> release <code>yay 13.1.0</code> removed, and <code>yay-git 13.1.0.r12.g959f0d52-1</code> installed. ✅</p>
+<p><em>(The "You cheating scum!" message was sudo's <code>insults</code> option reacting to a mistyped password.)</em></p>
+<hr>
+<h2 id="10-detour-4-the-after-ctrlc">10. Detour 4: the <code>%</code> after Ctrl+C<a class="headerlink" href="#10-detour-4-the-after-ctrlc" title="Permanent link">⚓︎</a></h2>
+<p><strong>Observation:</strong> running <code>yay -Syyu</code> and pressing Ctrl+C at the <code>==&gt;</code> prompt showed <code>==&gt; ^C%</code> instead of <code>==&gt; ^C</code>.</p>
+<p><strong>Cause:</strong></p>
+<ul>
+<li>Release yay printed a <strong>newline</strong> after <code>^C</code> when exiting.</li>
+<li>The PR's new interruptible input reader (<code>pkg/text/context_reader.go</code> / <code>input.go</code>) exits <strong>mid-line</strong>.</li>
+<li>zsh marks an unfinished line with an inverted <code>%</code> (<code>PROMPT_EOL_MARK</code>).</li>
+<li>This is cosmetic: yay still cancels correctly, which is the PR's purpose. But it is a small regression introduced by the PR.</li>
+</ul>
+<p><strong>Options considered:</strong></p>
+<ol>
+<li>Hide the marker in zsh ✅ <em>chosen</em></li>
+<li>Report it on the PR ✅ <em>chosen</em></li>
+<li>Patch <code>input.go</code> locally ❌ <em>not worth it, since the upstream fix will likely handle it</em></li>
+</ol>
+<h3 id="101-hide-the-marker-in-zsh">10.1 Hide the marker in zsh<a class="headerlink" href="#101-hide-the-marker-in-zsh" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-153-1"><a href="#__codelineno-153-1" id="__codelineno-153-1" name="__codelineno-153-1"></a>cp<span class="w"> </span>~/.zshrc<span class="w"> </span>~/.zshrc.bak-eolmark
+</span><span id="__span-153-2"><a href="#__codelineno-153-2" id="__codelineno-153-2" name="__codelineno-153-2"></a><span class="nb">printf</span><span class="w"> </span><span class="s1">'\n%s\n'</span><span class="w"> </span><span class="s2">"PROMPT_EOL_MARK=''"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.zshrc
+</span><span id="__span-153-3"><a href="#__codelineno-153-3" id="__codelineno-153-3" name="__codelineno-153-3"></a>tail<span class="w"> </span>-3<span class="w"> </span>~/.zshrc
+</span></code></pre></div>
+<blockquote>
+<p>ℹ️ <code>printf '\n%s\n'</code> adds a leading newline on purpose. If <code>~/.zshrc</code> does not end with a newline, a plain <code>echo &gt;&gt;</code> would join the new line onto the previous one. That is the same "two commands run together" problem as the earlier line-645 MkDocs issue.</p>
+</blockquote>
+<p>Result: <code>PROMPT_EOL_MARK=''</code> appears on its own line, and the MkDocs export above it is intact. ✅</p>
+<h3 id="102-comment-posted-on-pr-3019">10.2 Comment posted on PR #3019<a class="headerlink" href="#102-comment-posted-on-pr-3019" title="Permanent link">⚓︎</a></h3>
+<p>Posted at <a href="https://github.com/Jguer/yay/pull/3019">https://github.com/Jguer/yay/pull/3019</a>:</p>
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-154-1"><a href="#__codelineno-154-1" id="__codelineno-154-1" name="__codelineno-154-1"></a>Tested this locally on Arch (zsh), rebased onto current <span class="sb">`next`</span>. Note that <span class="sb">`pkg/settings/exe/cmd_builder.go`</span> conflicts with <span class="ni">#3030</span>, which already makes <span class="sb">`waitLock`</span> cancellable; I kept <span class="sb">`next`</span>'s version, and the rest applied and built fine.
+</span><span id="__span-154-2"><a href="#__codelineno-154-2" id="__codelineno-154-2" name="__codelineno-154-2"></a>
+</span><span id="__span-154-3"><a href="#__codelineno-154-3" id="__codelineno-154-3" name="__codelineno-154-3"></a>Ctrl+C at a <span class="sb">`==&gt;`</span> prompt (e.g. during <span class="sb">`yay -Syu`</span>) now cancels correctly, thanks! One small regression: release yay printed a newline after <span class="sb">`^C`</span> on exit, but with this PR it exits mid-line, so zsh shows its partial-line <span class="sb">`%`</span> marker (<span class="sb">`==&gt; ^C%`</span>). Printing a newline on the cancel path would restore the old behaviour.
+</span></code></pre></div>
+<hr>
+<h2 id="11-pin-yay-git-in-ignorepkg">11. Pin yay-git in IgnorePkg<a class="headerlink" href="#11-pin-yay-git-in-ignorepkg" title="Permanent link">⚓︎</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-155-1"><a href="#__codelineno-155-1" id="__codelineno-155-1" name="__codelineno-155-1"></a>grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'^IgnorePkg'</span><span class="w"> </span>/etc/pacman.conf
+</span><span id="__span-155-2"><a href="#__codelineno-155-2" id="__codelineno-155-2" name="__codelineno-155-2"></a><span class="c1"># 10:IgnorePkg = tilix-git ncmpcpp-git</span>
+</span><span id="__span-155-3"><a href="#__codelineno-155-3" id="__codelineno-155-3" name="__codelineno-155-3"></a>
+</span><span id="__span-155-4"><a href="#__codelineno-155-4" id="__codelineno-155-4" name="__codelineno-155-4"></a>sudo<span class="w"> </span>cp<span class="w"> </span>/etc/pacman.conf<span class="w"> </span>/etc/pacman.conf.bak-yaygit
+</span><span id="__span-155-5"><a href="#__codelineno-155-5" id="__codelineno-155-5" name="__codelineno-155-5"></a>sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'10s/^IgnorePkg = tilix-git ncmpcpp-git$/IgnorePkg = tilix-git ncmpcpp-git yay-git/'</span><span class="w"> </span>/etc/pacman.conf
+</span><span id="__span-155-6"><a href="#__codelineno-155-6" id="__codelineno-155-6" name="__codelineno-155-6"></a>grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'^IgnorePkg'</span><span class="w"> </span>/etc/pacman.conf
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-156-1"><a href="#__codelineno-156-1" id="__codelineno-156-1" name="__codelineno-156-1"></a>10:IgnorePkg = tilix-git ncmpcpp-git yay-git
+</span></code></pre></div>
+<p>✅ Done.</p>
+<hr>
+<h2 id="12-final-state">12. Final state<a class="headerlink" href="#12-final-state" title="Permanent link">⚓︎</a></h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Installed package</td>
+<td><code>yay-git 13.1.0.r12.g959f0d52-1</code> (<code>next</code> + PR #3019, rebased)</td>
+</tr>
+<tr>
+<td>Release yay</td>
+<td>Removed (replaced via <code>conflicts</code>/<code>provides</code>)</td>
+</tr>
+<tr>
+<td>Pinned</td>
+<td><code>IgnorePkg = tilix-git ncmpcpp-git yay-git</code></td>
+</tr>
+<tr>
+<td>zsh</td>
+<td><code>PROMPT_EOL_MARK=''</code> added</td>
+</tr>
+<tr>
+<td>PR feedback</td>
+<td>Comment posted on #3019</td>
+</tr>
+</tbody>
+</table>
+<h3 id="folders">Folders<a class="headerlink" href="#folders" title="Permanent link">⚓︎</a></h3>
+<table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>~/yay-git</code></td>
+<td>Patched package: <code>PKGBUILD</code>, <code>PKGBUILD.bak</code>, <code>pr3019.patch</code></td>
+</tr>
+<tr>
+<td><code>~/yay-src</code></td>
+<td>GitHub source with <code>pr-3019</code> rebased onto <code>next</code></td>
+</tr>
+<tr>
+<td><code>~/yay</code></td>
+<td>AUR release yay packaging, kept for switching back</td>
+</tr>
+</tbody>
+</table>
+<h3 id="backups-made">Backups made<a class="headerlink" href="#backups-made" title="Permanent link">⚓︎</a></h3>
+<ul>
+<li><code>~/yay-git/PKGBUILD.bak</code></li>
+<li><code>~/.zshrc.bak-eolmark</code></li>
+<li><code>/etc/pacman.conf.bak-yaygit</code></li>
+</ul>
+<hr>
+<h2 id="13-future-procedures">13. Future procedures<a class="headerlink" href="#13-future-procedures" title="Permanent link">⚓︎</a></h2>
+<h3 id="if-the-pr-is-updated-before-merging">If the PR is updated before merging<a class="headerlink" href="#if-the-pr-is-updated-before-merging" title="Permanent link">⚓︎</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-157-1"><a href="#__codelineno-157-1" id="__codelineno-157-1" name="__codelineno-157-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay-src
+</span><span id="__span-157-2"><a href="#__codelineno-157-2" id="__codelineno-157-2" name="__codelineno-157-2"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin
+</span><span id="__span-157-3"><a href="#__codelineno-157-3" id="__codelineno-157-3" name="__codelineno-157-3"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin<span class="w"> </span>pull/3019/head:pr-3019<span class="w"> </span>--force
+</span><span id="__span-157-4"><a href="#__codelineno-157-4" id="__codelineno-157-4" name="__codelineno-157-4"></a>git<span class="w"> </span>checkout<span class="w"> </span>pr-3019
+</span><span id="__span-157-5"><a href="#__codelineno-157-5" id="__codelineno-157-5" name="__codelineno-157-5"></a>git<span class="w"> </span>rebase<span class="w"> </span>origin/next<span class="w">                 </span><span class="c1"># resolve any conflicts as before</span>
+</span><span id="__span-157-6"><a href="#__codelineno-157-6" id="__codelineno-157-6" name="__codelineno-157-6"></a>go<span class="w"> </span>build<span class="w"> </span>-o<span class="w"> </span>/tmp/yay-test<span class="w"> </span>.<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>BUILD<span class="w"> </span>OK
+</span><span id="__span-157-7"><a href="#__codelineno-157-7" id="__codelineno-157-7" name="__codelineno-157-7"></a>git<span class="w"> </span>diff<span class="w"> </span>origin/next...pr-3019<span class="w"> </span>&gt;<span class="w"> </span>~/yay-git/pr3019.patch
+</span><span id="__span-157-8"><a href="#__codelineno-157-8" id="__codelineno-157-8" name="__codelineno-157-8"></a><span class="nb">cd</span><span class="w"> </span>~/yay-git
+</span><span id="__span-157-9"><a href="#__codelineno-157-9" id="__codelineno-157-9" name="__codelineno-157-9"></a>makepkg<span class="w"> </span>-Co<span class="w">                            </span><span class="c1"># check that the patch applies cleanly</span>
+</span><span id="__span-157-10"><a href="#__codelineno-157-10" id="__codelineno-157-10" name="__codelineno-157-10"></a>makepkg<span class="w"> </span>-Csicf<span class="w">                         </span><span class="c1"># build and install</span>
+</span></code></pre></div>
+<h3 id="switching-back-to-release-yay-once-the-fix-lands">Switching back to release yay once the fix lands<a class="headerlink" href="#switching-back-to-release-yay-once-the-fix-lands" title="Permanent link">⚓︎</a></h3>
+<ol>
+<li>Remove <code>yay-git</code> from line 10 of <code>/etc/pacman.conf</code>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-158-1"><a href="#__codelineno-158-1" id="__codelineno-158-1" name="__codelineno-158-1"></a>sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'10s/ yay-git$//'</span><span class="w"> </span>/etc/pacman.conf
+</span><span id="__span-158-2"><a href="#__codelineno-158-2" id="__codelineno-158-2" name="__codelineno-158-2"></a>grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'^IgnorePkg'</span><span class="w"> </span>/etc/pacman.conf
+</span></code></pre></div>
+<ol>
+<li>Rebuild release yay from the AUR packaging repo:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-159-1"><a href="#__codelineno-159-1" id="__codelineno-159-1" name="__codelineno-159-1"></a><span class="nb">cd</span><span class="w"> </span>~/yay
+</span><span id="__span-159-2"><a href="#__codelineno-159-2" id="__codelineno-159-2" name="__codelineno-159-2"></a>git<span class="w"> </span>pull
+</span><span id="__span-159-3"><a href="#__codelineno-159-3" id="__codelineno-159-3" name="__codelineno-159-3"></a>makepkg<span class="w"> </span>-Csicf
+</span></code></pre></div>
+<ol>
+<li>Answer <strong>y</strong> when asked to remove <code>yay-git</code>.</li>
+<li>Optionally rename <code>~/yay-git</code> and <code>~/yay-src</code> to <code>.bak</code> folders.</li>
+</ol>
+<blockquote>
+<p>💡 To stay on the Git version after the merge instead, remove the patch lines from the PKGBUILD. If you forget, <code>prepare()</code> will fail with "Reversed (or previously applied) patch detected", which acts as a reminder.</p>
+</blockquote>
+<hr>
+<h2 id="14-lessons-learned">14. Lessons learned<a class="headerlink" href="#14-lessons-learned" title="Permanent link">⚓︎</a></h2>
+<ul>
+<li><strong>Check that URLs are complete.</strong> The truncated clone URL in the original plan meant the GitHub source clone was never made.</li>
+<li><strong><code>302</code> followed by <code>503</code> is not a <code>404</code>.</strong> The resource exists, and the server is the problem.</li>
+<li><strong>Avoid GitHub's <code>.patch</code> endpoint when possible.</strong> <code>git fetch origin pull/N/head</code> goes through Git and is more reliable.</li>
+<li><strong>yay's main branch is <code>next</code></strong>, not <code>master</code>.</li>
+<li><strong>A PR can go stale while open.</strong> Part of #3019 had already landed upstream as #3030. Rebasing onto the target branch shows this straight away.</li>
+<li><strong>During a rebase, <code>--ours</code> means the branch you are rebasing onto</strong>, which is the reverse of a merge.</li>
+<li><strong>Look outside the conflict markers.</strong> Auto-merged lines can still break the build (the duplicate <code>ticker</code>).</li>
+<li><strong>Use <code>makepkg -C</code> after any failed or partial <code>prepare()</code></strong>, so a patch is never applied twice.</li>
+<li><strong>Use <code>printf '\n…\n' &gt;&gt;</code>, not <code>echo &gt;&gt;</code></strong>, when appending to dotfiles.</li>
+</ul>
 <div class="footnote">
 <hr>
 <ol>
