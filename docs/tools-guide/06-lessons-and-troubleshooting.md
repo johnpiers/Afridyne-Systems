@@ -46,6 +46,7 @@ icon: material/tools
 | Ctrl+T on `dig` flashed and did nothing | `mytools-bin` found no package called `dig` and printed an empty line | fall back to the name itself when it is a runnable command |
 | Audit still said 63 tldr pages missing after 55 were written | audit only searched the official cache | add `~/.local/share/mytools/tldr` to the audit |
 | `zsh: correct 'page' to 'pg' [nyae]?` | a script was **pasted into** zsh instead of being run with `bash`; zsh's spelling correction saw a function called `page` | answer `a` (abort), then save the file and run it with `bash file.sh` |
+| Ctrl+E on `mkfs.btrfs` found no cheat sheet, although `mkfs-btrfs` existed | `tools` asked `cheat` for the exact command name, and `cheat` did not find a dotted file name | name the sheet with a hyphen; `mytools-help` now passes `${cmd//./-}` to `cheat`. `mytools-audit` needs no change |
 
 ## Habits that kept it safe.
 
@@ -57,7 +58,7 @@ icon: material/tools
     - `.zshrc`{.green} aliases were commented out with `#`{.green}, not deleted.
     - The safe writer `w()`{.green} and the "never overwrite" rule in `mk-tldr.sh`{.green} make every generating script safe to run twice.
     - Helper edits that change an existing file use `sed -i.bak`{.green}, which keeps the previous version beside it.
-    - `ls`{.green} is aliased to `colorls`{.green} on this machine, so commands in these pages avoid it.
+    - `ls`{.green} is aliased to `eza`{.green} on this machine, so commands in these pages avoid it.
     
     </div>
     
