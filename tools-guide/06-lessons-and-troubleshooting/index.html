@@ -224,17 +224,17 @@
     
       <link rel="stylesheet" href="../../assets/document_dates/fonts/material-icons.css">
     
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/tippy.css">
-    
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/scale.css">
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/backdrop.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/shift-away.css">
+    
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/scale.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/material.css">
     
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/backdrop.css">
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/tippy.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/core/core.css">
     
@@ -8993,7 +8993,7 @@
   
                   
 
-<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-11"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-12-11T12:17:45+00:00">2026-12-11</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-11"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-12-11T12:17:45+00:00">2026-12-11</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
+<div class="document-dates-plugin-wrapper document-dates-top"><div class="document-dates-plugin" locale=""><div class="dd-left"><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-28"><span class="material-icons" data-icon="doc_created"></span><time datetime="2026-12-28T14:07:17+00:00">2026-12-28</time></span><span class="dd-item" data-tippy-content="" data-tippy-raw="2026-12-28"><span class="material-icons" data-icon="doc_updated"></span><time datetime="2026-12-28T14:07:17+00:00">2026-12-28</time></span></div><div class="dd-right"><span class="material-icons" data-icon="doc_author"></span><div class="author-group"><div class="avatar-wrapper" data-name="johnpiers" data-tippy-content="" data-tippy-raw="&lt;a href=&quot;mailto:johnpiers@gmail.com&quot;&gt;johnpiers&lt;/a&gt;"><span class="avatar-text"></span><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="" data-desc-position="bottom"><img class="avatar" data-email="johnpiers@gmail.com" data-src=""></a></div></div></div></div></div>
 <div align="center">
 <div class="language-text tools-banner highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>▀▀▀▀██▀▀▀▀   ▄▄▀▀▀▀▀▀▄▄   ▄▄▀▀▀▀▀▀▄▄   ██           ▄▄▀▀▀▀▀▀▀▀
 </span><span id="__span-0-2"><a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a>    ██       ██      ██   ██      ██   ██             ▀▀▀▀▀▀▄▄
@@ -9089,6 +9089,11 @@
 <td>a script was <strong>pasted into</strong> zsh instead of being run with <code>bash</code>; zsh's spelling correction saw a function called <code>page</code></td>
 <td>answer <code>a</code> (abort), then save the file and run it with <code>bash file.sh</code></td>
 </tr>
+<tr>
+<td>Ctrl+E on <code>mkfs.btrfs</code> found no cheat sheet, although <code>mkfs-btrfs</code> existed</td>
+<td><code>tools</code> asked <code>cheat</code> for the exact command name, and <code>cheat</code> did not find a dotted file name</td>
+<td>name the sheet with a hyphen; <code>mytools-help</code> now passes <code>${cmd//./-}</code> to <code>cheat</code>. <code>mytools-audit</code> needs no change</td>
+</tr>
 </tbody>
 </table>
 <h2 id="habits-that-kept-it-safe">Habits that kept it safe.<a class="headerlink" href="#habits-that-kept-it-safe" title="Permanent link">⚓︎</a></h2>
@@ -9100,7 +9105,7 @@
 <li><code class="green">.zshrc</code> aliases were commented out with <code class="green">#</code>, not deleted.</li>
 <li>The safe writer <code class="green">w()</code> and the "never overwrite" rule in <code class="green">mk-tldr.sh</code> make every generating script safe to run twice.</li>
 <li>Helper edits that change an existing file use <code class="green">sed -i.bak</code>, which keeps the previous version beside it.</li>
-<li><code class="green">ls</code> is aliased to <code class="green">colorls</code> on this machine, so commands in these pages avoid it.</li>
+<li><code class="green">ls</code> is aliased to <code class="green">eza</code> on this machine, so commands in these pages avoid it.</li>
 </ul>
 </div>
 </div>
