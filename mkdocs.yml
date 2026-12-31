@@ -361,7 +361,7 @@ nav:
       - GPU Top: AMDgpu-Top.md
       - Badblocks: badblocks.md
       - Systemd: systemd.md
-      - Afridyne: afridyne.md
+      - Afridyne Systems: afridyne.md
       - AMD Checklist: checklist.md
       - Suspend Fix: Suspend-Router-Freeze.md
       - Guides:

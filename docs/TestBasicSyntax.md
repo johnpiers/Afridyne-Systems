@@ -5219,5 +5219,3 @@ $${\color{#e67e22}\ddot{\phi}} + 3{\color{#4da6ff}H}{\color{#e67e22}\dot{\phi}} 
 and the fluid equation of motion for matter $\color{#4da6ff}(M)$ or radiation (R) is
 
 $${\color{#4da6ff}\hat{a}}\frac{d{\color{#9b59b6}\rho_i}}{d{\color{#4da6ff}\hat{a}}} = {\color{#4da6ff}a}\frac{\partial{\color{#9b59b6}\rho_i}}{\partial{\color{#4da6ff}a}} + {\color{#9b59b6}\frac{\beta}{\beta'}}\frac{\partial{\color{#9b59b6}\rho_i}}{\partial{\color{#e67e22}\phi_i}} = -3({\color{#9b59b6}\rho_i + p_i}), \qquad i = \mathrm{M, R}$$
-
-

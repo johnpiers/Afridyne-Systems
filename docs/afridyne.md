@@ -3,137 +3,73 @@ icon: material/alpha-a-circle-outline
 created: 2025-01-15 10:30:00
 ---
 
-![](imgs/20260511-034321.png){: style="display: block; margin: 0 auto"}
+<div style="background:#0a3640;border-bottom:4px solid #f4b400;border-radius:6px;padding:2.2rem 1.5rem;text-align:center;margin-bottom:1.5rem">
+  <div style="color:#f4b400;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Afridyne Systems</div>
+  <h1 align="center" style="color:#ffffff;margin:.4rem 0 .3rem 0;font-size:2.1rem;font-weight:700;line-height:1.2">Our Service Is The Difference</h1>
+  <p style="color:#b9ccd1;margin:0 0 1.2rem 0">Home and business IT in the Helderberg area</p>
+  <a class="md-button md-button--primary" style="background:#f4b400;border-color:#f4b400;color:#10222b;font-weight:700" href="https://www.afridyne.co.za">Visit afridyne.co.za</a>
+</div>
 
-<h1 align="center">Afridyne Systems (PTY) Ltd</h1>
-<h3 align="center">Our Service Is The Difference</h3>
+Practical help for homes and businesses, explained plainly and without unnecessary complexity. This is the technical notebook behind the work. For services, guides and a quote, the main site is the place to go.
 
-![](imgs/20260511-031536.png){ .center-image }
-
-<h2 align="center">Welcome to Afridyne Systems (PTY) Ltd</h2>
----
-
-!!! desc "Welcome to Afridyne Systems Home."
-
-    ### **Our Service Is The Difference**
-    
-    Somerset West, Cape Town | 062-5098-065
-    
-
-![](imgs/20260510-210138.png){ .center-image }
-
-## **IT Services and Sales.**
+## What we do
 
 <div class="grid cards cols-3" markdown>
 
--   <span style="color: #009688">:material-cursor-default:</span> **Reconditioned PC's**
-    [:octicons-arrow-right-24: View Products](https://www.universedirect.co.za/product-category/factory-reconditioned-pcs/){ .md-button style="border-color: #009688; color: #009688" }
+-   <span style="color:#1f8a9d">:material-home-outline:</span> **Home IT**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/home-it){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    Lenovo, Dell and HP products, original manufacturer factory reconditioned.
+    Setting up, troubleshooting and maintaining everyday technology at home.
 
--   <span style="color: #0288d1">:material-format-header-equal:</span> **Reconditioned Laptops**
-    [:octicons-arrow-right-24: View Products](https://www.universedirect.co.za/product-category/reconditioned-laptops/){ .md-button style="border-color: #0288d1; color: #0288d1" }
+-   <span style="color:#1f8a9d">:material-office-building-outline:</span> **Business IT**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/business-it){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    Lenovo, Dell and HP products, original manufacturer factory reconditioned.
+    Workstation, network, email and website support to keep your office running.
 
--   <span style="color: #388e3c">:material-format-text:</span> **Monitors**
-    [:octicons-arrow-right-24: View Products](https://www.universedirect.co.za/product-category/monitors/){ .md-button style="border-color: #388e3c; color: #388e3c" }
+-   <span style="color:#1f8a9d">:material-lan:</span> **Networking**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/networking){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    HP, Samsung, Lenovo products, original manufacturer factory reconditioned.
+    Internet, Wi-Fi and office network installations, cabling and fault-finding.
 
--   <span style="color: #0097a7">:material-format-text-variant:</span> **Hardware Upgrades**
-    [:octicons-arrow-right-24: View Products](https://www.universedirect.co.za/pc-and-laptop-parts/){ .md-button style="border-color: #0097a7; color: #0097a7" }
+-   <span style="color:#1f8a9d">:material-desktop-tower-monitor:</span> **Computers**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/computers){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    Parts: RAM, Hard Drives, Motherboards, Power Supplies.
+    Repairs, upgrades, refurbished and custom-built PCs. Contact us for pricing.
 
--   <span style="color: #f57c00">:material-format-bold:</span> **Linux Installations.**
-    [:octicons-arrow-right-24: View Guide](https://wiki.archlinux.org/title/Installation_guide){ .md-button style="border-color: #f57c00; color: #f57c00" }
+-   <span style="color:#1f8a9d">:material-linux:</span> **Linux**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/linux){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    Arch Linux and [Ubuntu](https://documentation.ubuntu.com/desktop/en/latest/tutorial/install-ubuntu-desktop/) Installations.
+    Installation, configuration, migration and support for desktops and servers.
 
--   <span style="color: #689f38">:material-format-italic:</span> **Windows Installations.**
-    [:octicons-arrow-right-24: View Guide](https://support.microsoft.com/en-us/windows/ways-to-install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e){ .md-button style="border-color: #689f38; color: #689f38" }
+-   <span style="color:#1f8a9d">:material-email-outline:</span> **Web & Email**  
+    [:octicons-arrow-right-24: Explore](https://www.afridyne.co.za/web-email){ .md-button style="border-color: #1f8a9d; color: #1f8a9d" target="_blank" }
 
-    Microsoft Windows Installation Guides and other products.
+    Business email, domains, website hosting and the support that goes with them.
 
--   <span style="color: #EF559F">:material-format-text-variant:</span> **Custom PC's**
-    [:octicons-arrow-right-24: View Guide](https://pcpartpicker.com/){ .md-button style="border-color: #EF559F; color: #EF559F" }
+</div>
 
-    Pick Parts. Build Your PC. Compare and Share.
+## How we work
 
--   <span style="color: #00796b">:material-format-quote-close:</span> **Antivirus**
-    [:octicons-arrow-right-24: ESET NOD32](https://www.eset.com/za/home/antivirus/download/?srsltid=AfmBOorehIq51ioFDfi3NGrnUV8RXQbK-1UPZOvQYDJyvG4DXAJiFvTG){ .md-button style="border-color: #00796b; color: #00796b" }
+We come to you: home and business call-outs across the Helderberg area. We keep the advice practical, explain it plainly, and recommend only what you need.
 
-    Virus Cleaning and Removal. Free [AVAST](https://www.avast.com/en-za/index#pc)
+<a class="md-button md-button--primary" style="background:#f4b400;border-color:#f4b400;color:#10222b;font-weight:700" href="https://www.afridyne.co.za/#quote" target="_blank">Request a quote</a>
 
--   <span style="color: #1976d2">:material-code-tags:</span> **Contact Us**
-    [:octicons-arrow-right-24: Email ](Email: **[info@afridyne.co.za]**)[info@afridyne.co.za](mailto:info%40afridyne.co.za){ .md-button style="border-color: #1976d2; color: #1976d2" }
+## Guides and downloads
 
-    Phone: **062-5098-065** and email Contacts
+Plain-English guides on Wi-Fi, backups, VLANs, Pi-hole, Docker, Linux and server security, most with a free printable PDF, are on the main site: [afridyne.co.za/resources](https://www.afridyne.co.za/resources){ target="_blank" }
 
-    </div>
+!!! info "Contact"
 
----
+    **Afridyne Systems**
 
-###### **Experienced and Reliable PC Repair in Somerset West and The Helderberg.**
+    Helderberg, Western Cape
 
----
+    Phone: **062 509 8065**
 
-!!! info "Reliable PC Repair in Somerset West and The Helderberg."
-
-    - When it comes to **PC repair in Somerset West**, you can count on our team of skilled and experienced technicians.
-    
-    - We have the knowledge and tools to diagnose and fix a wide range of computer issues, from hardware problems to software errors.
-    
----
-
-!!! info "On-site IT Support"
-
-    ###### On-site IT Support Service in Somerset West and surrounds
-    
-    - Afridyne Systems is happy to provide quality ***on-site IT support services*** **in Somerset West as well as the Greater Helderberg Area**.
-    
-    - We understand that bulky computer systems aren’t always easy to lug around and that some things, like network setup and configuration, need to be done directly at your home or business.
-    
----
-
-## Contact:
-
-**Afridyne Systems (PTY) Ltd**
-
----
-
-Address: **Somerset West, 7130**
-
-Phone: **062-5098-065**
-Email: **[info@afridyne.co.za](mailto:info%40afridyne.co.za)**
-
-Copyright © Afridyne Systems (PTY) Ltd 2026
+    Email: **[info@afridyne.co.za](mailto:info%40afridyne.co.za)**
 
 !!! important "Disclaimer"
 
-    "The information provided on this website is for general informational purposes only. While we strive to keep information up-to-date and correct, we make no representations or warranties of any kind about the completeness, accuracy, or reliability of this content. Use at your own risk."
-    
+    The information on this website is for general informational purposes only. We keep it as accurate and up to date as we can, but make no representations or warranties about its completeness or reliability. Use at your own risk.
 
-![](imgs/20260516-181958.png)
-
-![](imgs/20260516-182137.png)
-
-
-DESCRIPTION
- 
-
-BD 22" EIZO S2202W WIDE LCD 
-BD 22" HP L2245WG WIDE LCD 
-BD 22" LEN L220XWC WIDE LCD 
-BD 22" LEN LT2252P WIDE LCD 
-BD 22" LENOVO TIO22G3  LCD 
-BD 22" LG W2240SPN WIDE  LCD
-BD 22" NEC E222W WIDE LCD 
-BD 22" NEC E222WBK WIDE LCD 
-BD 22" NEC EA221WME WIDE LCD
-BD 22" NEC EA22WME WIDE LCD 
-
-
-**NB**
-Please Request Confirmation Of Quantity Before Placing Orders
+Copyright © Afridyne Systems (PTY) Ltd 2026
